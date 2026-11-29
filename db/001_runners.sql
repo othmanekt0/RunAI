@@ -1,0 +1,6 @@
+CREATE TABLE IF NOT EXISTS runners (
+    id UUID PRIMARY KEY,
+    profile JSONB NOT NULL,
+    goal JSONB NOT NULL,
+    created_at TIMESTAMPTZ NOT NULL DEFAULT now()
+);
