@@ -1,0 +1,5137 @@
+{
+  "races": [
+    {
+      "id": "aims-worldrunning.org-7469",
+      "name": "DNCC International Half Marathon",
+      "country": "Bangladesh",
+      "start_date": "2026-11-27",
+      "end_date": "2026-11-27",
+      "distances": [
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/20169.html",
+      "organizer_url": null
+    },
+    {
+      "id": "aims-worldrunning.org-7077",
+      "name": "Eilat International Desert Marathon",
+      "country": "Israël",
+      "start_date": "2026-11-27",
+      "end_date": "2026-11-27",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10029.html",
+      "organizer_url": "https://www.marathonisrael.co.il/en/event/eilat-desert-marathon/"
+    },
+    {
+      "id": "aims-worldrunning.org-7425",
+      "name": "Fire International Marathon",
+      "country": "Bangladesh",
+      "start_date": "2026-11-28",
+      "end_date": "2026-11-28",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/20168.html",
+      "organizer_url": "https://www.fireservice.gov.bd"
+    },
+    {
+      "id": "aims-worldrunning.org-7181",
+      "name": "Gulf Bank 642 Marathon",
+      "country": "Koweït",
+      "start_date": "2026-11-28",
+      "end_date": "2026-11-28",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10124.html",
+      "organizer_url": "https://www.gulfbank642marathon.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7343",
+      "name": "Nepalgunj Marathon",
+      "country": "Népal",
+      "start_date": "2026-11-28",
+      "end_date": "2026-11-28",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10377.html",
+      "organizer_url": "https://www.nepalgunjmarathon.com"
+    },
+    {
+      "id": "aims-worldrunning.org-6912",
+      "name": "Sharm El Sheikh Half Marathon",
+      "country": "Égypte",
+      "start_date": "2026-11-28",
+      "end_date": "2026-11-28",
+      "distances": [
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10462.html",
+      "organizer_url": "https://www.egyptianmarathon.com"
+    },
+    {
+      "id": "aims-worldrunning.org-6908",
+      "name": "Adani Ahmedabad Marathon",
+      "country": "Inde",
+      "start_date": "2026-11-29",
+      "end_date": "2026-11-29",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10317.html",
+      "organizer_url": "https://www.ahmedabadmarathon.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7134",
+      "name": "Amazing Thailand Marathon Bangkok - Official Bangkok Capital City Marathon",
+      "country": "Thaïlande",
+      "start_date": "2026-11-29",
+      "end_date": "2026-11-29",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10342.html",
+      "organizer_url": "https://amazingthailandmarathon2025.com"
+    },
+    {
+      "id": "aims-worldrunning.org-6685",
+      "name": "Beirut Marathon",
+      "country": "Liban",
+      "start_date": "2026-11-29",
+      "end_date": "2026-11-29",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/880.html",
+      "organizer_url": "https://www.beirutmarathon.org"
+    },
+    {
+      "id": "aims-worldrunning.org-7095",
+      "name": "Discoveries Half Marathon",
+      "country": "Portugal",
+      "start_date": "2026-11-29",
+      "end_date": "2026-11-29",
+      "distances": [
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/925.html",
+      "organizer_url": null
+    },
+    {
+      "id": "aims-worldrunning.org-6971",
+      "name": "Estra Firenze Marathon",
+      "country": "Italie",
+      "start_date": "2026-11-29",
+      "end_date": "2026-11-29",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/898.html",
+      "organizer_url": "https://www.firenzemarathon.it"
+    },
+    {
+      "id": "aims-worldrunning.org-7150",
+      "name": "JBG Kolkata Marathon",
+      "country": "Inde",
+      "start_date": "2026-11-29",
+      "end_date": "2026-11-29",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10404.html",
+      "organizer_url": "https://www.jbgkolkatamarathon.com"
+    },
+    {
+      "id": "aims-worldrunning.org-6549",
+      "name": "KLM Curaçao Marathon (& 21.1K, 10K, 5K)",
+      "country": "Curaçao",
+      "start_date": "2026-11-29",
+      "end_date": "2026-11-29",
+      "distances": [
+        "marathon",
+        "half",
+        "5k",
+        "10k"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10094.html",
+      "organizer_url": "https://www.klmcuracaomarathon.com"
+    },
+    {
+      "id": "aims-worldrunning.org-6874",
+      "name": "Maratón 7 Colores",
+      "country": "Colombie",
+      "start_date": "2026-11-29",
+      "end_date": "2026-11-29",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10483.html",
+      "organizer_url": null
+    },
+    {
+      "id": "aims-worldrunning.org-6988",
+      "name": "Maratón Monumental Primer Santiago de América",
+      "country": "République dominicaine",
+      "start_date": "2026-11-29",
+      "end_date": "2026-11-29",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10183.html",
+      "organizer_url": "https://www.maratonsantiago.com.do"
+    },
+    {
+      "id": "aims-worldrunning.org-7350",
+      "name": "Pos Malaysia Run",
+      "country": "Malaisie",
+      "start_date": "2026-11-29",
+      "end_date": "2026-11-29",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/20157.html",
+      "organizer_url": "https://www.racexasia.com/event/pos-malaysia-run-2026-posm26"
+    },
+    {
+      "id": "aims-worldrunning.org-7000",
+      "name": "Serge Vigot La Rochelle International Marathon",
+      "country": "France",
+      "start_date": "2026-11-29",
+      "end_date": "2026-11-29",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/901.html",
+      "organizer_url": null
+    },
+    {
+      "id": "aims-worldrunning.org-7229",
+      "name": "Vedanta Pink City Half Marathon – Jaipur",
+      "country": "Inde",
+      "start_date": "2026-11-29",
+      "end_date": "2026-11-29",
+      "distances": [
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10217.html",
+      "organizer_url": null
+    },
+    {
+      "id": "aims-worldrunning.org-6993",
+      "name": "Ayla Red Sea Half Marathon",
+      "country": "Jordanie",
+      "start_date": "2026-12-04",
+      "end_date": "2026-12-04",
+      "distances": [
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/930.html",
+      "organizer_url": "https://www.runjordan.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7130",
+      "name": "Run Barbados Marathon Weekend",
+      "country": "Barbade",
+      "start_date": "2026-12-04",
+      "end_date": "2026-12-06",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/920.html",
+      "organizer_url": "https://www.runbarbados.org"
+    },
+    {
+      "id": "aims-worldrunning.org-7268",
+      "name": "Bharat Midnight Marathon",
+      "country": "Inde",
+      "start_date": "2026-12-05",
+      "end_date": "2026-12-05",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10118.html",
+      "organizer_url": null
+    },
+    {
+      "id": "aims-worldrunning.org-6951",
+      "name": "Angkor Wat International Half Marathon",
+      "country": "Cambodge",
+      "start_date": "2026-12-06",
+      "end_date": "2026-12-06",
+      "distances": [
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/911.html",
+      "organizer_url": "https://www.cambodia-events.org"
+    },
+    {
+      "id": "aims-worldrunning.org-7278",
+      "name": "BMW Brunei International Half Marathon",
+      "country": "Brunei",
+      "start_date": "2026-12-06",
+      "end_date": "2026-12-06",
+      "distances": [
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10438.html",
+      "organizer_url": "https://www.bruneimarathon.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7024",
+      "name": "BYD Singapore International Marathon presented by adidas",
+      "country": "Singapour",
+      "start_date": "2026-12-06",
+      "end_date": "2026-12-06",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/924.html",
+      "organizer_url": "https://www.singaporeinternationalmarathon.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7027",
+      "name": "Fukuoka International Marathon",
+      "country": "Japon",
+      "start_date": "2026-12-06",
+      "end_date": "2026-12-06",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/922.html",
+      "organizer_url": "https://www.fukuoka-international-marathon.jp"
+    },
+    {
+      "id": "aims-worldrunning.org-7023",
+      "name": "Hofu Yomiuri Marathon",
+      "country": "Japon",
+      "start_date": "2026-12-06",
+      "end_date": "2026-12-06",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10367.html",
+      "organizer_url": "https://hofu-yomiuri.jp/"
+    },
+    {
+      "id": "aims-worldrunning.org-7433",
+      "name": "Hsinchu City Marathon",
+      "country": "Taïwan",
+      "start_date": "2026-12-06",
+      "end_date": "2026-12-06",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10485.html",
+      "organizer_url": null
+    },
+    {
+      "id": "aims-worldrunning.org-6935",
+      "name": "Marathon COMAR Tunis - Carthage",
+      "country": "Tunisie",
+      "start_date": "2026-12-06",
+      "end_date": "2026-12-06",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10232.html",
+      "organizer_url": "https://www.marathon.comar.tn"
+    },
+    {
+      "id": "aims-worldrunning.org-6867",
+      "name": "Pune International Marathon",
+      "country": "Inde",
+      "start_date": "2026-12-06",
+      "end_date": "2026-12-06",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/917.html",
+      "organizer_url": "https://www.marathonpune.com"
+    },
+    {
+      "id": "aims-worldrunning.org-6999",
+      "name": "Reggae Marathon - the Half Marathon, 10K & 5K",
+      "country": "Jamaïque",
+      "start_date": "2026-12-06",
+      "end_date": "2026-12-06",
+      "distances": [
+        "half",
+        "5k",
+        "10k"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/910.html",
+      "organizer_url": "https://www.reggaemarathon.com"
+    },
+    {
+      "id": "aims-worldrunning.org-6897",
+      "name": "Run Bhopal Run",
+      "country": "Inde",
+      "start_date": "2026-12-06",
+      "end_date": "2026-12-06",
+      "distances": [
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10486.html",
+      "organizer_url": null
+    },
+    {
+      "id": "aims-worldrunning.org-6911",
+      "name": "San José CR 10K, Half & Marathon",
+      "country": "Costa Rica",
+      "start_date": "2026-12-06",
+      "end_date": "2026-12-06",
+      "distances": [
+        "marathon",
+        "half",
+        "10k"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/913.html",
+      "organizer_url": "https://www.marathonsanjosecostarica.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7022",
+      "name": "Shanghai Marathon",
+      "country": "Chine",
+      "start_date": "2026-12-06",
+      "end_date": "2026-12-06",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/933.html",
+      "organizer_url": "https://www.shang-ma.com"
+    },
+    {
+      "id": "aims-worldrunning.org-6844",
+      "name": "Shenzhen Marathon",
+      "country": "Chine",
+      "start_date": "2026-12-06",
+      "end_date": "2026-12-06",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10481.html",
+      "organizer_url": null
+    },
+    {
+      "id": "aims-worldrunning.org-7125",
+      "name": "Techcombank Ho Chi Minh City International Marathon",
+      "country": "Vietnam",
+      "start_date": "2026-12-06",
+      "end_date": "2026-12-06",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10212.html",
+      "organizer_url": null
+    },
+    {
+      "id": "aims-worldrunning.org-7039",
+      "name": "Valencia Trinidad Alfonso Marathon",
+      "country": "Espagne",
+      "start_date": "2026-12-06",
+      "end_date": "2026-12-06",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/891.html",
+      "organizer_url": "https://www.valenciaciudaddelrunning.com"
+    },
+    {
+      "id": "aims-worldrunning.org-6945",
+      "name": "Walkers Cayman Islands Marathon",
+      "country": "Îles Caïmans",
+      "start_date": "2026-12-06",
+      "end_date": "2026-12-06",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/912.html",
+      "organizer_url": "https://www.caymanislandsmarathon.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7123",
+      "name": "Antarctic Polar Race",
+      "country": "Antarctique",
+      "start_date": "2026-12-08",
+      "end_date": "2026-12-08",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10419.html",
+      "organizer_url": "https://www.antarcticpolarrace.com"
+    },
+    {
+      "id": "aims-worldrunning.org-6939",
+      "name": "Marakez Pyramids Half Marathon",
+      "country": "Égypte",
+      "start_date": "2026-12-11",
+      "end_date": "2026-12-11",
+      "distances": [
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10393.html",
+      "organizer_url": "https://www.pyramidshalfmarathon.com"
+    },
+    {
+      "id": "aims-worldrunning.org-6996",
+      "name": "ADNOC Abu Dhabi Marathon",
+      "country": "Émirats arabes unis",
+      "start_date": "2026-12-12",
+      "end_date": "2026-12-12",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10258.html",
+      "organizer_url": "https://www.adnocabudhabimarathon.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7461",
+      "name": "Dhaka International Marathon",
+      "country": "Bangladesh",
+      "start_date": "2026-12-12",
+      "end_date": "2026-12-12",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10335.html",
+      "organizer_url": "https://www.dhakainternationalmarathon.org"
+    },
+    {
+      "id": "aims-worldrunning.org-6942",
+      "name": "Mt. Fuji International Marathon",
+      "country": "Japon",
+      "start_date": "2026-12-12",
+      "end_date": "2026-12-13",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/907.html",
+      "organizer_url": "https://mtfujimarathon.com/"
+    },
+    {
+      "id": "aims-worldrunning.org-7001",
+      "name": "Antarctic Ice Marathon & 100k",
+      "country": "Antarctique",
+      "start_date": "2026-12-13",
+      "end_date": "2026-12-13",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/893.html",
+      "organizer_url": "https://www.icemarathon.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7302",
+      "name": "Aspen-Klippa Penang Bridge International Marathon 2025",
+      "country": "Malaisie",
+      "start_date": "2026-12-13",
+      "end_date": "2026-12-13",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/905.html",
+      "organizer_url": "https://www.penangmarathon.gov.my"
+    },
+    {
+      "id": "aims-worldrunning.org-7106",
+      "name": "Maratón Powerade Monterrey",
+      "country": "Mexique",
+      "start_date": "2026-12-13",
+      "end_date": "2026-12-13",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/934.html",
+      "organizer_url": "https://www.maratonmonterrey.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7155",
+      "name": "Nara Marathon",
+      "country": "Japon",
+      "start_date": "2026-12-13",
+      "end_date": "2026-12-13",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/931.html",
+      "organizer_url": "https://www.nara-marathon.jp"
+    },
+    {
+      "id": "aims-worldrunning.org-7156",
+      "name": "Photak Marathon",
+      "country": "Thaïlande",
+      "start_date": "2026-12-13",
+      "end_date": "2026-12-13",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10347.html",
+      "organizer_url": "https://www.photak42.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7126",
+      "name": "SKF Goa River Marathon",
+      "country": "Inde",
+      "start_date": "2026-12-13",
+      "end_date": "2026-12-13",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10125.html",
+      "organizer_url": "https://www.skfgoarivermarathon.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7209",
+      "name": "Scenic Marathon Nakhon Phanom",
+      "country": "Thaïlande",
+      "start_date": "2026-12-13",
+      "end_date": "2026-12-13",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10341.html",
+      "organizer_url": "https://www.scenicmarathon.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7102",
+      "name": "Zengwen Reservoir Marathon",
+      "country": "Taïwan",
+      "start_date": "2026-12-13",
+      "end_date": "2026-12-13",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10196.html",
+      "organizer_url": "https://www.athletics.org.tw"
+    },
+    {
+      "id": "aims-worldrunning.org-7521",
+      "name": "Bangladesh International Marathon",
+      "country": "Bangladesh",
+      "start_date": "2026-12-16",
+      "end_date": "2026-12-16",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/20174.html",
+      "organizer_url": null
+    },
+    {
+      "id": "aims-worldrunning.org-7386",
+      "name": "Run For The Earth",
+      "country": "Bangladesh",
+      "start_date": "2026-12-18",
+      "end_date": "2026-12-18",
+      "distances": [
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/20163.html",
+      "organizer_url": "https://www.theathletex.net"
+    },
+    {
+      "id": "aims-worldrunning.org-7468",
+      "name": "10km International de Marrakech",
+      "country": "Maroc",
+      "start_date": "2026-12-20",
+      "end_date": "2026-12-20",
+      "distances": [
+        "10k"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/835.html",
+      "organizer_url": "https://www.rbmsports.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7299",
+      "name": "Bangkok Midnight Marathon",
+      "country": "Thaïlande",
+      "start_date": "2026-12-20",
+      "end_date": "2026-12-20",
+      "distances": [
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10214.html",
+      "organizer_url": "https://www.facebook.com/BKKmidnightmarathon/?locale=th_TH"
+    },
+    {
+      "id": "aims-worldrunning.org-7057",
+      "name": "Bangsaen21",
+      "country": "Thaïlande",
+      "start_date": "2026-12-20",
+      "end_date": "2026-12-20",
+      "distances": [
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10154.html",
+      "organizer_url": "https://www.Bangsaen21.com/en"
+    },
+    {
+      "id": "aims-worldrunning.org-7118",
+      "name": "Chiang Mai Marathon",
+      "country": "Thaïlande",
+      "start_date": "2026-12-20",
+      "end_date": "2026-12-20",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10433.html",
+      "organizer_url": "https://www.chiangmaimarathon.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7025",
+      "name": "Guangzhou Marathon",
+      "country": "Chine",
+      "start_date": "2026-12-20",
+      "end_date": "2026-12-20",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10397.html",
+      "organizer_url": "https://www.guangzhou-marathon.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7275",
+      "name": "Indore Marathon",
+      "country": "Inde",
+      "start_date": "2026-12-20",
+      "end_date": "2026-12-20",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10387.html",
+      "organizer_url": "https://www.indoremarathon.in"
+    },
+    {
+      "id": "aims-worldrunning.org-7026",
+      "name": "Taipei Marathon",
+      "country": "Taïwan",
+      "start_date": "2026-12-20",
+      "end_date": "2026-12-20",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/927.html",
+      "organizer_url": "https://www.sportsnet.org.tw"
+    },
+    {
+      "id": "aims-worldrunning.org-7183",
+      "name": "Northern Marathon",
+      "country": "Bangladesh",
+      "start_date": "2026-12-25",
+      "end_date": "2026-12-25",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10446.html",
+      "organizer_url": "https://www.saidpurrunners.run"
+    },
+    {
+      "id": "aims-worldrunning.org-7176",
+      "name": "São Silvestre de Luanda 10km",
+      "country": "Angola",
+      "start_date": "2026-12-31",
+      "end_date": "2026-12-31",
+      "distances": [
+        "10k"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/928.html",
+      "organizer_url": "https://f-aatletismo.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7012",
+      "name": "Bhatiary International Marathon",
+      "country": "Bangladesh",
+      "start_date": "2027-01-01",
+      "end_date": "2027-01-01",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10492.html",
+      "organizer_url": "https://www.facebook.com/Bhatiaryinternationalhalfmarathon"
+    },
+    {
+      "id": "aims-worldrunning.org-7160",
+      "name": "Neujahrsmarathon Zürich",
+      "country": "Suisse",
+      "start_date": "2027-01-01",
+      "end_date": "2027-01-01",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/5.html",
+      "organizer_url": "https://www.neujahrsmarathon.ch"
+    },
+    {
+      "id": "aims-worldrunning.org-7364",
+      "name": "Freshworks Chennai Marathon",
+      "country": "Inde",
+      "start_date": "2027-01-03",
+      "end_date": "2027-01-03",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/20159.html",
+      "organizer_url": "https://www.thechennaimarathon.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7078",
+      "name": "UNICEF Charity Run Half Marathon & 10km",
+      "country": "Hong Kong",
+      "start_date": "2027-01-03",
+      "end_date": "2027-01-03",
+      "distances": [
+        "half",
+        "10k"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/903.html",
+      "organizer_url": null
+    },
+    {
+      "id": "aims-worldrunning.org-7249",
+      "name": "Siberian Ice Half Marathon",
+      "country": "Russie",
+      "start_date": "2027-01-07",
+      "end_date": "2027-01-07",
+      "distances": [
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/631.html",
+      "organizer_url": null
+    },
+    {
+      "id": "aims-worldrunning.org-7081",
+      "name": "34th Egyptian Marathon",
+      "country": "Égypte",
+      "start_date": "2027-01-08",
+      "end_date": "2027-01-08",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/640.html",
+      "organizer_url": "https://www.egyptianmarathon.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7504",
+      "name": "Cox’s Bazar International Marathon",
+      "country": "Bangladesh",
+      "start_date": "2027-01-09",
+      "end_date": "2027-01-09",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/20173.html",
+      "organizer_url": null
+    },
+    {
+      "id": "aims-worldrunning.org-7306",
+      "name": "Kaohsiung Fubon Marathon",
+      "country": "Taïwan",
+      "start_date": "2027-01-09",
+      "end_date": "2027-01-10",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10033.html",
+      "organizer_url": null
+    },
+    {
+      "id": "aims-worldrunning.org-7188",
+      "name": "Khao Yai Marathon",
+      "country": "Thaïlande",
+      "start_date": "2027-01-09",
+      "end_date": "2027-01-10",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10457.html",
+      "organizer_url": "https://www.khaoyaimarathon.info"
+    },
+    {
+      "id": "aims-worldrunning.org-7161",
+      "name": "Khon Kaen International Marathon",
+      "country": "Thaïlande",
+      "start_date": "2027-01-09",
+      "end_date": "2027-01-10",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/641.html",
+      "organizer_url": "https://www.khonkaenmarathon.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7096",
+      "name": "PolarNight Marathon",
+      "country": "Norvège",
+      "start_date": "2027-01-09",
+      "end_date": "2027-01-09",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10228.html",
+      "organizer_url": "https://www.msm.no"
+    },
+    {
+      "id": "aims-worldrunning.org-7119",
+      "name": "10K Valencia Ibercaja by Kiprun",
+      "country": "Espagne",
+      "start_date": "2027-01-10",
+      "end_date": "2027-01-10",
+      "distances": [
+        "10k"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10255.html",
+      "organizer_url": "https://www.10kvalencia.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7272",
+      "name": "Bangkok Marathon",
+      "country": "Thaïlande",
+      "start_date": "2027-01-10",
+      "end_date": "2027-01-10",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/885.html",
+      "organizer_url": "https://www.bkkmarathon.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7157",
+      "name": "C&D Xiamen Marathon",
+      "country": "Chine",
+      "start_date": "2027-01-10",
+      "end_date": "2027-01-10",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/632.html",
+      "organizer_url": "https://www.xmim.org/"
+    },
+    {
+      "id": "aims-worldrunning.org-7305",
+      "name": "JBG Durgapur Marathon",
+      "country": "Inde",
+      "start_date": "2027-01-10",
+      "end_date": "2027-01-10",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10402.html",
+      "organizer_url": "https://www.jbgdurgapurmarathon.com"
+    },
+    {
+      "id": "aims-worldrunning.org-6847",
+      "name": "Marathon Mérida Banorte",
+      "country": "Mexique",
+      "start_date": "2027-01-10",
+      "end_date": "2027-01-10",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10157.html",
+      "organizer_url": null
+    },
+    {
+      "id": "aims-worldrunning.org-7308",
+      "name": "Standard Chartered Taipei Charity Marathon",
+      "country": "Taïwan",
+      "start_date": "2027-01-10",
+      "end_date": "2027-01-10",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10039.html",
+      "organizer_url": null
+    },
+    {
+      "id": "aims-worldrunning.org-7121",
+      "name": "Chevron Houston Marathon, Aramco Houston Half Marathon and We Are Houston 5K",
+      "country": "États-Unis",
+      "start_date": "2027-01-15",
+      "end_date": "2027-01-17",
+      "distances": [
+        "marathon",
+        "half",
+        "5k"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10078.html",
+      "organizer_url": "https://www.chevronhoustonmarathon.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7084",
+      "name": "Doha Marathon by Ooredoo",
+      "country": "Qatar",
+      "start_date": "2027-01-15",
+      "end_date": "2027-01-15",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10491.html",
+      "organizer_url": "https://www.dohamarathonooredoo.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7427",
+      "name": "Chombeung Marathon",
+      "country": "Thaïlande",
+      "start_date": "2027-01-17",
+      "end_date": "2027-01-17",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10180.html",
+      "organizer_url": "https://www.chombuengmarathon.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7221",
+      "name": "Kinmen Marathon",
+      "country": "Taïwan",
+      "start_date": "2027-01-17",
+      "end_date": "2027-01-17",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/659.html",
+      "organizer_url": "https://www.sportsnet.org.tw"
+    },
+    {
+      "id": "aims-worldrunning.org-4218",
+      "name": "Maui Oceanfront Marathon, Maui Oceanfront Half Marathon, 6-Miler, 5K",
+      "country": "États-Unis",
+      "start_date": "2027-01-17",
+      "end_date": "2027-01-17",
+      "distances": [
+        "marathon",
+        "half",
+        "5k"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/638.html",
+      "organizer_url": "https://www.MauiOceanfrontMarathon.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7159",
+      "name": "Standard Chartered Hong Kong Marathon",
+      "country": "Hong Kong",
+      "start_date": "2027-01-17",
+      "end_date": "2027-01-17",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/647.html",
+      "organizer_url": "https://www.hkmarathon.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7212",
+      "name": "Tainan International Marathon",
+      "country": "Taïwan",
+      "start_date": "2027-01-17",
+      "end_date": "2027-01-17",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10436.html",
+      "organizer_url": "https://irunner.biji.co/twnmarathon2026"
+    },
+    {
+      "id": "aims-worldrunning.org-7122",
+      "name": "Tata Mumbai Marathon",
+      "country": "Inde",
+      "start_date": "2027-01-17",
+      "end_date": "2027-01-17",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/635.html",
+      "organizer_url": null
+    },
+    {
+      "id": "aims-worldrunning.org-7304",
+      "name": "Dhaka Men’s Half Marathon",
+      "country": "Bangladesh",
+      "start_date": "2027-01-22",
+      "end_date": "2027-01-22",
+      "distances": [
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10489.html",
+      "organizer_url": "https://www.sports-bangla.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7189",
+      "name": "Buriram Marathon Presented by Chang Mineral",
+      "country": "Thaïlande",
+      "start_date": "2027-01-23",
+      "end_date": "2027-01-23",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10224.html",
+      "organizer_url": "https://www.burirammarathon.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7074",
+      "name": "Bank of Cyprus Nicosia Marathon",
+      "country": "Chypre",
+      "start_date": "2027-01-24",
+      "end_date": "2027-01-24",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/918.html",
+      "organizer_url": "https://www.nicosiamarathon.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7199",
+      "name": "Mitja Marató Internacional Vila de Santa Pola",
+      "country": "Espagne",
+      "start_date": "2027-01-24",
+      "end_date": "2027-01-24",
+      "distances": [
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/639.html",
+      "organizer_url": "https://www.mitjasantapola.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7309",
+      "name": "Twincity Marathon",
+      "country": "Malaisie",
+      "start_date": "2027-01-24",
+      "end_date": "2027-01-24",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10441.html",
+      "organizer_url": null
+    },
+    {
+      "id": "aims-worldrunning.org-7193",
+      "name": "Muscat Marathon",
+      "country": "Oman",
+      "start_date": "2027-01-29",
+      "end_date": "2027-01-30",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10194.html",
+      "organizer_url": null
+    },
+    {
+      "id": "aims-worldrunning.org-7171",
+      "name": "Ras al Khaimah Half Marathon",
+      "country": "Émirats arabes unis",
+      "start_date": "2027-01-30",
+      "end_date": "2027-01-30",
+      "distances": [
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/650.html",
+      "organizer_url": "https://www.rakhalfmarathon.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7100",
+      "name": "World Marathon Challenge",
+      "country": "États-Unis",
+      "start_date": "2027-01-30",
+      "end_date": "2027-02-05",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10201.html",
+      "organizer_url": "https://www.worldmarathonchallenge.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7158",
+      "name": "Funchal Marathon",
+      "country": "Portugal",
+      "start_date": "2027-01-31",
+      "end_date": "2027-01-31",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10131.html",
+      "organizer_url": "https://www.madeiramarathon.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7138",
+      "name": "Johannesbad Thermen-Marathon",
+      "country": "Allemagne",
+      "start_date": "2027-01-31",
+      "end_date": "2027-01-31",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10493.html",
+      "organizer_url": "https://www.thermen-marathon.de"
+    },
+    {
+      "id": "aims-worldrunning.org-7162",
+      "name": "Marathon & Semi-marathon International de Marrakech",
+      "country": "Maroc",
+      "start_date": "2027-01-31",
+      "end_date": "2027-01-31",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/642.html",
+      "organizer_url": "https://www.marathonmarrakech.ma"
+    },
+    {
+      "id": "aims-worldrunning.org-7079",
+      "name": "Osaka Half Marathon",
+      "country": "Japon",
+      "start_date": "2027-01-31",
+      "end_date": "2027-01-31",
+      "distances": [
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10410.html",
+      "organizer_url": null
+    },
+    {
+      "id": "aims-worldrunning.org-7307",
+      "name": "Osaka Women’s Marathon",
+      "country": "Japon",
+      "start_date": "2027-01-31",
+      "end_date": "2027-01-31",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/643.html",
+      "organizer_url": "https://www.osaka-marathon.jp"
+    },
+    {
+      "id": "aims-worldrunning.org-7082",
+      "name": "Thai Sikh Run",
+      "country": "Thaïlande",
+      "start_date": "2027-01-31",
+      "end_date": "2027-01-31",
+      "distances": [
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10312.html",
+      "organizer_url": "https://www.thaisikhrun.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7503",
+      "name": "Mohua Marathon",
+      "country": "Bangladesh",
+      "start_date": "2027-02-05",
+      "end_date": "2027-02-05",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/20172.html",
+      "organizer_url": "https://www.mohua.run"
+    },
+    {
+      "id": "aims-worldrunning.org-7085",
+      "name": "Riyadh Marathon",
+      "country": "Arabie saoudite",
+      "start_date": "2027-02-06",
+      "end_date": "2027-02-06",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10490.html",
+      "organizer_url": "https://in.sportsforall-register.com/riyadh-marathon-20271794584940663?currentPage=select-competition"
+    },
+    {
+      "id": "aims-worldrunning.org-7310",
+      "name": "Beppu-Oita Mainichi Marathon",
+      "country": "Japon",
+      "start_date": "2027-02-07",
+      "end_date": "2027-02-07",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/644.html",
+      "organizer_url": "https://www.betsudai.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7163",
+      "name": "Ehime Marathon",
+      "country": "Japon",
+      "start_date": "2027-02-07",
+      "end_date": "2027-02-07",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10251.html",
+      "organizer_url": null
+    },
+    {
+      "id": "aims-worldrunning.org-7166",
+      "name": "Kagawa Marugame International Half Marathon",
+      "country": "Japon",
+      "start_date": "2027-02-07",
+      "end_date": "2027-02-07",
+      "distances": [
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/645.html",
+      "organizer_url": "https://www.km-half.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7320",
+      "name": "Kilimanjaro Marathon, Half Marathon & Fun Run",
+      "country": "Tanzanie",
+      "start_date": "2027-02-07",
+      "end_date": "2027-02-07",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/656.html",
+      "organizer_url": "https://www.kilimanjaromarathon.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7173",
+      "name": "MG Vadodara International Marathon",
+      "country": "Inde",
+      "start_date": "2027-02-07",
+      "end_date": "2027-02-07",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/4.html",
+      "organizer_url": "https://www.vadodaramarathon.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7311",
+      "name": "Montepio Meia Maratona de Cascais",
+      "country": "Portugal",
+      "start_date": "2027-02-07",
+      "end_date": "2027-02-07",
+      "distances": [
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10238.html",
+      "organizer_url": "https://www.meiamaratonadecascais.pt"
+    },
+    {
+      "id": "aims-worldrunning.org-7104",
+      "name": "Pokhara International Marathon",
+      "country": "Népal",
+      "start_date": "2027-02-13",
+      "end_date": "2027-02-13",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10386.html",
+      "organizer_url": "https://www.pokharamarathon.org"
+    },
+    {
+      "id": "aims-worldrunning.org-7113",
+      "name": "AU Jaipur Marathon",
+      "country": "Inde",
+      "start_date": "2027-02-14",
+      "end_date": "2027-02-14",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10175.html",
+      "organizer_url": "https://www.marathonjaipur.com"
+    },
+    {
+      "id": "aims-worldrunning.org-6909",
+      "name": "Bodhgaya Marathon – Run For Global Peace",
+      "country": "Inde",
+      "start_date": "2027-02-14",
+      "end_date": "2027-02-14",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10427.html",
+      "organizer_url": "https://www.bodhgayamarathon.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7313",
+      "name": "Ethio Telecom Lake Hawassa Half Marathon",
+      "country": "Éthiopie",
+      "start_date": "2027-02-14",
+      "end_date": "2027-02-14",
+      "distances": [
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10187.html",
+      "organizer_url": "https://www.ethiopianrun.org"
+    },
+    {
+      "id": "aims-worldrunning.org-7195",
+      "name": "Hyundai Mitja Marató de Barcelona by Brooks",
+      "country": "Espagne",
+      "start_date": "2027-02-14",
+      "end_date": "2027-02-14",
+      "distances": [
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10084.html",
+      "organizer_url": null
+    },
+    {
+      "id": "aims-worldrunning.org-7235",
+      "name": "KIX Senshu International Marathon",
+      "country": "Japon",
+      "start_date": "2027-02-14",
+      "end_date": "2027-02-14",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10193.html",
+      "organizer_url": "http://www.senshu-marathon.jp/"
+    },
+    {
+      "id": "aims-worldrunning.org-7164",
+      "name": "Romeo&Giulietta Run Half Marathon",
+      "country": "Italie",
+      "start_date": "2027-02-14",
+      "end_date": "2027-02-14",
+      "distances": [
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10027.html",
+      "organizer_url": "https://www.romeoegiuliettarunhalfmarathon.it"
+    },
+    {
+      "id": "aims-worldrunning.org-7251",
+      "name": "Split Marathon",
+      "country": "Croatie",
+      "start_date": "2027-02-14",
+      "end_date": "2027-02-14",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10156.html",
+      "organizer_url": "https://www.splitmarathon.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7165",
+      "name": "21K Guadalajara Electrolit nutrido por Granvita",
+      "country": "Mexique",
+      "start_date": "2027-02-21",
+      "end_date": "2027-02-21",
+      "distances": [
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/653.html",
+      "organizer_url": "https://www.medio.maratonguadalajara.org"
+    },
+    {
+      "id": "aims-worldrunning.org-7303",
+      "name": "China Coast Marathon and Half Marathon",
+      "country": "Hong Kong",
+      "start_date": "2027-02-21",
+      "end_date": "2027-02-21",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/636.html",
+      "organizer_url": "https://www.avohk.org"
+    },
+    {
+      "id": "aims-worldrunning.org-7348",
+      "name": "IEM-UEM Kolkata Marathon",
+      "country": "Inde",
+      "start_date": "2027-02-21",
+      "end_date": "2027-02-21",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10498.html",
+      "organizer_url": "https://iemuemkolkatamarathon.org/"
+    },
+    {
+      "id": "aims-worldrunning.org-7281",
+      "name": "KD Amdavad Marathon",
+      "country": "Inde",
+      "start_date": "2027-02-21",
+      "end_date": "2027-02-21",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10513.html",
+      "organizer_url": null
+    },
+    {
+      "id": "aims-worldrunning.org-7315",
+      "name": "Kitakyushu Marathon",
+      "country": "Japon",
+      "start_date": "2027-02-21",
+      "end_date": "2027-02-21",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10041.html",
+      "organizer_url": null
+    },
+    {
+      "id": "aims-worldrunning.org-7167",
+      "name": "Kyoto Marathon",
+      "country": "Japon",
+      "start_date": "2027-02-21",
+      "end_date": "2027-02-21",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/940.html",
+      "organizer_url": "https://www.kyoto-marathon.com/en/"
+    },
+    {
+      "id": "aims-worldrunning.org-7218",
+      "name": "Maratona di San Valentino",
+      "country": "Italie",
+      "start_date": "2027-02-21",
+      "end_date": "2027-02-21",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10052.html",
+      "organizer_url": "https://www.maratonadisanvalentino.it"
+    },
+    {
+      "id": "aims-worldrunning.org-7236",
+      "name": "Maratón CAF Caracas",
+      "country": "Venezuela",
+      "start_date": "2027-02-21",
+      "end_date": "2027-02-21",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/655.html",
+      "organizer_url": "https://www.caf.com/es/especiales/maraton/"
+    },
+    {
+      "id": "aims-worldrunning.org-7168",
+      "name": "Napoli City Half Marathon",
+      "country": "Italie",
+      "start_date": "2027-02-21",
+      "end_date": "2027-02-21",
+      "distances": [
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10060.html",
+      "organizer_url": "https://www.napolirunning.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7169",
+      "name": "Ohme-Hochi 30km Road Race & 10km",
+      "country": "Japon",
+      "start_date": "2027-02-21",
+      "end_date": "2027-02-21",
+      "distances": [
+        "10k"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/651.html",
+      "organizer_url": "https://www.ohme-marathon.jp"
+    },
+    {
+      "id": "aims-worldrunning.org-6919",
+      "name": "Zurich Maratón de Sevilla",
+      "country": "Espagne",
+      "start_date": "2027-02-21",
+      "end_date": "2027-02-21",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/652.html",
+      "organizer_url": null
+    },
+    {
+      "id": "aims-worldrunning.org-7172",
+      "name": "Tel Aviv Bank Leumi Marathon",
+      "country": "Israël",
+      "start_date": "2027-02-26",
+      "end_date": "2027-02-26",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/683.html",
+      "organizer_url": "https://www.tlvmarathon.co.il"
+    },
+    {
+      "id": "aims-worldrunning.org-7120",
+      "name": "TUI Cyprus Marathon",
+      "country": "Chypre",
+      "start_date": "2027-02-27",
+      "end_date": "2027-02-28",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10164.html",
+      "organizer_url": "https://www.cyprusmarathon.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7316",
+      "name": "Cognizant New Delhi Marathon",
+      "country": "Inde",
+      "start_date": "2027-02-28",
+      "end_date": "2027-02-28",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10167.html",
+      "organizer_url": "https://www.newdelhimarathon.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7312",
+      "name": "Daegu Marathon",
+      "country": "Corée du Sud",
+      "start_date": "2027-02-28",
+      "end_date": "2027-02-28",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/698.html",
+      "organizer_url": "https://daegu.go.kr/daegumarathon/"
+    },
+    {
+      "id": "aims-worldrunning.org-7215",
+      "name": "Malta Marathon",
+      "country": "Malte",
+      "start_date": "2027-02-28",
+      "end_date": "2027-02-28",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/895.html",
+      "organizer_url": "https://www.maltamarathon.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7522",
+      "name": "NK Nongkhai Marathon",
+      "country": "Thaïlande",
+      "start_date": "2027-02-28",
+      "end_date": "2027-02-28",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/20175.html",
+      "organizer_url": null
+    },
+    {
+      "id": "aims-worldrunning.org-7170",
+      "name": "Osaka Marathon",
+      "country": "Japon",
+      "start_date": "2027-02-28",
+      "end_date": "2027-02-28",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/874.html",
+      "organizer_url": "https://www.osaka-marathon.com/2026/en/"
+    },
+    {
+      "id": "aims-worldrunning.org-7436",
+      "name": "Saipan Marathon",
+      "country": "Îles Mariannes du Nord",
+      "start_date": "2027-03-06",
+      "end_date": "2027-03-06",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10202.html",
+      "organizer_url": null
+    },
+    {
+      "id": "aims-worldrunning.org-7201",
+      "name": "EDP Lisbon Half Marathon",
+      "country": "Portugal",
+      "start_date": "2027-03-07",
+      "end_date": "2027-03-07",
+      "distances": [
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/680.html",
+      "organizer_url": "https://www.maratonaclubedeportugal.com/en/corrida-marco-2022/edp-lisbon-half-marathon/"
+    },
+    {
+      "id": "aims-worldrunning.org-7435",
+      "name": "Maratón Internacional Lala",
+      "country": "Mexique",
+      "start_date": "2027-03-07",
+      "end_date": "2027-03-07",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/664.html",
+      "organizer_url": "https://www.maratonlala.org"
+    },
+    {
+      "id": "aims-worldrunning.org-7220",
+      "name": "Nanshan Taipei Freeway Marathon",
+      "country": "Taïwan",
+      "start_date": "2027-03-07",
+      "end_date": "2027-03-07",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10143.html",
+      "organizer_url": "https://www.taipeifreewaymarathon.com/index.php"
+    },
+    {
+      "id": "aims-worldrunning.org-7232",
+      "name": "Tainan Half Marathon",
+      "country": "Taïwan",
+      "start_date": "2027-03-07",
+      "end_date": "2027-03-07",
+      "distances": [
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10240.html",
+      "organizer_url": "https://www.tainanhalfmarathon.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7208",
+      "name": "Tokyo Marathon",
+      "country": "Japon",
+      "start_date": "2027-03-07",
+      "end_date": "2027-03-07",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/660.html",
+      "organizer_url": "https://www.marathon.tokyo/en/"
+    },
+    {
+      "id": "aims-worldrunning.org-7112",
+      "name": "Vientiane International Half Marathon",
+      "country": "Laos",
+      "start_date": "2027-03-07",
+      "end_date": "2027-03-07",
+      "distances": [
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10440.html",
+      "organizer_url": "https://www.efglaos.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7240",
+      "name": "21st Warsaw Half Marathon",
+      "country": "Pologne",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-14",
+      "distances": [
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10066.html",
+      "organizer_url": null
+    },
+    {
+      "id": "aims-worldrunning.org-7314",
+      "name": "Indore Marathon",
+      "country": "Inde",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-14",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10387.html",
+      "organizer_url": "https://www.indoremarathon.in"
+    },
+    {
+      "id": "aims-worldrunning.org-7179",
+      "name": "Nagoya Women’s Marathon",
+      "country": "Japon",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-14",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/672.html",
+      "organizer_url": null
+    },
+    {
+      "id": "aims-worldrunning.org-7321",
+      "name": "Tokushima Marathon",
+      "country": "Japon",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-14",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10072.html",
+      "organizer_url": "https://www.tokushima-marathon.jp"
+    },
+    {
+      "id": "aims-worldrunning.org-7174",
+      "name": "Zurich Marató de Barcelona",
+      "country": "Espagne",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-14",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/682.html",
+      "organizer_url": "https://www.zurichmaratobarcelona.es"
+    },
+    {
+      "id": "aims-worldrunning.org-7317",
+      "name": "Sahara Marathon",
+      "country": "Algérie",
+      "start_date": "2027-03-16",
+      "end_date": "2027-03-16",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/662.html",
+      "organizer_url": "https://www.saharamarathon.org"
+    },
+    {
+      "id": "aims-worldrunning.org-7319",
+      "name": "Jerusalem Marathon, Half & 10k",
+      "country": "Israël",
+      "start_date": "2027-03-19",
+      "end_date": "2027-03-19",
+      "distances": [
+        "marathon",
+        "half",
+        "10k"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/674.html",
+      "organizer_url": "https://www.jerusalem-marathon.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7318",
+      "name": "Chongqing International Marathon",
+      "country": "Chine",
+      "start_date": "2027-03-21",
+      "end_date": "2027-03-21",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10305.html",
+      "organizer_url": "https://www.cqmarathon.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7252",
+      "name": "Danang International Marathon",
+      "country": "Vietnam",
+      "start_date": "2027-03-21",
+      "end_date": "2027-03-21",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10058.html",
+      "organizer_url": "https://www.rundanang.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7322",
+      "name": "Malta’s La Valette Marathon",
+      "country": "Malte",
+      "start_date": "2027-03-21",
+      "end_date": "2027-03-21",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10369.html",
+      "organizer_url": "https://www.lavalettemarathon.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7371",
+      "name": "Miri Marathon",
+      "country": "Malaisie",
+      "start_date": "2027-03-21",
+      "end_date": "2027-03-21",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10365.html",
+      "organizer_url": "https://www.marathonmiri.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7231",
+      "name": "New Taipei City Wan Jin Shi Marathon",
+      "country": "Taïwan",
+      "start_date": "2027-03-21",
+      "end_date": "2027-03-21",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/1152.html",
+      "organizer_url": "https://www.wanjinshi-marathon.com.tw"
+    },
+    {
+      "id": "aims-worldrunning.org-7211",
+      "name": "Seoul Marathon",
+      "country": "Corée du Sud",
+      "start_date": "2027-03-21",
+      "end_date": "2027-03-21",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/677.html",
+      "organizer_url": "https://www.seoul-marathon.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7426",
+      "name": "Standard Chartered Stanley Marathon",
+      "country": "Îles Malouines",
+      "start_date": "2027-03-21",
+      "end_date": "2027-03-21",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/678.html",
+      "organizer_url": "https://www.sc.com/fk/marathon"
+    },
+    {
+      "id": "aims-worldrunning.org-7396",
+      "name": "Swansea Half Marathon",
+      "country": "Royaume-Uni",
+      "start_date": "2027-03-21",
+      "end_date": "2027-03-21",
+      "distances": [
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10119.html",
+      "organizer_url": null
+    },
+    {
+      "id": "aims-worldrunning.org-6836",
+      "name": "Lumbini Peace Marathon Running Around Buddha’s Home",
+      "country": "Népal",
+      "start_date": "2027-03-22",
+      "end_date": "2027-03-22",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10479.html",
+      "organizer_url": "https://www.lumbinipeacemarathon.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7376",
+      "name": "Colombo Marathon",
+      "country": "Sri Lanka",
+      "start_date": "2027-03-25",
+      "end_date": "2027-03-25",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/20160.html",
+      "organizer_url": null
+    },
+    {
+      "id": "aims-worldrunning.org-7222",
+      "name": "Sihanoukville International Half Marathon",
+      "country": "Cambodge",
+      "start_date": "2027-03-28",
+      "end_date": "2027-03-28",
+      "distances": [
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/673.html",
+      "organizer_url": "https://www.cambodia-events.org"
+    },
+    {
+      "id": "aims-worldrunning.org-7370",
+      "name": "Spiritual Marathon of Fez",
+      "country": "Maroc",
+      "start_date": "2027-03-28",
+      "end_date": "2027-03-28",
+      "distances": [
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10449.html",
+      "organizer_url": null
+    },
+    {
+      "id": "aims-worldrunning.org-7329",
+      "name": "Dead Sea Ultra Marathon",
+      "country": "Jordanie",
+      "start_date": "2027-04-02",
+      "end_date": "2027-04-02",
+      "distances": [
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/696.html",
+      "organizer_url": "https://www.runjordan.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7325",
+      "name": "Runtalya Marathon presented by Fraport TAV",
+      "country": "Turquie",
+      "start_date": "2027-04-02",
+      "end_date": "2027-04-02",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/1003.html",
+      "organizer_url": "https://tursetsports.com/races/runtalya"
+    },
+    {
+      "id": "aims-worldrunning.org-7088",
+      "name": "Generali Prague Half Marathon",
+      "country": "Tchéquie",
+      "start_date": "2027-04-03",
+      "end_date": "2027-04-03",
+      "distances": [
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/684.html",
+      "organizer_url": "https://www.runczech.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7192",
+      "name": "XM Limassol Marathon",
+      "country": "Chypre",
+      "start_date": "2027-04-03",
+      "end_date": "2027-04-04",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10374.html",
+      "organizer_url": "https://www.limassolmarathon.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7175",
+      "name": "Generali Berlin Half Marathon",
+      "country": "Allemagne",
+      "start_date": "2027-04-04",
+      "end_date": "2027-04-04",
+      "distances": [
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/694.html",
+      "organizer_url": "https://www.generali-berliner-halbmarathon.de"
+    },
+    {
+      "id": "aims-worldrunning.org-7191",
+      "name": "Hobart Marathon Festival",
+      "country": "Australie",
+      "start_date": "2027-04-04",
+      "end_date": "2027-04-04",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10488.html",
+      "organizer_url": "https://www.hobartmarathon.com.au"
+    },
+    {
+      "id": "aims-worldrunning.org-7003",
+      "name": "International Marathon Alexander the Great",
+      "country": "Grèce",
+      "start_date": "2027-04-04",
+      "end_date": "2027-04-04",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/688.html",
+      "organizer_url": null
+    },
+    {
+      "id": "aims-worldrunning.org-7180",
+      "name": "Maraton Cartago",
+      "country": "Costa Rica",
+      "start_date": "2027-04-04",
+      "end_date": "2027-04-04",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10225.html",
+      "organizer_url": "https://www.grupopublicitariocr.net"
+    },
+    {
+      "id": "aims-worldrunning.org-7196",
+      "name": "Milano Marathon",
+      "country": "Italie",
+      "start_date": "2027-04-04",
+      "end_date": "2027-04-04",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/702.html",
+      "organizer_url": "https://www.milanomarathon.it/en/"
+    },
+    {
+      "id": "aims-worldrunning.org-7198",
+      "name": "Movistar Madrid Medio Maratón",
+      "country": "Espagne",
+      "start_date": "2027-04-04",
+      "end_date": "2027-04-04",
+      "distances": [
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/689.html",
+      "organizer_url": "https://www.mediomaratonmadrid.es"
+    },
+    {
+      "id": "aims-worldrunning.org-7213",
+      "name": "42nd Telekom Vivicittá Spring Half Marathon",
+      "country": "Hongrie",
+      "start_date": "2027-04-10",
+      "end_date": "2027-04-11",
+      "distances": [
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10013.html",
+      "organizer_url": null
+    },
+    {
+      "id": "aims-worldrunning.org-7327",
+      "name": "Canberra Times Marathon Festival",
+      "country": "Australie",
+      "start_date": "2027-04-10",
+      "end_date": "2027-04-11",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10053.html",
+      "organizer_url": "https://solemotive.com/pages/canberra-marathon"
+    },
+    {
+      "id": "aims-worldrunning.org-7197",
+      "name": "NN Marathon Rotterdam",
+      "country": "Pays-Bas",
+      "start_date": "2027-04-10",
+      "end_date": "2027-04-11",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/701.html",
+      "organizer_url": "https://www.nnmarathonrotterdam.nl"
+    },
+    {
+      "id": "aims-worldrunning.org-7336",
+      "name": "Pardubice Wine Half Marathon",
+      "country": "Tchéquie",
+      "start_date": "2027-04-10",
+      "end_date": "2027-04-10",
+      "distances": [
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/700.html",
+      "organizer_url": "https://www.pardubickyvinarskypulmaraton.cz"
+    },
+    {
+      "id": "aims-worldrunning.org-7280",
+      "name": "19th PKO Poznań Halfmarathon",
+      "country": "Pologne",
+      "start_date": "2027-04-11",
+      "end_date": "2027-04-11",
+      "distances": [
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/691.html",
+      "organizer_url": "https://www.halfmarathon.poznan.pl"
+    },
+    {
+      "id": "aims-worldrunning.org-7076",
+      "name": "ADAC Marathon Hannover",
+      "country": "Allemagne",
+      "start_date": "2027-04-11",
+      "end_date": "2027-04-11",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10018.html",
+      "organizer_url": "https://www.marathon-hannover.de"
+    },
+    {
+      "id": "aims-worldrunning.org-7324",
+      "name": "Almaty Half Marathon",
+      "country": "Kazakhstan",
+      "start_date": "2027-04-11",
+      "end_date": "2027-04-11",
+      "distances": [
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10328.html",
+      "organizer_url": null
+    },
+    {
+      "id": "aims-worldrunning.org-7194",
+      "name": "Crete Marathon",
+      "country": "Grèce",
+      "start_date": "2027-04-11",
+      "end_date": "2027-04-11",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10171.html",
+      "organizer_url": null
+    },
+    {
+      "id": "aims-worldrunning.org-7203",
+      "name": "Enschede Marathon",
+      "country": "Pays-Bas",
+      "start_date": "2027-04-11",
+      "end_date": "2027-04-11",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/710.html",
+      "organizer_url": "https://www.enschedemarathon.nl"
+    },
+    {
+      "id": "aims-worldrunning.org-6818",
+      "name": "Ochsner Sport Zürich Marathon",
+      "country": "Suisse",
+      "start_date": "2027-04-11",
+      "end_date": "2027-04-11",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/713.html",
+      "organizer_url": "https://www.zuerichmarathon.ch"
+    },
+    {
+      "id": "aims-worldrunning.org-7237",
+      "name": "Patras Half Marathon",
+      "country": "Grèce",
+      "start_date": "2027-04-11",
+      "end_date": "2027-04-11",
+      "distances": [
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10421.html",
+      "organizer_url": null
+    },
+    {
+      "id": "aims-worldrunning.org-7219",
+      "name": "TS Women Run",
+      "country": "Taïwan",
+      "start_date": "2027-04-11",
+      "end_date": "2027-04-11",
+      "distances": [
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10139.html",
+      "organizer_url": "https://www.sportsnet.org.tw"
+    },
+    {
+      "id": "aims-worldrunning.org-7210",
+      "name": "Wizz Air Cluj-Napoca Marathon",
+      "country": "Roumanie",
+      "start_date": "2027-04-11",
+      "end_date": "2027-04-11",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10148.html",
+      "organizer_url": "https://www.maraton-cluj.ro/en"
+    },
+    {
+      "id": "aims-worldrunning.org-7182",
+      "name": "ČSOB Bratislava Marathon",
+      "country": "Slovaquie",
+      "start_date": "2027-04-11",
+      "end_date": "2027-04-11",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/687.html",
+      "organizer_url": "https://www.bratislavamarathon.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7185",
+      "name": "40th Powerade Belgrade Marathon",
+      "country": "Serbie",
+      "start_date": "2027-04-17",
+      "end_date": "2027-04-18",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/1009.html",
+      "organizer_url": "https://www.bgdmarathon.org"
+    },
+    {
+      "id": "aims-worldrunning.org-7330",
+      "name": "Dushanbe International Half Marathon",
+      "country": "Tadjikistan",
+      "start_date": "2027-04-17",
+      "end_date": "2027-04-17",
+      "distances": [
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10042.html",
+      "organizer_url": "https://www.tjkathletics.tj/news.php?news_id=597"
+    },
+    {
+      "id": "aims-worldrunning.org-7438",
+      "name": "Bukidnon International Marathon",
+      "country": "Philippines",
+      "start_date": "2027-04-18",
+      "end_date": "2027-04-18",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10448.html",
+      "organizer_url": "https://www.facebook.com/bukidnonmarathon"
+    },
+    {
+      "id": "aims-worldrunning.org-7374",
+      "name": "Cracovia Marathon",
+      "country": "Pologne",
+      "start_date": "2027-04-18",
+      "end_date": "2027-04-18",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/708.html",
+      "organizer_url": "https://www.cracoviamaraton.pl"
+    },
+    {
+      "id": "aims-worldrunning.org-7335",
+      "name": "Nagano Marathon",
+      "country": "Japon",
+      "start_date": "2027-04-18",
+      "end_date": "2027-04-18",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/703.html",
+      "organizer_url": "https://www.naganomarathon.gr.jp"
+    },
+    {
+      "id": "aims-worldrunning.org-7285",
+      "name": "Padova Marathon",
+      "country": "Italie",
+      "start_date": "2027-04-18",
+      "end_date": "2027-04-18",
+      "distances": [
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/712.html",
+      "organizer_url": "https://www.padovamarathon.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7493",
+      "name": "Rimini Marathon",
+      "country": "Italie",
+      "start_date": "2027-04-18",
+      "end_date": "2027-04-18",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/20170.html",
+      "organizer_url": "https://www.riminimarathon.it"
+    },
+    {
+      "id": "aims-worldrunning.org-7279",
+      "name": "TUI Rhodes Marathon",
+      "country": "Grèce",
+      "start_date": "2027-04-18",
+      "end_date": "2027-04-18",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10089.html",
+      "organizer_url": "https://www.rhodesmarathon.gr"
+    },
+    {
+      "id": "aims-worldrunning.org-7202",
+      "name": "Vienna City Marathon",
+      "country": "Autriche",
+      "start_date": "2027-04-18",
+      "end_date": "2027-04-18",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/706.html",
+      "organizer_url": "https://www.vienna-marathon.com"
+    },
+    {
+      "id": "aims-worldrunning.org-6865",
+      "name": "Boston Marathon presented by Bank of America",
+      "country": "États-Unis",
+      "start_date": "2027-04-19",
+      "end_date": "2027-04-19",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/707.html",
+      "organizer_url": "https://www.baa.org"
+    },
+    {
+      "id": "aims-worldrunning.org-7241",
+      "name": "Fjordkraft Bergen City Marathon",
+      "country": "Norvège",
+      "start_date": "2027-04-24",
+      "end_date": "2027-04-24",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10004.html",
+      "organizer_url": "https://www.bergencitymarathon.no"
+    },
+    {
+      "id": "aims-worldrunning.org-7238",
+      "name": "PKO Gdynia Half Marathon",
+      "country": "Pologne",
+      "start_date": "2027-04-24",
+      "end_date": "2027-04-24",
+      "distances": [
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10134.html",
+      "organizer_url": "https://www.gdyniapolmaraton.pl"
+    },
+    {
+      "id": "aims-worldrunning.org-7255",
+      "name": "Big Sur International Marathon",
+      "country": "États-Unis",
+      "start_date": "2027-04-25",
+      "end_date": "2027-04-25",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/715.html",
+      "organizer_url": "https://www.bigsurmarathon.org"
+    },
+    {
+      "id": "aims-worldrunning.org-7328",
+      "name": "Dalian International Marathon",
+      "country": "Chine",
+      "start_date": "2027-04-25",
+      "end_date": "2027-04-25",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/720.html",
+      "organizer_url": "https://www.dlmls.org"
+    },
+    {
+      "id": "aims-worldrunning.org-7262",
+      "name": "Du Motion-Runners’ Days Dubrovnik (Dubrovnik Half Marathon)",
+      "country": "Croatie",
+      "start_date": "2027-04-25",
+      "end_date": "2027-04-25",
+      "distances": [
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10188.html",
+      "organizer_url": "https://www.du-motion.com/en/home/"
+    },
+    {
+      "id": "aims-worldrunning.org-7205",
+      "name": "Gifu Half Marathon",
+      "country": "Japon",
+      "start_date": "2027-04-25",
+      "end_date": "2027-04-25",
+      "distances": [
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/1122.html",
+      "organizer_url": "http://www.gifu-marathon.jp/index.html"
+    },
+    {
+      "id": "aims-worldrunning.org-7332",
+      "name": "Haspa Marathon Hamburg",
+      "country": "Allemagne",
+      "start_date": "2027-04-25",
+      "end_date": "2027-04-25",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/716.html",
+      "organizer_url": "https://www.haspa-marathon-hamburg.de"
+    },
+    {
+      "id": "aims-worldrunning.org-7190",
+      "name": "Il-Ġirja t'Għawdex",
+      "country": "Malte",
+      "start_date": "2027-04-25",
+      "end_date": "2027-04-25",
+      "distances": [
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10395.html",
+      "organizer_url": "https://www.rungozo.org"
+    },
+    {
+      "id": "aims-worldrunning.org-7239",
+      "name": "Kaunas Marathon",
+      "country": "Lituanie",
+      "start_date": "2027-04-25",
+      "end_date": "2027-04-25",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10109.html",
+      "organizer_url": "https://www.kaunasmarathon.lt"
+    },
+    {
+      "id": "aims-worldrunning.org-7282",
+      "name": "Maratón de Cali",
+      "country": "Colombie",
+      "start_date": "2027-04-25",
+      "end_date": "2027-04-25",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10431.html",
+      "organizer_url": null
+    },
+    {
+      "id": "aims-worldrunning.org-7326",
+      "name": "Poseidon Athens Half Marathon",
+      "country": "Grèce",
+      "start_date": "2027-04-25",
+      "end_date": "2027-04-25",
+      "distances": [
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10414.html",
+      "organizer_url": null
+    },
+    {
+      "id": "aims-worldrunning.org-7245",
+      "name": "Tata Consultancy Services World 10K Bengaluru",
+      "country": "Inde",
+      "start_date": "2027-04-25",
+      "end_date": "2027-04-25",
+      "distances": [
+        "10k"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/744.html",
+      "organizer_url": null
+    },
+    {
+      "id": "aims-worldrunning.org-7333",
+      "name": "Türkiye İş Bankası İstanbul Half Marathon",
+      "country": "Turquie",
+      "start_date": "2027-04-25",
+      "end_date": "2027-04-25",
+      "distances": [
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10054.html",
+      "organizer_url": "https://www.istanbulyarimaratonu.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7248",
+      "name": "Zurich Rock ’n’ Roll Running Series Madrid",
+      "country": "Espagne",
+      "start_date": "2027-04-25",
+      "end_date": "2027-04-25",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/714.html",
+      "organizer_url": "https://www.rocknrollmadridrun.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7291",
+      "name": "Terengganu Marathon",
+      "country": "Malaisie",
+      "start_date": "2027-04-30",
+      "end_date": "2027-05-01",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10515.html",
+      "organizer_url": "https://www.terengganumarathon.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7440",
+      "name": "Kazan Marathon",
+      "country": "Russie",
+      "start_date": "2027-05-01",
+      "end_date": "2027-05-03",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10152.html",
+      "organizer_url": null
+    },
+    {
+      "id": "aims-worldrunning.org-7429",
+      "name": "Brooks Adelaide Marathon Festival",
+      "country": "Australie",
+      "start_date": "2027-05-02",
+      "end_date": "2027-05-02",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/1163.html",
+      "organizer_url": "https://www.adelaidemarathon.com.au"
+    },
+    {
+      "id": "aims-worldrunning.org-7455",
+      "name": "Maratón Internacional de Mendoza",
+      "country": "Argentine",
+      "start_date": "2027-05-02",
+      "end_date": "2027-05-02",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10199.html",
+      "organizer_url": "https://www.maratondemendoza.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7227",
+      "name": "Phoenix Energy Belfast City Marathon",
+      "country": "Royaume-Uni",
+      "start_date": "2027-05-02",
+      "end_date": "2027-05-02",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/1113.html",
+      "organizer_url": "https://www.belfastcitymarathon.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7089",
+      "name": "Prague International Marathon",
+      "country": "Tchéquie",
+      "start_date": "2027-05-02",
+      "end_date": "2027-05-02",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/730.html",
+      "organizer_url": "https://www.runczech.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7341",
+      "name": "Toronto Marathon, Half Marathon, 10k, 5k",
+      "country": "Canada",
+      "start_date": "2027-05-02",
+      "end_date": "2027-05-02",
+      "distances": [
+        "marathon",
+        "half",
+        "5k",
+        "10k"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/724.html",
+      "organizer_url": "https://www.torontomarathon.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7243",
+      "name": "Milton Keynes Marathon & Half Marathon",
+      "country": "Royaume-Uni",
+      "start_date": "2027-05-03",
+      "end_date": "2027-05-03",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/1160.html",
+      "organizer_url": "https://www.mkmarathon.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7244",
+      "name": "Helsinki City Run",
+      "country": "Finlande",
+      "start_date": "2027-05-07",
+      "end_date": "2027-05-08",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/779.html",
+      "organizer_url": "https://www.helsinkicityrun.fi/en"
+    },
+    {
+      "id": "aims-worldrunning.org-7264",
+      "name": "Leiden Marathon",
+      "country": "Pays-Bas",
+      "start_date": "2027-05-08",
+      "end_date": "2027-05-09",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10028.html",
+      "organizer_url": "https://www.marathon.nl"
+    },
+    {
+      "id": "aims-worldrunning.org-7367",
+      "name": "Alliance Bank Borneo International Marathon",
+      "country": "Malaisie",
+      "start_date": "2027-05-09",
+      "end_date": "2027-05-09",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10055.html",
+      "organizer_url": "https://www.borneomarathon.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7233",
+      "name": "Copenhagen Marathon",
+      "country": "Danemark",
+      "start_date": "2027-05-09",
+      "end_date": "2027-05-09",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/736.html",
+      "organizer_url": "https://www.copenhagenmarathon.dk"
+    },
+    {
+      "id": "aims-worldrunning.org-7331",
+      "name": "Diacore Gaborone Marathon",
+      "country": "Botswana",
+      "start_date": "2027-05-09",
+      "end_date": "2027-05-09",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/711.html",
+      "organizer_url": "https://www.diacoregaboronemarathon.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7340",
+      "name": "Generali Genève Marathon",
+      "country": "Suisse",
+      "start_date": "2027-05-09",
+      "end_date": "2027-05-09",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/1153.html",
+      "organizer_url": "https://www.generaligenevemarathon.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7334",
+      "name": "Moscow Half Marathon",
+      "country": "Russie",
+      "start_date": "2027-05-09",
+      "end_date": "2027-05-09",
+      "distances": [
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10189.html",
+      "organizer_url": null
+    },
+    {
+      "id": "aims-worldrunning.org-7345",
+      "name": "New Run Lviv Halfmarathon",
+      "country": "Ukraine",
+      "start_date": "2027-05-09",
+      "end_date": "2027-05-09",
+      "distances": [
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/20156.html",
+      "organizer_url": "https://newrun.com.ua/en/"
+    },
+    {
+      "id": "aims-worldrunning.org-7483",
+      "name": "Pushkin Marathon",
+      "country": "Russie",
+      "start_date": "2027-05-10",
+      "end_date": "2027-05-10",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10320.html",
+      "organizer_url": null
+    },
+    {
+      "id": "aims-worldrunning.org-7283",
+      "name": "Moonlight Half Marathon",
+      "country": "Italie",
+      "start_date": "2027-05-15",
+      "end_date": "2027-05-15",
+      "distances": [
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10049.html",
+      "organizer_url": "https://www.moonlighthalfmarathon.it"
+    },
+    {
+      "id": "aims-worldrunning.org-7037",
+      "name": "Tallinn Women’s Run – Maijooks",
+      "country": "Estonie",
+      "start_date": "2027-05-15",
+      "end_date": "2027-05-16",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10495.html",
+      "organizer_url": null
+    },
+    {
+      "id": "aims-worldrunning.org-7247",
+      "name": "The Great Wall Marathon",
+      "country": "Chine",
+      "start_date": "2027-05-15",
+      "end_date": "2027-05-15",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/731.html",
+      "organizer_url": "https://www.great-wall-marathon.com.cn"
+    },
+    {
+      "id": "aims-worldrunning.org-7246",
+      "name": "Three Hearts Marathon",
+      "country": "Slovénie",
+      "start_date": "2027-05-15",
+      "end_date": "2027-05-15",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/732.html",
+      "organizer_url": "https://www.maraton-radenci.si"
+    },
+    {
+      "id": "aims-worldrunning.org-7337",
+      "name": "Maratón de Santiago",
+      "country": "Chili",
+      "start_date": "2027-05-16",
+      "end_date": "2027-05-16",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/690.html",
+      "organizer_url": "https://www.maratondesantiago.cl"
+    },
+    {
+      "id": "aims-worldrunning.org-7441",
+      "name": "Lanzhou Marathon",
+      "country": "Chine",
+      "start_date": "2027-05-23",
+      "end_date": "2027-05-23",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/1157.html",
+      "organizer_url": "https://www.lzmarathon.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7242",
+      "name": "Salzburg Marathon",
+      "country": "Autriche",
+      "start_date": "2027-05-23",
+      "end_date": "2027-05-23",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10001.html",
+      "organizer_url": "https://www.salzburg-marathon.at"
+    },
+    {
+      "id": "aims-worldrunning.org-7254",
+      "name": "WVV Marathon Wuerzburg",
+      "country": "Allemagne",
+      "start_date": "2027-05-23",
+      "end_date": "2027-05-23",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/733.html",
+      "organizer_url": "https://www.wuerzburg-marathon.de"
+    },
+    {
+      "id": "aims-worldrunning.org-7431",
+      "name": "﻿﻿Lima 42k Marathon",
+      "country": "Pérou",
+      "start_date": "2027-05-23",
+      "end_date": "2027-05-23",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/734.html",
+      "organizer_url": "https://www.lima42k.com.pe"
+    },
+    {
+      "id": "aims-worldrunning.org-7266",
+      "name": "Maratona da Cidade do Rio de Janeiro",
+      "country": "Brésil",
+      "start_date": "2027-05-27",
+      "end_date": "2027-05-30",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/768.html",
+      "organizer_url": "https://www.maratonadorio.com.br"
+    },
+    {
+      "id": "aims-worldrunning.org-7253",
+      "name": "Tamarack Ottawa Race Weekend",
+      "country": "Canada",
+      "start_date": "2027-05-29",
+      "end_date": "2027-05-30",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/742.html",
+      "organizer_url": "https://www.runottawa.ca"
+    },
+    {
+      "id": "aims-worldrunning.org-6799",
+      "name": "Tenzing Hillary Everest Marathon",
+      "country": "Népal",
+      "start_date": "2027-05-29",
+      "end_date": "2027-05-29",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10475.html",
+      "organizer_url": "https://www.everestmarathon.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7267",
+      "name": "adidas Stockholm Marathon",
+      "country": "Suède",
+      "start_date": "2027-05-29",
+      "end_date": "2027-05-29",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/745.html",
+      "organizer_url": null
+    },
+    {
+      "id": "aims-worldrunning.org-7442",
+      "name": "Madagascar Marathon, Half, 50K & 10K",
+      "country": "Madagascar",
+      "start_date": "2027-05-30",
+      "end_date": "2027-05-30",
+      "distances": [
+        "marathon",
+        "half",
+        "10k"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/1127.html",
+      "organizer_url": "https://www.madagascarmarathon.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7339",
+      "name": "Analog Devices Cork City Marathon, Half Marathon and 10k",
+      "country": "Irlande",
+      "start_date": "2027-06-06",
+      "end_date": "2027-06-06",
+      "distances": [
+        "marathon",
+        "half",
+        "10k"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/751.html",
+      "organizer_url": "https://www.corkcitymarathon.ie"
+    },
+    {
+      "id": "aims-worldrunning.org-7284",
+      "name": "Brisbane Marathon Festival",
+      "country": "Australie",
+      "start_date": "2027-06-06",
+      "end_date": "2027-06-06",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/1162.html",
+      "organizer_url": "https://www.brisbanemarathon.com.au"
+    },
+    {
+      "id": "aims-worldrunning.org-6804",
+      "name": "KLM Aruba Marathon (& 21.1K, 10K, 5K)",
+      "country": "Aruba",
+      "start_date": "2027-06-06",
+      "end_date": "2027-06-06",
+      "distances": [
+        "marathon",
+        "half",
+        "5k",
+        "10k"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10192.html",
+      "organizer_url": "https://www.klmarubamarathon.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7352",
+      "name": "Scenic Half Marathon Chanthaburi",
+      "country": "Thaïlande",
+      "start_date": "2027-06-06",
+      "end_date": "2027-06-06",
+      "distances": [
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10340.html",
+      "organizer_url": "https://www.scenicmarathon.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7265",
+      "name": "Tórshavn Marathon",
+      "country": "Îles Féroé",
+      "start_date": "2027-06-06",
+      "end_date": "2027-06-06",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/796.html",
+      "organizer_url": "https://www.torshavnmarathon.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7263",
+      "name": "Björn Borg Helsinki Half Marathon",
+      "country": "Finlande",
+      "start_date": "2027-06-12",
+      "end_date": "2027-06-12",
+      "distances": [
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10145.html",
+      "organizer_url": "https://www.helsinkihalfmarathon.fi"
+    },
+    {
+      "id": "aims-worldrunning.org-7216",
+      "name": "Laguna Phuket Marathon",
+      "country": "Thaïlande",
+      "start_date": "2027-06-12",
+      "end_date": "2027-06-14",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/752.html",
+      "organizer_url": "https://www.phuketmarathon.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7347",
+      "name": "Score Marathon",
+      "country": "Malaisie",
+      "start_date": "2027-06-12",
+      "end_date": "2027-06-13",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10445.html",
+      "organizer_url": null
+    },
+    {
+      "id": "aims-worldrunning.org-7398",
+      "name": "Wroclaw Night Half Marathon",
+      "country": "Pologne",
+      "start_date": "2027-06-12",
+      "end_date": "2027-06-12",
+      "distances": [
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10088.html",
+      "organizer_url": "https://mcs.wroc.pl/kontakt-polmaraton"
+    },
+    {
+      "id": "aims-worldrunning.org-7361",
+      "name": "Kigali International Peace Marathon",
+      "country": "Rwanda",
+      "start_date": "2027-06-13",
+      "end_date": "2027-06-13",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/741.html",
+      "organizer_url": "https://www.kigalimarathon.org"
+    },
+    {
+      "id": "aims-worldrunning.org-7223",
+      "name": "Phnom Penh International Half Marathon",
+      "country": "Cambodge",
+      "start_date": "2027-06-13",
+      "end_date": "2027-06-13",
+      "distances": [
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10059.html",
+      "organizer_url": "https://www.cambodia-events.org"
+    },
+    {
+      "id": "aims-worldrunning.org-7363",
+      "name": "Quito 15K/21K Race",
+      "country": "Équateur",
+      "start_date": "2027-06-13",
+      "end_date": "2027-06-13",
+      "distances": [
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/747.html",
+      "organizer_url": "https://www.quito15krace.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7443",
+      "name": "Rottnest Running Festival",
+      "country": "Australie",
+      "start_date": "2027-06-13",
+      "end_date": "2027-06-13",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10172.html",
+      "organizer_url": "https://www.wamc.org.au"
+    },
+    {
+      "id": "aims-worldrunning.org-7273",
+      "name": "Midnight Sun Marathon",
+      "country": "Norvège",
+      "start_date": "2027-06-19",
+      "end_date": "2027-06-19",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/762.html",
+      "organizer_url": "https://www.msm.no"
+    },
+    {
+      "id": "aims-worldrunning.org-7439",
+      "name": "Indonesia Women Half Marathon",
+      "country": "Indonésie",
+      "start_date": "2027-06-20",
+      "end_date": "2027-06-20",
+      "distances": [
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10455.html",
+      "organizer_url": "https://www.indonesiawomenhalfmarathon.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7091",
+      "name": "Mandiri Jogja Marathon",
+      "country": "Indonésie",
+      "start_date": "2027-06-20",
+      "end_date": "2027-06-20",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10499.html",
+      "organizer_url": null
+    },
+    {
+      "id": "aims-worldrunning.org-7358",
+      "name": "Waterford Viking Marathon",
+      "country": "Irlande",
+      "start_date": "2027-06-20",
+      "end_date": "2027-06-20",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10103.html",
+      "organizer_url": "https://www.waterfordvikingmarathon.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7409",
+      "name": "Suzuki Midnight Sun Run",
+      "country": "Islande",
+      "start_date": "2027-06-24",
+      "end_date": "2027-06-24",
+      "distances": [
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/1112.html",
+      "organizer_url": null
+    },
+    {
+      "id": "aims-worldrunning.org-7432",
+      "name": "BMW Tangamanga International Marathon",
+      "country": "Mexique",
+      "start_date": "2027-06-27",
+      "end_date": "2027-06-27",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/761.html",
+      "organizer_url": "https://www.maratontangamanga.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7353",
+      "name": "Volcano Marathon",
+      "country": "Chili",
+      "start_date": "2027-06-27",
+      "end_date": "2027-06-27",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10063.html",
+      "organizer_url": "https://www.volcanomarathon.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7456",
+      "name": "hella hamburg half marathon",
+      "country": "Allemagne",
+      "start_date": "2027-06-27",
+      "end_date": "2027-06-27",
+      "distances": [
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10150.html",
+      "organizer_url": "https://www.hamburg-halbmarathon.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7373",
+      "name": "Gornergrat Zermatt Marathon",
+      "country": "Suisse",
+      "start_date": "2027-07-02",
+      "end_date": "2027-07-03",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/767.html",
+      "organizer_url": "https://www.zermattmarathon.ch"
+    },
+    {
+      "id": "aims-worldrunning.org-7354",
+      "name": "ASICS Gold Coast Marathon",
+      "country": "Australie",
+      "start_date": "2027-07-03",
+      "end_date": "2027-07-04",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/765.html",
+      "organizer_url": "https://www.goldcoastmarathon.com.au"
+    },
+    {
+      "id": "aims-worldrunning.org-7377",
+      "name": "Victoria Falls Marathon",
+      "country": "Zimbabwe",
+      "start_date": "2027-07-04",
+      "end_date": "2027-07-04",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/788.html",
+      "organizer_url": "https://www.vicfallsmarathon.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7449",
+      "name": "Nong Khai Running Festival",
+      "country": "Thaïlande",
+      "start_date": "2027-07-10",
+      "end_date": "2027-07-11",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10500.html",
+      "organizer_url": null
+    },
+    {
+      "id": "aims-worldrunning.org-7368",
+      "name": "7 Cairns Marathon Festival",
+      "country": "Australie",
+      "start_date": "2027-07-11",
+      "end_date": "2027-07-11",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10420.html",
+      "organizer_url": null
+    },
+    {
+      "id": "aims-worldrunning.org-7404",
+      "name": "Tigerhill India Marathon",
+      "country": "Inde",
+      "start_date": "2027-07-17",
+      "end_date": "2027-07-17",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/20165.html",
+      "organizer_url": null
+    },
+    {
+      "id": "aims-worldrunning.org-6524",
+      "name": "Airlie Beach Marathon Festival",
+      "country": "Australie",
+      "start_date": "2027-07-18",
+      "end_date": "2027-07-18",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10319.html",
+      "organizer_url": "https://www.runairlie.com.au"
+    },
+    {
+      "id": "aims-worldrunning.org-7359",
+      "name": "media maratón de Bogotá",
+      "country": "Colombie",
+      "start_date": "2027-07-25",
+      "end_date": "2027-07-25",
+      "distances": [
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/774.html",
+      "organizer_url": "https://www.mediamaratonbogota.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7356",
+      "name": "North Pole Marathon",
+      "country": "Pôle Nord",
+      "start_date": "2027-08-01",
+      "end_date": "2027-08-01",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/695.html",
+      "organizer_url": "https://www.npmarathon.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7372",
+      "name": "Sunshine Coast Marathon Festival",
+      "country": "Australie",
+      "start_date": "2027-08-01",
+      "end_date": "2027-08-01",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10019.html",
+      "organizer_url": "https://www.sunshinecoastmarathon.com.au"
+    },
+    {
+      "id": "aims-worldrunning.org-7207",
+      "name": "adidas Panama City Marathon",
+      "country": "Panama",
+      "start_date": "2027-08-01",
+      "end_date": "2027-08-01",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10504.html",
+      "organizer_url": null
+    },
+    {
+      "id": "aims-worldrunning.org-7250",
+      "name": "Siberian International Marathon",
+      "country": "Russie",
+      "start_date": "2027-08-07",
+      "end_date": "2027-08-07",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/778.html",
+      "organizer_url": null
+    },
+    {
+      "id": "aims-worldrunning.org-7380",
+      "name": "Angkor Empire Marathon",
+      "country": "Cambodge",
+      "start_date": "2027-08-08",
+      "end_date": "2027-08-08",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10008.html",
+      "organizer_url": "https://www.cambodia-events.org"
+    },
+    {
+      "id": "aims-worldrunning.org-7383",
+      "name": "Sarawak Energy Marathon",
+      "country": "Malaisie",
+      "start_date": "2027-08-08",
+      "end_date": "2027-08-08",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10458.html",
+      "organizer_url": null
+    },
+    {
+      "id": "aims-worldrunning.org-7451",
+      "name": "Taiping Half Marathon",
+      "country": "Malaisie",
+      "start_date": "2027-08-08",
+      "end_date": "2027-08-08",
+      "distances": [
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10459.html",
+      "organizer_url": "https://www.taipinghalfmarathon.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7379",
+      "name": "Dadi Prakashmani Abu Half Marathon",
+      "country": "Inde",
+      "start_date": "2027-08-10",
+      "end_date": "2027-08-10",
+      "distances": [
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10306.html",
+      "organizer_url": "https://www.abumarathon.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7063",
+      "name": "Maldives Half Marathon",
+      "country": "Maldives",
+      "start_date": "2027-08-13",
+      "end_date": "2027-08-13",
+      "distances": [
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10497.html",
+      "organizer_url": null
+    },
+    {
+      "id": "aims-worldrunning.org-7482",
+      "name": "CRDB Bank Marathon",
+      "country": "Tanzanie",
+      "start_date": "2027-08-15",
+      "end_date": "2027-08-15",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10350.html",
+      "organizer_url": "https://www.crdbbankfoundation.co.tz"
+    },
+    {
+      "id": "aims-worldrunning.org-7385",
+      "name": "Paavo Nurmi Marathon, Half and 10k",
+      "country": "Finlande",
+      "start_date": "2027-08-20",
+      "end_date": "2027-08-21",
+      "distances": [
+        "marathon",
+        "half",
+        "10k"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/763.html",
+      "organizer_url": "https://www.paavonurmimarathon.fi"
+    },
+    {
+      "id": "aims-worldrunning.org-7401",
+      "name": "Islandsbanki Reykjavik Marathon",
+      "country": "Islande",
+      "start_date": "2027-08-21",
+      "end_date": "2027-08-21",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/780.html",
+      "organizer_url": "https://www.rmi.is/en/"
+    },
+    {
+      "id": "aims-worldrunning.org-7450",
+      "name": "Songkhla Marathon",
+      "country": "Thaïlande",
+      "start_date": "2027-08-21",
+      "end_date": "2027-08-21",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10390.html",
+      "organizer_url": "https://www.songkhlamarathon.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7406",
+      "name": "adidas Stockholm Half Marathon",
+      "country": "Suède",
+      "start_date": "2027-08-21",
+      "end_date": "2027-08-21",
+      "distances": [
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/808.html",
+      "organizer_url": null
+    },
+    {
+      "id": "aims-worldrunning.org-7384",
+      "name": "Björn Borg Helsinki Marathon",
+      "country": "Finlande",
+      "start_date": "2027-08-28",
+      "end_date": "2027-08-28",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10198.html",
+      "organizer_url": "https://www.helsinkimarathon.fi"
+    },
+    {
+      "id": "aims-worldrunning.org-7445",
+      "name": "NMDC Hyderabad Marathon powered by IDFC FIRST Bank",
+      "country": "Inde",
+      "start_date": "2027-08-28",
+      "end_date": "2027-08-28",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10253.html",
+      "organizer_url": null
+    },
+    {
+      "id": "aims-worldrunning.org-7349",
+      "name": "Stavanger Marathon",
+      "country": "Norvège",
+      "start_date": "2027-08-28",
+      "end_date": "2027-08-28",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10144.html",
+      "organizer_url": null
+    },
+    {
+      "id": "aims-worldrunning.org-7446",
+      "name": "Abbott Longford Marathon",
+      "country": "Irlande",
+      "start_date": "2027-08-29",
+      "end_date": "2027-08-29",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/785.html",
+      "organizer_url": null
+    },
+    {
+      "id": "aims-worldrunning.org-7400",
+      "name": "Maratón Internacional de Asunción",
+      "country": "Paraguay",
+      "start_date": "2027-08-29",
+      "end_date": "2027-08-29",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/786.html",
+      "organizer_url": "https://www.maratondeasuncion.com.py"
+    },
+    {
+      "id": "aims-worldrunning.org-7447",
+      "name": "Maratón de la Ciudad de México Telcel",
+      "country": "Mexique",
+      "start_date": "2027-08-29",
+      "end_date": "2027-08-29",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/790.html",
+      "organizer_url": null
+    },
+    {
+      "id": "aims-worldrunning.org-7448",
+      "name": "Mumbai Half Marathon",
+      "country": "Inde",
+      "start_date": "2027-08-29",
+      "end_date": "2027-08-29",
+      "distances": [
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10209.html",
+      "organizer_url": "https://www.mumbaihalfmarathon.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7399",
+      "name": "42nd Wizz Air Budapest Half Marathon",
+      "country": "Hongrie",
+      "start_date": "2027-09-05",
+      "end_date": "2027-09-05",
+      "distances": [
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/802.html",
+      "organizer_url": null
+    },
+    {
+      "id": "aims-worldrunning.org-7492",
+      "name": "Pushkin – St Petersburg Marathon",
+      "country": "Russie",
+      "start_date": "2027-09-05",
+      "end_date": "2027-09-05",
+      "distances": [
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10356.html",
+      "organizer_url": null
+    },
+    {
+      "id": "aims-worldrunning.org-7474",
+      "name": "Vedanta Zinc City Half Marathon",
+      "country": "Inde",
+      "start_date": "2027-09-05",
+      "end_date": "2027-09-05",
+      "distances": [
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10437.html",
+      "organizer_url": "https://vedantazchm.abcr.in/"
+    },
+    {
+      "id": "aims-worldrunning.org-7067",
+      "name": "Watlaharnrai Half Marathon",
+      "country": "Thaïlande",
+      "start_date": "2027-09-05",
+      "end_date": "2027-09-05",
+      "distances": [
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10494.html",
+      "organizer_url": "https://www.facebook.com/Watlaharnraihalfmarathon"
+    },
+    {
+      "id": "aims-worldrunning.org-7467",
+      "name": "Ladakh Marathon & Ultra",
+      "country": "Inde",
+      "start_date": "2027-09-09",
+      "end_date": "2027-09-12",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10077.html",
+      "organizer_url": "https://www.ladakhmarathon.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7411",
+      "name": "Jungfrau-Marathon",
+      "country": "Suisse",
+      "start_date": "2027-09-10",
+      "end_date": "2027-09-11",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/798.html",
+      "organizer_url": "https://www.jungfrau-marathon.ch"
+    },
+    {
+      "id": "aims-worldrunning.org-7355",
+      "name": "Swedbank Tallinn Marathon, Relay Marathon, Half, 10K & 5K",
+      "country": "Estonie",
+      "start_date": "2027-09-10",
+      "end_date": "2027-09-12",
+      "distances": [
+        "marathon",
+        "half",
+        "5k",
+        "10k"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/805.html",
+      "organizer_url": "https://www.tallinnmarathon.ee"
+    },
+    {
+      "id": "aims-worldrunning.org-7394",
+      "name": "Kota Bharu Half Marathon",
+      "country": "Malaisie",
+      "start_date": "2027-09-11",
+      "end_date": "2027-09-11",
+      "distances": [
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10463.html",
+      "organizer_url": null
+    },
+    {
+      "id": "aims-worldrunning.org-7369",
+      "name": "Volksbank-Münster-Marathon",
+      "country": "Allemagne",
+      "start_date": "2027-09-12",
+      "end_date": "2027-09-12",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/1115.html",
+      "organizer_url": "https://www.volksbank-muenster-marathon.de"
+    },
+    {
+      "id": "aims-worldrunning.org-7516",
+      "name": "Greifenseelauf Uster",
+      "country": "Suisse",
+      "start_date": "2027-09-18",
+      "end_date": "2027-09-18",
+      "distances": [
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10234.html",
+      "organizer_url": "https://www.greifenseelauf.ch"
+    },
+    {
+      "id": "aims-worldrunning.org-7393",
+      "name": "Copenhagen Half Marathon",
+      "country": "Danemark",
+      "start_date": "2027-09-19",
+      "end_date": "2027-09-19",
+      "distances": [
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/803.html",
+      "organizer_url": "https://cphhalf.dk/en/"
+    },
+    {
+      "id": "aims-worldrunning.org-7407",
+      "name": "Hyundai Porto Half Marathon",
+      "country": "Portugal",
+      "start_date": "2027-09-19",
+      "end_date": "2027-09-19",
+      "distances": [
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/810.html",
+      "organizer_url": "https://www.meiamaratonadoporto.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7422",
+      "name": "Maratonina Città di Udine",
+      "country": "Italie",
+      "start_date": "2027-09-19",
+      "end_date": "2027-09-19",
+      "distances": [
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/826.html",
+      "organizer_url": "https://www.maratoninadiudine.it"
+    },
+    {
+      "id": "aims-worldrunning.org-7397",
+      "name": "Chisinau International Marathon",
+      "country": "Moldavie",
+      "start_date": "2027-09-25",
+      "end_date": "2027-09-26",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10135.html",
+      "organizer_url": "https://www.marathon.md"
+    },
+    {
+      "id": "aims-worldrunning.org-7484",
+      "name": "Galaxy Vladivostok Marathon",
+      "country": "Russie",
+      "start_date": "2027-09-25",
+      "end_date": "2027-09-25",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10206.html",
+      "organizer_url": null
+    },
+    {
+      "id": "aims-worldrunning.org-7497",
+      "name": "Kathmandu Marathon",
+      "country": "Népal",
+      "start_date": "2027-09-25",
+      "end_date": "2027-09-25",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10405.html",
+      "organizer_url": "https://www.kathmandumarathon.com.np"
+    },
+    {
+      "id": "aims-worldrunning.org-7454",
+      "name": "StraLugano",
+      "country": "Suisse",
+      "start_date": "2027-09-25",
+      "end_date": "2027-09-26",
+      "distances": [
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10327.html",
+      "organizer_url": "https://www.stralugano.ch"
+    },
+    {
+      "id": "aims-worldrunning.org-7507",
+      "name": "Wipro Bengaluru Marathon",
+      "country": "Inde",
+      "start_date": "2027-09-25",
+      "end_date": "2027-09-26",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10155.html",
+      "organizer_url": "https://www.bengalurumarathon.in"
+    },
+    {
+      "id": "aims-worldrunning.org-7408",
+      "name": "27th International WACHAUmarathon",
+      "country": "Autriche",
+      "start_date": "2027-09-26",
+      "end_date": "2027-09-26",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/812.html",
+      "organizer_url": "https://www.wachaumarathon.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7421",
+      "name": "49th Warsaw Marathon",
+      "country": "Pologne",
+      "start_date": "2027-09-26",
+      "end_date": "2027-09-26",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10017.html",
+      "organizer_url": null
+    },
+    {
+      "id": "aims-worldrunning.org-7418",
+      "name": "Generali Berlin-Marathon",
+      "country": "Allemagne",
+      "start_date": "2027-09-26",
+      "end_date": "2027-09-26",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/822.html",
+      "organizer_url": "https://www.generali-berlin-marathon.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7424",
+      "name": "H.C. Andersen Marathon",
+      "country": "Danemark",
+      "start_date": "2027-09-26",
+      "end_date": "2027-09-26",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/818.html",
+      "organizer_url": "https://www.hcamarathon.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7423",
+      "name": "Loch Ness Marathon",
+      "country": "Royaume-Uni",
+      "start_date": "2027-09-26",
+      "end_date": "2027-09-26",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/821.html",
+      "organizer_url": "https://www.caledoniangroupevents.co.uk/loch-ness-marathon"
+    },
+    {
+      "id": "aims-worldrunning.org-7477",
+      "name": "Tartu City Marathon",
+      "country": "Estonie",
+      "start_date": "2027-10-02",
+      "end_date": "2027-10-02",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10050.html",
+      "organizer_url": "https://www.tartumaraton.ee"
+    },
+    {
+      "id": "aims-worldrunning.org-7258",
+      "name": "Sekhon Indian Air Force Marathon (SIM)",
+      "country": "Inde",
+      "start_date": "2027-10-03",
+      "end_date": "2027-10-03",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10508.html",
+      "organizer_url": null
+    },
+    {
+      "id": "aims-worldrunning.org-7471",
+      "name": "42nd SPAR Budapest Marathon",
+      "country": "Hongrie",
+      "start_date": "2027-10-09",
+      "end_date": "2027-10-10",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/838.html",
+      "organizer_url": null
+    },
+    {
+      "id": "aims-worldrunning.org-7487",
+      "name": "EDP Lisbon Marathon",
+      "country": "Portugal",
+      "start_date": "2027-10-09",
+      "end_date": "2027-10-09",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/827.html",
+      "organizer_url": "https://www.maratonaclubedeportugal.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7357",
+      "name": "3 Country Sparkasse Marathon",
+      "country": "Autriche",
+      "start_date": "2027-10-10",
+      "end_date": "2027-10-10",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/839.html",
+      "organizer_url": "https://www.sparkasse-3-laender-marathon.at"
+    },
+    {
+      "id": "aims-worldrunning.org-7457",
+      "name": "Bank of America Chicago Marathon",
+      "country": "États-Unis",
+      "start_date": "2027-10-10",
+      "end_date": "2027-10-10",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/1143.html",
+      "organizer_url": null
+    },
+    {
+      "id": "aims-worldrunning.org-7486",
+      "name": "Hyundai Lisbon Half Marathon",
+      "country": "Portugal",
+      "start_date": "2027-10-10",
+      "end_date": "2027-10-10",
+      "distances": [
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10452.html",
+      "organizer_url": "https://www.maratonaclubedeportugal.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7116",
+      "name": "Royal Victoria Marathon",
+      "country": "Canada",
+      "start_date": "2027-10-10",
+      "end_date": "2027-10-10",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/833.html",
+      "organizer_url": "https://www.runvictoriamarathon.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7513",
+      "name": "Zagreb Marathon, Half and 10K",
+      "country": "Croatie",
+      "start_date": "2027-10-10",
+      "end_date": "2027-10-10",
+      "distances": [
+        "marathon",
+        "half",
+        "10k"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/840.html",
+      "organizer_url": "https://www.zagreb-marathon.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7417",
+      "name": "ActivePulse Chattogram International Marathon",
+      "country": "Bangladesh",
+      "start_date": "2027-10-15",
+      "end_date": "2027-10-15",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/20167.html",
+      "organizer_url": null
+    },
+    {
+      "id": "aims-worldrunning.org-7007",
+      "name": "International Thessaloniki Night Halfmarathon, 10K, 5K & 1 Mile",
+      "country": "Grèce",
+      "start_date": "2027-10-16",
+      "end_date": "2027-10-16",
+      "distances": [
+        "half",
+        "5k",
+        "10k"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10007.html",
+      "organizer_url": "https://www.thesshalfmarathon.org"
+    },
+    {
+      "id": "aims-worldrunning.org-7458",
+      "name": "NLB Ljubljana Marathon",
+      "country": "Slovénie",
+      "start_date": "2027-10-16",
+      "end_date": "2027-10-17",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/861.html",
+      "organizer_url": null
+    },
+    {
+      "id": "aims-worldrunning.org-7395",
+      "name": "Great Welsh Marathon Events",
+      "country": "Royaume-Uni",
+      "start_date": "2027-10-17",
+      "end_date": "2027-10-17",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10375.html",
+      "organizer_url": "https://www.greatwelshmarathon.co.uk"
+    },
+    {
+      "id": "aims-worldrunning.org-7420",
+      "name": "Kuching Marathon",
+      "country": "Malaisie",
+      "start_date": "2027-10-17",
+      "end_date": "2027-10-17",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10127.html",
+      "organizer_url": "https://www.marathonkuching.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7488",
+      "name": "TUI Palma Marathon Mallorca",
+      "country": "Espagne",
+      "start_date": "2027-10-17",
+      "end_date": "2027-10-17",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10133.html",
+      "organizer_url": "https://www.palmademallorcamarathon.com/english"
+    },
+    {
+      "id": "aims-worldrunning.org-7508",
+      "name": "Vedanta Delhi Half Marathon",
+      "country": "Inde",
+      "start_date": "2027-10-17",
+      "end_date": "2027-10-17",
+      "distances": [
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/906.html",
+      "organizer_url": null
+    },
+    {
+      "id": "aims-worldrunning.org-7498",
+      "name": "EVA Air Marathon",
+      "country": "Taïwan",
+      "start_date": "2027-10-24",
+      "end_date": "2027-10-24",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10256.html",
+      "organizer_url": null
+    },
+    {
+      "id": "aims-worldrunning.org-7481",
+      "name": "Irish Life Dublin Marathon",
+      "country": "Irlande",
+      "start_date": "2027-10-24",
+      "end_date": "2027-10-24",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/869.html",
+      "organizer_url": null
+    },
+    {
+      "id": "aims-worldrunning.org-7459",
+      "name": "Lausanne Marathon",
+      "country": "Suisse",
+      "start_date": "2027-10-24",
+      "end_date": "2027-10-24",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/860.html",
+      "organizer_url": "https://www.lausanne-marathon.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7500",
+      "name": "Neapolis Marathon",
+      "country": "Italie",
+      "start_date": "2027-10-24",
+      "end_date": "2027-10-24",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/20171.html",
+      "organizer_url": "https://www.neapolismarathon.it"
+    },
+    {
+      "id": "aims-worldrunning.org-7453",
+      "name": "TREK Antwerp Marathon",
+      "country": "Belgique",
+      "start_date": "2027-10-24",
+      "end_date": "2027-10-24",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/709.html",
+      "organizer_url": "https://www.antwerpmarathon.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7472",
+      "name": "Valencia Half Marathon Trinidad Alfonso Wizz Air",
+      "country": "Espagne",
+      "start_date": "2027-10-24",
+      "end_date": "2027-10-24",
+      "distances": [
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/854.html",
+      "organizer_url": "https://www.valenciaciudaddelrunning.com/medio-maraton"
+    },
+    {
+      "id": "aims-worldrunning.org-7097",
+      "name": "Venicemarathon",
+      "country": "Italie",
+      "start_date": "2027-10-24",
+      "end_date": "2027-10-24",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/863.html",
+      "organizer_url": "https://www.venicemarathon.it"
+    },
+    {
+      "id": "aims-worldrunning.org-7382",
+      "name": "China Airlines Marathon – The Starry Night Run",
+      "country": "Taïwan",
+      "start_date": "2027-10-30",
+      "end_date": "2027-10-30",
+      "distances": [
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/20161.html",
+      "organizer_url": null
+    },
+    {
+      "id": "aims-worldrunning.org-7460",
+      "name": "TCS Amsterdam Marathon",
+      "country": "Pays-Bas",
+      "start_date": "2027-10-30",
+      "end_date": "2027-10-31",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/851.html",
+      "organizer_url": "https://www.tcsamsterdammarathon.nl"
+    },
+    {
+      "id": "aims-worldrunning.org-7410",
+      "name": "Mainova Frankfurt Marathon",
+      "country": "Allemagne",
+      "start_date": "2027-10-31",
+      "end_date": "2027-10-31",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/858.html",
+      "organizer_url": "https://www.frankfurt-marathon.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7070",
+      "name": "Maratón Aguascalientes",
+      "country": "Mexique",
+      "start_date": "2027-10-31",
+      "end_date": "2027-10-31",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10005.html",
+      "organizer_url": null
+    },
+    {
+      "id": "aims-worldrunning.org-6930",
+      "name": "SwissCityMarathon – Lucerne",
+      "country": "Suisse",
+      "start_date": "2027-10-31",
+      "end_date": "2027-10-31",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/862.html",
+      "organizer_url": "https://www.swisscitymarathon.ch"
+    },
+    {
+      "id": "aims-worldrunning.org-7496",
+      "name": "French Riviera Marathon Nice-Cannes",
+      "country": "France",
+      "start_date": "2027-11-07",
+      "end_date": "2027-11-07",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/878.html",
+      "organizer_url": "https://www.marathon06.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7491",
+      "name": "İstanbul Marathon",
+      "country": "Turquie",
+      "start_date": "2027-11-07",
+      "end_date": "2027-11-07",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/882.html",
+      "organizer_url": "https://www.maraton.istanbul"
+    },
+    {
+      "id": "aims-worldrunning.org-7510",
+      "name": "Antarctic Ice Ultra",
+      "country": "Antarctique",
+      "start_date": "2027-11-12",
+      "end_date": "2027-11-12",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10443.html",
+      "organizer_url": "https://www.iceultra.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7414",
+      "name": "RunRise Nation Diabetes Day Half Marathon 2026",
+      "country": "Bangladesh",
+      "start_date": "2027-11-12",
+      "end_date": "2027-11-12",
+      "distances": [
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/20166.html",
+      "organizer_url": "https://www.runrisenation.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7462",
+      "name": "Taiwan’s Rice Heaven Tianzhong Marathon",
+      "country": "Taïwan",
+      "start_date": "2027-11-13",
+      "end_date": "2027-11-13",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10337.html",
+      "organizer_url": "https://www.tianzhongmarathon.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7506",
+      "name": "Ravenna Marathon City of Art",
+      "country": "Italie",
+      "start_date": "2027-11-14",
+      "end_date": "2027-11-14",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/1121.html",
+      "organizer_url": "https://www.maratonadiravenna.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7288",
+      "name": "Ust Trivandrum Marathon",
+      "country": "Inde",
+      "start_date": "2027-11-14",
+      "end_date": "2027-11-14",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10514.html",
+      "organizer_url": "https://www.trivandrummarathon.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7519",
+      "name": "Jolshiri Marathon",
+      "country": "Bangladesh",
+      "start_date": "2027-11-19",
+      "end_date": "2027-11-19",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10316.html",
+      "organizer_url": "https://www.endurancesportsbd.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7452",
+      "name": "Opsonin Pharma Inspiring Bangladesh Half Marathon 2026 Powered by Centrum Recharge & Performance by STRIKER",
+      "country": "Bangladesh",
+      "start_date": "2027-11-19",
+      "end_date": "2027-11-19",
+      "distances": [
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10477.html",
+      "organizer_url": null
+    },
+    {
+      "id": "aims-worldrunning.org-6887",
+      "name": "Hsinchu City Marathon",
+      "country": "Taïwan",
+      "start_date": "2027-11-21",
+      "end_date": "2027-11-21",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10485.html",
+      "organizer_url": null
+    },
+    {
+      "id": "aims-worldrunning.org-7475",
+      "name": "Ring Running Series",
+      "country": "Allemagne",
+      "start_date": "2027-11-22",
+      "end_date": "2027-11-22",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10360.html",
+      "organizer_url": "https://www.ringrunningseries.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7512",
+      "name": "Maratona Monumental de Brasília",
+      "country": "Brésil",
+      "start_date": "2027-11-27",
+      "end_date": "2027-11-28",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10423.html",
+      "organizer_url": "https://www.maratonamonumentalbsb.com.br"
+    },
+    {
+      "id": "aims-worldrunning.org-7473",
+      "name": "Beirut Marathon",
+      "country": "Liban",
+      "start_date": "2027-11-28",
+      "end_date": "2027-11-28",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/880.html",
+      "organizer_url": "https://www.beirutmarathon.org"
+    },
+    {
+      "id": "aims-worldrunning.org-6805",
+      "name": "KLM Curaçao Marathon (& 21.1K, 10K, 5K)",
+      "country": "Curaçao",
+      "start_date": "2027-11-28",
+      "end_date": "2027-11-28",
+      "distances": [
+        "marathon",
+        "half",
+        "5k",
+        "10k"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10094.html",
+      "organizer_url": "https://www.klmcuracaomarathon.com"
+    },
+    {
+      "id": "aims-worldrunning.org-6875",
+      "name": "Maratón 7 Colores",
+      "country": "Colombie",
+      "start_date": "2027-11-28",
+      "end_date": "2027-11-28",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10483.html",
+      "organizer_url": null
+    },
+    {
+      "id": "aims-worldrunning.org-7466",
+      "name": "Powerade Milano Half Marathon",
+      "country": "Italie",
+      "start_date": "2027-11-28",
+      "end_date": "2027-11-28",
+      "distances": [
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10401.html",
+      "organizer_url": null
+    },
+    {
+      "id": "aims-worldrunning.org-7476",
+      "name": "Stop GBV Half Marathon Zanzibar",
+      "country": "Tanzanie",
+      "start_date": "2027-11-28",
+      "end_date": "2027-11-28",
+      "distances": [
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10422.html",
+      "organizer_url": "https://www.stopgbvmarathonzanzibar.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7479",
+      "name": "Angkor Wat International Half Marathon",
+      "country": "Cambodge",
+      "start_date": "2027-12-05",
+      "end_date": "2027-12-05",
+      "distances": [
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/911.html",
+      "organizer_url": "https://www.cambodia-events.org"
+    },
+    {
+      "id": "aims-worldrunning.org-7489",
+      "name": "Marathon COMAR Tunis - Carthage",
+      "country": "Tunisie",
+      "start_date": "2027-12-05",
+      "end_date": "2027-12-05",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10232.html",
+      "organizer_url": "https://www.marathon.comar.tn"
+    },
+    {
+      "id": "aims-worldrunning.org-6868",
+      "name": "Pune International Marathon",
+      "country": "Inde",
+      "start_date": "2027-12-05",
+      "end_date": "2027-12-05",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/917.html",
+      "organizer_url": "https://www.marathonpune.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7470",
+      "name": "Reggae Marathon - the Half Marathon, 10K & 5K",
+      "country": "Jamaïque",
+      "start_date": "2027-12-05",
+      "end_date": "2027-12-05",
+      "distances": [
+        "half",
+        "5k",
+        "10k"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/910.html",
+      "organizer_url": "https://www.reggaemarathon.com"
+    },
+    {
+      "id": "aims-worldrunning.org-6898",
+      "name": "Run Bhopal Run",
+      "country": "Inde",
+      "start_date": "2027-12-05",
+      "end_date": "2027-12-05",
+      "distances": [
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10486.html",
+      "organizer_url": null
+    },
+    {
+      "id": "aims-worldrunning.org-7520",
+      "name": "San José CR 10K, Half & Marathon",
+      "country": "Costa Rica",
+      "start_date": "2027-12-05",
+      "end_date": "2027-12-05",
+      "distances": [
+        "marathon",
+        "half",
+        "10k"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/913.html",
+      "organizer_url": "https://www.marathonsanjosecostarica.com"
+    },
+    {
+      "id": "aims-worldrunning.org-6845",
+      "name": "Shenzhen Marathon",
+      "country": "Chine",
+      "start_date": "2027-12-05",
+      "end_date": "2027-12-05",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10481.html",
+      "organizer_url": null
+    },
+    {
+      "id": "aims-worldrunning.org-7511",
+      "name": "Walkers Cayman Islands Marathon",
+      "country": "Îles Caïmans",
+      "start_date": "2027-12-05",
+      "end_date": "2027-12-05",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/912.html",
+      "organizer_url": "https://www.caymanislandsmarathon.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7465",
+      "name": "Eilat International Desert Marathon",
+      "country": "Israël",
+      "start_date": "2027-12-10",
+      "end_date": "2027-12-10",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10029.html",
+      "organizer_url": "https://www.marathonisrael.co.il/en/event/eilat-desert-marathon/"
+    },
+    {
+      "id": "aims-worldrunning.org-7509",
+      "name": "Antarctic Ice Marathon & 100k",
+      "country": "Antarctique",
+      "start_date": "2027-12-13",
+      "end_date": "2027-12-13",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/893.html",
+      "organizer_url": "https://www.icemarathon.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7387",
+      "name": "Run For The Earth",
+      "country": "Bangladesh",
+      "start_date": "2027-12-17",
+      "end_date": "2027-12-17",
+      "distances": [
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/20163.html",
+      "organizer_url": "https://www.theathletex.net"
+    },
+    {
+      "id": "aims-worldrunning.org-7499",
+      "name": "Taipei Marathon",
+      "country": "Taïwan",
+      "start_date": "2027-12-19",
+      "end_date": "2027-12-19",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/927.html",
+      "organizer_url": "https://www.sportsnet.org.tw"
+    },
+    {
+      "id": "aims-worldrunning.org-7365",
+      "name": "Freshworks Chennai Marathon",
+      "country": "Inde",
+      "start_date": "2028-01-02",
+      "end_date": "2028-01-02",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/20159.html",
+      "organizer_url": "https://www.thechennaimarathon.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7505",
+      "name": "Cox’s Bazar International Marathon",
+      "country": "Bangladesh",
+      "start_date": "2028-01-08",
+      "end_date": "2028-01-08",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/20173.html",
+      "organizer_url": null
+    },
+    {
+      "id": "aims-worldrunning.org-4219",
+      "name": "Maui Oceanfront Marathon, Maui Oceanfront Half Marathon, 6-Miler, 5K",
+      "country": "États-Unis",
+      "start_date": "2028-01-16",
+      "end_date": "2028-01-16",
+      "distances": [
+        "marathon",
+        "half",
+        "5k"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/638.html",
+      "organizer_url": "https://www.MauiOceanfrontMarathon.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7490",
+      "name": "Zurich Maratón de Sevilla",
+      "country": "Espagne",
+      "start_date": "2028-02-20",
+      "end_date": "2028-02-20",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/652.html",
+      "organizer_url": null
+    },
+    {
+      "id": "aims-worldrunning.org-6837",
+      "name": "Lumbini Peace Marathon Running Around Buddha’s Home",
+      "country": "Népal",
+      "start_date": "2028-03-10",
+      "end_date": "2028-03-10",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10479.html",
+      "organizer_url": "https://www.lumbinipeacemarathon.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7004",
+      "name": "International Marathon Alexander the Great",
+      "country": "Grèce",
+      "start_date": "2028-04-02",
+      "end_date": "2028-04-02",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/688.html",
+      "organizer_url": null
+    },
+    {
+      "id": "aims-worldrunning.org-7494",
+      "name": "Rimini Marathon",
+      "country": "Italie",
+      "start_date": "2028-04-23",
+      "end_date": "2028-04-23",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/20170.html",
+      "organizer_url": "https://www.riminimarathon.it"
+    },
+    {
+      "id": "aims-worldrunning.org-7292",
+      "name": "Terengganu Marathon",
+      "country": "Malaisie",
+      "start_date": "2028-04-28",
+      "end_date": "2028-04-28",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10515.html",
+      "organizer_url": "https://www.terengganumarathon.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7346",
+      "name": "New Run Lviv Halfmarathon",
+      "country": "Ukraine",
+      "start_date": "2028-05-07",
+      "end_date": "2028-05-07",
+      "distances": [
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/20156.html",
+      "organizer_url": "https://newrun.com.ua/en/"
+    },
+    {
+      "id": "aims-worldrunning.org-7038",
+      "name": "Tallinn Women’s Run – Maijooks",
+      "country": "Estonie",
+      "start_date": "2028-05-20",
+      "end_date": "2028-05-21",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10495.html",
+      "organizer_url": null
+    },
+    {
+      "id": "aims-worldrunning.org-6800",
+      "name": "Tenzing Hillary Everest Marathon",
+      "country": "Népal",
+      "start_date": "2028-05-29",
+      "end_date": "2028-05-29",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10475.html",
+      "organizer_url": "https://www.everestmarathon.com"
+    },
+    {
+      "id": "aims-worldrunning.org-6904",
+      "name": "KLM Aruba Marathon (& 21.1K, 10K, 5K)",
+      "country": "Aruba",
+      "start_date": "2028-06-04",
+      "end_date": "2028-06-04",
+      "distances": [
+        "marathon",
+        "half",
+        "5k",
+        "10k"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10192.html",
+      "organizer_url": "https://www.klmarubamarathon.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7463",
+      "name": "Airlie Beach Marathon Festival",
+      "country": "Australie",
+      "start_date": "2028-07-16",
+      "end_date": "2028-07-16",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10319.html",
+      "organizer_url": "https://www.runairlie.com.au"
+    },
+    {
+      "id": "aims-worldrunning.org-7405",
+      "name": "Tigerhill India Marathon",
+      "country": "Inde",
+      "start_date": "2028-07-17",
+      "end_date": "2028-07-17",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/20165.html",
+      "organizer_url": null
+    },
+    {
+      "id": "aims-worldrunning.org-7064",
+      "name": "Maldives Half Marathon",
+      "country": "Maldives",
+      "start_date": "2028-08-11",
+      "end_date": "2028-08-11",
+      "distances": [
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10497.html",
+      "organizer_url": null
+    },
+    {
+      "id": "aims-worldrunning.org-7412",
+      "name": "Jungfrau-Marathon",
+      "country": "Suisse",
+      "start_date": "2028-09-08",
+      "end_date": "2028-09-09",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/798.html",
+      "organizer_url": "https://www.jungfrau-marathon.ch"
+    },
+    {
+      "id": "aims-worldrunning.org-7517",
+      "name": "Greifenseelauf Uster",
+      "country": "Suisse",
+      "start_date": "2028-09-16",
+      "end_date": "2028-09-16",
+      "distances": [
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10234.html",
+      "organizer_url": "https://www.greifenseelauf.ch"
+    },
+    {
+      "id": "aims-worldrunning.org-7008",
+      "name": "International Thessaloniki Night Halfmarathon, 10K, 5K & 1 Mile",
+      "country": "Grèce",
+      "start_date": "2028-10-21",
+      "end_date": "2028-10-21",
+      "distances": [
+        "half",
+        "5k",
+        "10k"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10007.html",
+      "organizer_url": "https://www.thesshalfmarathon.org"
+    },
+    {
+      "id": "aims-worldrunning.org-7501",
+      "name": "Neapolis Marathon",
+      "country": "Italie",
+      "start_date": "2028-10-22",
+      "end_date": "2028-10-22",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/20171.html",
+      "organizer_url": "https://www.neapolismarathon.it"
+    },
+    {
+      "id": "aims-worldrunning.org-7478",
+      "name": "Venicemarathon",
+      "country": "Italie",
+      "start_date": "2028-10-22",
+      "end_date": "2028-10-22",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/863.html",
+      "organizer_url": "https://www.venicemarathon.it"
+    },
+    {
+      "id": "aims-worldrunning.org-7071",
+      "name": "Maratón Aguascalientes",
+      "country": "Mexique",
+      "start_date": "2028-10-29",
+      "end_date": "2028-10-29",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10005.html",
+      "organizer_url": null
+    },
+    {
+      "id": "aims-worldrunning.org-7186",
+      "name": "SwissCityMarathon – Lucerne",
+      "country": "Suisse",
+      "start_date": "2028-10-29",
+      "end_date": "2028-10-29",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/862.html",
+      "organizer_url": "https://www.swisscitymarathon.ch"
+    },
+    {
+      "id": "aims-worldrunning.org-7415",
+      "name": "RunRise Nation Diabetes Day Half Marathon 2026",
+      "country": "Bangladesh",
+      "start_date": "2028-11-10",
+      "end_date": "2028-11-10",
+      "distances": [
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/20166.html",
+      "organizer_url": "https://www.runrisenation.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7289",
+      "name": "Ust Trivandrum Marathon",
+      "country": "Inde",
+      "start_date": "2028-11-13",
+      "end_date": "2028-11-13",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10514.html",
+      "organizer_url": "https://www.trivandrummarathon.com"
+    },
+    {
+      "id": "aims-worldrunning.org-6905",
+      "name": "KLM Curaçao Marathon (& 21.1K, 10K, 5K)",
+      "country": "Curaçao",
+      "start_date": "2028-11-26",
+      "end_date": "2028-11-26",
+      "distances": [
+        "marathon",
+        "half",
+        "5k",
+        "10k"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10094.html",
+      "organizer_url": "https://www.klmcuracaomarathon.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7480",
+      "name": "Maratón 7 Colores",
+      "country": "Colombie",
+      "start_date": "2028-11-26",
+      "end_date": "2028-11-26",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10483.html",
+      "organizer_url": null
+    },
+    {
+      "id": "aims-worldrunning.org-6899",
+      "name": "Run Bhopal Run",
+      "country": "Inde",
+      "start_date": "2028-12-10",
+      "end_date": "2028-12-10",
+      "distances": [
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10486.html",
+      "organizer_url": null
+    },
+    {
+      "id": "aims-worldrunning.org-7388",
+      "name": "Run For The Earth",
+      "country": "Bangladesh",
+      "start_date": "2028-12-15",
+      "end_date": "2028-12-15",
+      "distances": [
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/20163.html",
+      "organizer_url": "https://www.theathletex.net"
+    },
+    {
+      "id": "aims-worldrunning.org-7366",
+      "name": "Freshworks Chennai Marathon",
+      "country": "Inde",
+      "start_date": "2029-01-07",
+      "end_date": "2029-01-07",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/20159.html",
+      "organizer_url": "https://www.thechennaimarathon.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7514",
+      "name": "Maui Oceanfront Marathon, Maui Oceanfront Half Marathon, 6-Miler, 5K",
+      "country": "États-Unis",
+      "start_date": "2029-01-14",
+      "end_date": "2029-01-14",
+      "distances": [
+        "marathon",
+        "half",
+        "5k"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/638.html",
+      "organizer_url": "https://www.MauiOceanfrontMarathon.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7005",
+      "name": "International Marathon Alexander the Great",
+      "country": "Grèce",
+      "start_date": "2029-04-01",
+      "end_date": "2029-04-01",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/688.html",
+      "organizer_url": null
+    },
+    {
+      "id": "aims-worldrunning.org-7495",
+      "name": "Rimini Marathon",
+      "country": "Italie",
+      "start_date": "2029-04-15",
+      "end_date": "2029-04-15",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/20170.html",
+      "organizer_url": "https://www.riminimarathon.it"
+    },
+    {
+      "id": "aims-worldrunning.org-7464",
+      "name": "Airlie Beach Marathon Festival",
+      "country": "Australie",
+      "start_date": "2029-07-15",
+      "end_date": "2029-07-15",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10319.html",
+      "organizer_url": "https://www.runairlie.com.au"
+    },
+    {
+      "id": "aims-worldrunning.org-7009",
+      "name": "International Thessaloniki Night Halfmarathon, 10K, 5K & 1 Mile",
+      "country": "Grèce",
+      "start_date": "2029-10-20",
+      "end_date": "2029-10-20",
+      "distances": [
+        "half",
+        "5k",
+        "10k"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10007.html",
+      "organizer_url": "https://www.thesshalfmarathon.org"
+    },
+    {
+      "id": "aims-worldrunning.org-7502",
+      "name": "Neapolis Marathon",
+      "country": "Italie",
+      "start_date": "2029-10-28",
+      "end_date": "2029-10-28",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/20171.html",
+      "organizer_url": "https://www.neapolismarathon.it"
+    },
+    {
+      "id": "aims-worldrunning.org-7515",
+      "name": "Maui Oceanfront Marathon, Maui Oceanfront Half Marathon, 6-Miler, 5K",
+      "country": "États-Unis",
+      "start_date": "2030-01-20",
+      "end_date": "2030-01-20",
+      "distances": [
+        "marathon",
+        "half",
+        "5k"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/638.html",
+      "organizer_url": "https://www.MauiOceanfrontMarathon.com"
+    },
+    {
+      "id": "aims-worldrunning.org-7006",
+      "name": "International Marathon Alexander the Great",
+      "country": "Grèce",
+      "start_date": "2030-04-07",
+      "end_date": "2030-04-07",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/688.html",
+      "organizer_url": null
+    },
+    {
+      "id": "aims-worldrunning.org-7010",
+      "name": "International Thessaloniki Night Halfmarathon, 10K, 5K & 1 Mile",
+      "country": "Grèce",
+      "start_date": "2030-10-19",
+      "end_date": "2030-10-19",
+      "distances": [
+        "half",
+        "5k",
+        "10k"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/10007.html",
+      "organizer_url": "https://www.thesshalfmarathon.org"
+    },
+    {
+      "id": "aims-worldrunning.org-7228",
+      "name": "International Marathon Alexander the Great",
+      "country": "Grèce",
+      "start_date": "2031-04-06",
+      "end_date": "2031-04-06",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.aims-worldrunning.org/races/688.html",
+      "organizer_url": null
+    }
+  ],
+  "loaded_at": "2026-11-29T15:45:59.171486+00:00",
+  "source_url": "https://aims-worldrunning.org/calendar.html",
+  "mode": "snapshot"
+}

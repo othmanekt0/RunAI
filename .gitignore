@@ -3,3 +3,6 @@ __pycache__/
 *.py[cod]
 .env
 .streamlit/secrets.toml
+corpus/raw/
+corpus/processed/
+corpus/model-cache/

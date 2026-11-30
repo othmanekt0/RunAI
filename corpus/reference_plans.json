@@ -1,0 +1,316 @@
+{
+  "author": "Patrick Wiloak",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "plans": [
+    {
+      "distance": "10 km",
+      "url": "https://github.com/PatrickWiloak/proper-distance-running-training-guidance/blob/9f27c7758cb5e003f5b66aca610b0e3c8c0e65d6/templates/12-week-10k-training-plan-beginner.md",
+      "prerequisites": "Avoir fini un 5 km, courir au moins trois fois par semaine et pouvoir courir 30 à 40 minutes en continu.",
+      "weeks": [
+        {
+          "week": 1,
+          "miles": 16,
+          "race_extra": false,
+          "line": 92
+        },
+        {
+          "week": 2,
+          "miles": 17,
+          "race_extra": false,
+          "line": 102
+        },
+        {
+          "week": 3,
+          "miles": 18,
+          "race_extra": false,
+          "line": 111
+        },
+        {
+          "week": 4,
+          "miles": 14,
+          "race_extra": false,
+          "line": 120
+        },
+        {
+          "week": 5,
+          "miles": 19,
+          "race_extra": false,
+          "line": 138
+        },
+        {
+          "week": 6,
+          "miles": 20,
+          "race_extra": false,
+          "line": 148
+        },
+        {
+          "week": 7,
+          "miles": 22,
+          "race_extra": false,
+          "line": 157
+        },
+        {
+          "week": 8,
+          "miles": 16,
+          "race_extra": false,
+          "line": 166
+        },
+        {
+          "week": 9,
+          "miles": 24,
+          "race_extra": false,
+          "line": 185
+        },
+        {
+          "week": 10,
+          "miles": 26,
+          "race_extra": false,
+          "line": 194
+        },
+        {
+          "week": 11,
+          "miles": 27,
+          "race_extra": false,
+          "line": 203
+        },
+        {
+          "week": 12,
+          "miles": 12,
+          "race_extra": true,
+          "line": 219
+        }
+      ]
+    },
+    {
+      "distance": "Semi-marathon",
+      "url": "https://github.com/PatrickWiloak/proper-distance-running-training-guidance/blob/9f27c7758cb5e003f5b66aca610b0e3c8c0e65d6/templates/16-week-half-marathon-training-plan-beginner.md",
+      "prerequisites": "Courir régulièrement depuis au moins deux à trois mois et pouvoir courir 40 à 45 minutes en continu.",
+      "weeks": [
+        {
+          "week": 1,
+          "miles": 19,
+          "race_extra": false,
+          "line": 78
+        },
+        {
+          "week": 2,
+          "miles": 20,
+          "race_extra": false,
+          "line": 87
+        },
+        {
+          "week": 3,
+          "miles": 22,
+          "race_extra": false,
+          "line": 96
+        },
+        {
+          "week": 4,
+          "miles": 17,
+          "race_extra": false,
+          "line": 105
+        },
+        {
+          "week": 5,
+          "miles": 23,
+          "race_extra": false,
+          "line": 118
+        },
+        {
+          "week": 6,
+          "miles": 25,
+          "race_extra": false,
+          "line": 127
+        },
+        {
+          "week": 7,
+          "miles": 27,
+          "race_extra": false,
+          "line": 136
+        },
+        {
+          "week": 8,
+          "miles": 20,
+          "race_extra": false,
+          "line": 145
+        },
+        {
+          "week": 9,
+          "miles": 29,
+          "race_extra": false,
+          "line": 160
+        },
+        {
+          "week": 10,
+          "miles": 31,
+          "race_extra": false,
+          "line": 169
+        },
+        {
+          "week": 11,
+          "miles": 33,
+          "race_extra": false,
+          "line": 178
+        },
+        {
+          "week": 12,
+          "miles": 25,
+          "race_extra": false,
+          "line": 187
+        },
+        {
+          "week": 13,
+          "miles": 33,
+          "race_extra": false,
+          "line": 202
+        },
+        {
+          "week": 14,
+          "miles": 26,
+          "race_extra": false,
+          "line": 213
+        },
+        {
+          "week": 15,
+          "miles": 20,
+          "race_extra": false,
+          "line": 222
+        },
+        {
+          "week": 16,
+          "miles": 12,
+          "race_extra": true,
+          "line": 237
+        }
+      ]
+    },
+    {
+      "distance": "Marathon",
+      "url": "https://github.com/PatrickWiloak/proper-distance-running-training-guidance/blob/9f27c7758cb5e003f5b66aca610b0e3c8c0e65d6/templates/20-week-marathon-training-plan-beginner.md",
+      "prerequisites": "Courir régulièrement depuis au moins six mois et pouvoir parcourir 5 à 6 miles confortablement (environ 8 à 10 km).",
+      "weeks": [
+        {
+          "week": 1,
+          "miles": 20,
+          "race_extra": false,
+          "line": 130
+        },
+        {
+          "week": 2,
+          "miles": 22,
+          "race_extra": false,
+          "line": 139
+        },
+        {
+          "week": 3,
+          "miles": 24,
+          "race_extra": false,
+          "line": 148
+        },
+        {
+          "week": 4,
+          "miles": 18,
+          "race_extra": false,
+          "line": 157
+        },
+        {
+          "week": 5,
+          "miles": 25,
+          "race_extra": false,
+          "line": 172
+        },
+        {
+          "week": 6,
+          "miles": 27,
+          "race_extra": false,
+          "line": 181
+        },
+        {
+          "week": 7,
+          "miles": 29,
+          "race_extra": false,
+          "line": 190
+        },
+        {
+          "week": 8,
+          "miles": 22,
+          "race_extra": false,
+          "line": 199
+        },
+        {
+          "week": 9,
+          "miles": 30,
+          "race_extra": false,
+          "line": 208
+        },
+        {
+          "week": 10,
+          "miles": 32,
+          "race_extra": false,
+          "line": 217
+        },
+        {
+          "week": 11,
+          "miles": 34,
+          "race_extra": false,
+          "line": 226
+        },
+        {
+          "week": 12,
+          "miles": 26,
+          "race_extra": false,
+          "line": 235
+        },
+        {
+          "week": 13,
+          "miles": 35,
+          "race_extra": false,
+          "line": 252
+        },
+        {
+          "week": 14,
+          "miles": 37,
+          "race_extra": false,
+          "line": 261
+        },
+        {
+          "week": 15,
+          "miles": 39,
+          "race_extra": false,
+          "line": 270
+        },
+        {
+          "week": 16,
+          "miles": 28,
+          "race_extra": false,
+          "line": 279
+        },
+        {
+          "week": 17,
+          "miles": 40,
+          "race_extra": false,
+          "line": 288
+        },
+        {
+          "week": 18,
+          "miles": 31,
+          "race_extra": false,
+          "line": 307
+        },
+        {
+          "week": 19,
+          "miles": 24,
+          "race_extra": false,
+          "line": 316
+        },
+        {
+          "week": 20,
+          "miles": 14,
+          "race_extra": true,
+          "line": 325
+        }
+      ]
+    }
+  ]
+}

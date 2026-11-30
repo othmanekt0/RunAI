@@ -1,0 +1,160 @@
+{
+  "verified_at": "2026-11-29",
+  "races": [
+    {
+      "id": "organizer-rabat-2027",
+      "name": "Marathon International de Rabat",
+      "country": "Maroc",
+      "cities": [
+        "Rabat"
+      ],
+      "start_date": "2027-04-11",
+      "end_date": "2027-04-11",
+      "distances": [
+        "marathon",
+        "half",
+        "10k"
+      ],
+      "source_url": "https://mirabat.ma/programme-marathon-rabat-2026/",
+      "organizer_url": "https://mirabat.ma/programme-marathon-rabat-2026/"
+    },
+    {
+      "id": "organizer-paris-marathon-2027",
+      "name": "ASICS Marathon de Paris",
+      "country": "France",
+      "cities": [
+        "Paris"
+      ],
+      "start_date": "2027-04-04",
+      "end_date": "2027-04-04",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.asicsmarathondeparis.com/fr/reglement",
+      "organizer_url": "https://www.asicsmarathondeparis.com/fr/reglement"
+    },
+    {
+      "id": "organizer-paris-semi-2027",
+      "name": "HOKA Semi de Paris",
+      "country": "France",
+      "cities": [
+        "Paris"
+      ],
+      "start_date": "2027-03-07",
+      "end_date": "2027-03-07",
+      "distances": [
+        "half"
+      ],
+      "source_url": "https://www.hokasemimarathondeparis.com/en/lottery-rules",
+      "organizer_url": "https://www.hokasemimarathondeparis.com/en/lottery-rules"
+    },
+    {
+      "id": "organizer-lyon-2027",
+      "name": "Run In Lyon",
+      "country": "France",
+      "cities": [
+        "Lyon"
+      ],
+      "start_date": "2027-10-03",
+      "end_date": "2027-10-03",
+      "distances": [
+        "marathon",
+        "half",
+        "10k"
+      ],
+      "source_url": "https://www.runinlyon.com/fr/participer/s-inscrire",
+      "organizer_url": "https://www.runinlyon.com/fr/participer/s-inscrire"
+    },
+    {
+      "id": "organizer-nantes-2027",
+      "name": "Abalone Marathon et Semi-Marathon de Nantes",
+      "country": "France",
+      "cities": [
+        "Nantes"
+      ],
+      "start_date": "2027-04-25",
+      "end_date": "2027-04-25",
+      "distances": [
+        "marathon",
+        "half"
+      ],
+      "source_url": "https://www.marathondenantes.com/",
+      "organizer_url": "https://www.marathondenantes.com/"
+    },
+    {
+      "id": "organizer-nantes-10k-2027",
+      "name": "Les Foulées de l’Éléphant",
+      "country": "France",
+      "cities": [
+        "Nantes"
+      ],
+      "start_date": "2027-04-24",
+      "end_date": "2027-04-24",
+      "distances": [
+        "10k"
+      ],
+      "source_url": "https://www.marathondenantes.com/",
+      "organizer_url": "https://www.marathondenantes.com/"
+    },
+    {
+      "id": "organizer-annecy-marathon-2027",
+      "name": "Brooks Marathon du lac d’Annecy",
+      "country": "France",
+      "cities": [
+        "Annecy"
+      ],
+      "start_date": "2027-04-25",
+      "end_date": "2027-04-25",
+      "distances": [
+        "marathon"
+      ],
+      "source_url": "https://www.marathondulacannecy.fr/le-marathon-du-lac-dannecy/",
+      "organizer_url": "https://www.marathondulacannecy.fr/le-marathon-du-lac-dannecy/"
+    },
+    {
+      "id": "organizer-annecy-half-2027",
+      "name": "Brooks Semi-Marathon du lac d’Annecy",
+      "country": "France",
+      "cities": [
+        "Annecy"
+      ],
+      "start_date": "2027-04-24",
+      "end_date": "2027-04-24",
+      "distances": [
+        "half"
+      ],
+      "source_url": "https://www.marathondulacannecy.fr/le-semi-marathon-du-lac-dannecy/",
+      "organizer_url": "https://www.marathondulacannecy.fr/le-semi-marathon-du-lac-dannecy/"
+    },
+    {
+      "id": "organizer-annecy-10k-2027",
+      "name": "Brooks 10 km du lac d’Annecy",
+      "country": "France",
+      "cities": [
+        "Annecy"
+      ],
+      "start_date": "2027-04-24",
+      "end_date": "2027-04-24",
+      "distances": [
+        "10k"
+      ],
+      "source_url": "https://www.marathondulacannecy.fr/le-10km-du-lac-dannecy/",
+      "organizer_url": "https://www.marathondulacannecy.fr/le-10km-du-lac-dannecy/"
+    },
+    {
+      "id": "organizer-annecy-5k-2027",
+      "name": "Brooks 5 km du lac d’Annecy",
+      "country": "France",
+      "cities": [
+        "Annecy"
+      ],
+      "start_date": "2027-04-25",
+      "end_date": "2027-04-25",
+      "distances": [
+        "5k"
+      ],
+      "source_url": "https://www.marathondulacannecy.fr/le-5km-du-lac-dannecy/",
+      "organizer_url": "https://www.marathondulacannecy.fr/le-5km-du-lac-dannecy/"
+    }
+  ]
+}

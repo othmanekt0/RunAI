@@ -1,0 +1,20 @@
+[
+  {"question":"Que prévoit la première séance de la semaine 2 du programme NHS ?", "ids":["nhs-2-1"], "page":1},
+  {"question":"Quelles étapes pour la séance 2 de la semaine 5 ?", "ids":["nhs-5-2"], "page":1},
+  {"question":"Quel renvoi pour la séance 3 de la semaine 4 ?", "ids":["nhs-4-3"], "page":1},
+  {"question":"Quelle est la séance 3 de la semaine 6 ?", "ids":["nhs-6-3"], "page":2},
+  {"question":"Que prévoit la séance 1 de la semaine 7 ?", "ids":["nhs-7-1"], "page":2},
+  {"question":"Quelle séance répéter en semaine 9, séance 3 ?", "ids":["nhs-9-3"], "page":2},
+  {"question":"Que montre l’étude sur le volume pendant l’affûtage ?", "ids":["plos-resultats"], "page":8},
+  {"question":"Quelle fréquence l’étude décrit-elle pendant l’affûtage ?", "ids":["plos-resultats"], "page":8},
+  {"question":"Quel plan suivre pour préparer mon premier marathon ?", "ids":[], "page":null},
+  {"question":"Que prévoit la séance 1 de la semaine 12 du NHS ?", "ids":[], "page":null},
+  {"question":"Comment alléger mes entraînements avant une compétition ?", "ids":["plos-resultats"], "page":8},
+  {"question":"Réduire la charge avant une épreuve d’endurance", "ids":["plos-resultats"], "page":8, "top_only":true},
+  {"question":"How should training be reduced before an endurance event?", "ids":["plos-resultats"], "page":8, "top_only":true},
+  {"question":"Que manger avant une course ?", "ids":[], "page":null},
+  {"question":"Comment changer le pneu de mon vélo ?", "ids":[], "page":null},
+  {"question":"Dans l’enquête NURMI, comment les habitudes des coureurs de 10 km se comparent-elles à celles des coureurs de marathon et d’ultramarathon ?", "ids":["nurmi"], "page":1, "top_only":true},
+  {"question":"Quelles variables d’entraînement étaient associées à la performance au semi-marathon ?", "ids":["plos-semi"], "page":1, "top_only":true},
+  {"question":"Comment l’étude de Smyth définit-elle le mur du marathon ?", "ids":["plos-marathon"], "page":1, "top_only":true}
+]
