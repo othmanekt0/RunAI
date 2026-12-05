@@ -1,4 +1,5 @@
 import os
+from secrets import token_urlsafe
 from datetime import date
 from typing import Annotated, Literal, Self
 from uuid import UUID, uuid4
@@ -12,11 +13,19 @@ from psycopg.types.json import Jsonb
 from runai.preparation import GoalAssessment, assess_goal
 from runai.races import Race, load_catalog
 from runai.targets import target_record_error
+from runai.baseline import baseline_error
+from runai import workspace_store
+from runai.program_revision import ask_revision
 
 app = FastAPI(title="RunAI")
 
 RecordDistance = Literal["5k", "10k", "15k", "half", "marathon"]
 RecordSeconds = Annotated[int, Field(strict=True, gt=0)]
+
+class RecentReference(BaseModel):
+    distance: RecordDistance
+    seconds: RecordSeconds
+    date: date
 
 
 class RunnerProfile(BaseModel):
@@ -24,6 +33,24 @@ class RunnerProfile(BaseModel):
 
     level: Literal["beginner", "experienced"]
     personal_records_seconds: dict[RecordDistance, RecordSeconds] = Field(default_factory=dict)
+    weekly_km: float | None = Field(default=None, ge=0, le=300)
+    recent_long_km: float | None = Field(default=None, ge=0.5, le=50)
+    desired_sessions: int | None = Field(default=None, ge=1, le=7)
+    current_sessions: int | None = Field(default=None, ge=0, le=7)
+    recent_easy_minutes: Literal[0, 10, 20, 30] | None = None
+    running_pain: bool = False
+    recent_reference: RecentReference | None = None
+
+    @model_validator(mode="after")
+    def check_reference_date(self) -> Self:
+        from runai.preparation import local_today
+
+        if self.recent_reference and self.recent_reference.date > local_today():
+            raise ValueError("La date du chrono de référence ne peut pas être dans le futur.")
+        error = baseline_error(self.weekly_km, self.current_sessions, self.recent_easy_minutes)
+        if error:
+            raise ValueError(error)
+        return self
 
 
 class RaceGoal(BaseModel):
@@ -64,7 +91,7 @@ class Onboarding(BaseModel):
             raise ValueError("Un objectif de finir ne contient pas de temps cible.")
         target_error = target_record_error(
             self.profile.level, self.goal.distance, self.goal.target_seconds,
-            self.profile.personal_records_seconds,
+            self.profile.personal_records_seconds, intent=self.goal.intent,
         )
         if target_error:
             raise ValueError(target_error)
@@ -79,6 +106,7 @@ class Onboarding(BaseModel):
 class CreatedRunner(BaseModel):
     id: UUID
     assessment: GoalAssessment
+    resume_code: str
 
 
 @app.get("/races")
@@ -117,16 +145,14 @@ def create_runner(onboarding: Onboarding) -> CreatedRunner:
         goal_data["location"] = f"{place}, {selected_event.country}"
     goal_data["assessment"] = jsonable_encoder(assessment)
     runner_id = uuid4()
-    database_url = os.getenv(
-        "RUNAI_DATABASE_URL", "postgresql://runai:runai_local@127.0.0.1:5432/runai"
-    )
+    resume_secret = token_urlsafe(32)
     try:
-        with psycopg.connect(database_url, connect_timeout=5) as connection:
+        with connect_database() as connection:
             connection.execute(
                 "INSERT INTO runners (id, profile, goal) VALUES (%s, %s, %s)",
                 (
                     runner_id,
-                    Jsonb(onboarding.profile.model_dump(mode="json")),
+                    Jsonb(onboarding.profile.model_dump(mode="json") | {"_resume_digest": workspace_store.token_digest(resume_secret)}),
                     Jsonb(goal_data),
                 ),
             )
@@ -135,4 +161,65 @@ def create_runner(onboarding: Onboarding) -> CreatedRunner:
             status_code=503, detail="La base de données est indisponible."
         ) from error
 
-    return CreatedRunner(id=runner_id, assessment=assessment)
+    return CreatedRunner(id=runner_id, assessment=assessment, resume_code=f"{runner_id}.{resume_secret}")
+
+def connect_database():
+    database_url = os.getenv("RUNAI_DATABASE_URL", "postgresql://runai:runai_local@127.0.0.1:5432/runai")
+    return psycopg.connect(database_url, connect_timeout=5)
+
+
+@app.get("/workspace")
+def read_workspace(authorization: workspace_store.Authorization = None):
+    try:
+        with connect_database() as connection:
+            return workspace_store.get_workspace(connection, authorization)
+    except psycopg.OperationalError as error:
+        raise HTTPException(503, "La base de données est indisponible.") from error
+
+
+@app.put("/workspace/plan")
+def write_plan(plan: workspace_store.ActivePlan, authorization: workspace_store.Authorization = None):
+    try:
+        with connect_database() as connection:
+            workspace_store.save_plan(connection, authorization, plan)
+    except psycopg.OperationalError as error:
+        raise HTTPException(503, "La base de données est indisponible.") from error
+    return {"saved": True}
+
+
+@app.put("/workspace/activities/{day}")
+def write_activity(day: date, activity: workspace_store.Activity, authorization: workspace_store.Authorization = None):
+    try:
+        with connect_database() as connection:
+            workspace_store.save_activity(connection, authorization, day, activity)
+    except psycopg.errors.UniqueViolation as error:
+        raise HTTPException(409, "Cette capture est déjà associée à une autre date.") from error
+    except psycopg.OperationalError as error:
+        raise HTTPException(503, "La base de données est indisponible.") from error
+    return {"saved": True}
+
+
+@app.post("/workspace/revision-proposals", status_code=status.HTTP_201_CREATED)
+def generate_revision(criteria: workspace_store.RevisionRequest,
+                      authorization: workspace_store.Authorization = None):
+    try:
+        with connect_database() as connection:
+            *_, passages, context, evidence = workspace_store.revision_snapshot(connection, authorization, criteria)
+        try:
+            proposal = ask_revision(context, passages)
+        except (OSError, ValueError, TypeError, KeyError) as error:
+            raise HTTPException(502, "Ollama n’a pas fourni de proposition exploitable.") from error
+        with connect_database() as connection:
+            return workspace_store.store_revision_draft(connection, authorization, criteria, proposal, evidence)
+    except psycopg.OperationalError as error:
+        raise HTTPException(503, "La base de données est indisponible.") from error
+
+
+@app.post("/workspace/revision-proposals/{draft_id}/decision")
+def decide_revision(draft_id: UUID, decision: workspace_store.RevisionDecision,
+                    authorization: workspace_store.Authorization = None):
+    try:
+        with connect_database() as connection:
+            return workspace_store.decide_revision(connection, authorization, draft_id, decision)
+    except psycopg.OperationalError as error:
+        raise HTTPException(503, "La base de données est indisponible.") from error
