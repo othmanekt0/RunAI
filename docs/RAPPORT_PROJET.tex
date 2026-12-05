@@ -157,6 +157,7 @@ Le projet utilise des modèles pré-entraînés locaux; aucun fine-tuning d'un g
 Contrôle & Résultat & Interprétation \\
 \midrule
 Tests unitaires & 72 réussis & Couvrent les règles de formulaire, plans, OCR, recherche, annotation et révisions; dernier passage local. \\
+CI GitHub & \href{https://github.com/othmanekt0/RunAI/actions/runs/47564911602}{Réussi au commit 847f5aa} & Installation des dépendances verrouillées, tests unitaires et matrice des 192 scénarios. \\
 Matrice de plans & 192 sur 192 & Quatre profils, quatre distances, trois fréquences et quatre délais; valide des invariants du calendrier, pas la qualité médicale du programme. \\
 Recherche documentaire & MiniLM 33/33; BGE-M3 32/33 & Les cas pilotes retrouvent la référence attendue; cela ne mesure pas toute la fidélité des réponses générées. \\
 Scan de captures & OCR hybride 20/20 dates, 20/20 distances, 19/20 durées, 20/20 signal partagé & Jeu de 20 cas comprenant seulement deux captures réelles; temps médian mesuré : 1,34 s. \\
