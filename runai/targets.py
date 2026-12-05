@@ -1,9 +1,9 @@
 """Compare a target only with a record over the same distance."""
 
 
-def target_record_error(level, distance, target_seconds, records):
+def target_record_error(level, distance, target_seconds, records, *, intent=None):
     record = records.get(distance)
-    if level != "experienced" or target_seconds is None or record is None:
+    if intent == "target_time" or level != "experienced" or target_seconds is None or record is None:
         return None
     if target_seconds >= record:
         hours, remainder = divmod(record, 3600)

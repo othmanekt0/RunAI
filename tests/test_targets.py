@@ -17,8 +17,9 @@ class TargetTests(unittest.TestCase):
                                          "intent":intent,"target_seconds":record+delta}}
                         with patch("runai.api.psycopg.connect") as connect:
                             response=client.post("/runners",json=payload)
-                            self.assertEqual(response.status_code,201 if delta<0 else 422)
-                            if delta>=0: connect.assert_not_called()
+                            rejected = intent == "improve" and delta >= 0
+                            self.assertEqual(response.status_code, 422 if rejected else 201)
+                            if rejected: connect.assert_not_called()
 
     def test_no_cross_distance_comparison_and_legacy_minutes(self):
         client=TestClient(app)
@@ -28,6 +29,7 @@ class TargetTests(unittest.TestCase):
         with patch("runai.api.psycopg.connect"):
             self.assertEqual(client.post("/runners",json=payload).status_code,201)
         payload["goal"]["distance"]="5k"
+        payload["goal"]["intent"]="improve"
         with patch("runai.api.psycopg.connect") as connect:
             self.assertEqual(client.post("/runners",json=payload).status_code,422)
             connect.assert_not_called()
