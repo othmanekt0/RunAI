@@ -67,7 +67,7 @@ L’entrée se fait maintenant par une page d’accueil qui présente le concept
 
 La validation présente la course en tête, puis le point de départ et l’objectif côte à côte, avec des boutons pour modifier chaque partie. Le record de la distance choisie est comparé au chrono visé ; le temps à gagner et le pourcentage d’amélioration sont affichés. Les autres records se consultent dans un volet repliable. Le bilan de préparation est présenté séparément ; l’avertissement de délai court reste non bloquant. L’accueil et la validation précisent que cette version enregistre le profil et l’objectif, et que le programme d’entraînement sera intégré ensuite.
 
-Pour un coureur expérimenté, un chrono renseigné doit être strictement inférieur au PR de la même distance : égal ou plus lent, il est refusé par le formulaire et par l’API. Sans PR sur cette distance, le chrono reste possible avec une indication que la comparaison est indisponible. Cette règle vérifie une amélioration, sans garantir la faisabilité du chrono.
+Pour « Améliorer mon temps », un chrono renseigné doit être strictement inférieur au PR de la même distance. « Viser un chrono » accepte un objectif égal ou plus lent. Sans PR sur cette distance, le chrono reste possible avec une indication que la comparaison est indisponible.
 
 Le temps cible est enregistré en secondes dans `target_seconds` afin de conserver la précision du chrono. L’API accepte aussi l’ancien champ `target_minutes` et le convertit en secondes. Les anciens enregistrements PostgreSQL peuvent être lus avec le modèle `RaceGoal`, qui effectue cette conversion.
 
@@ -114,3 +114,80 @@ Vérification finale locale du 29/11/2026 : parcours débutant avec délai court
 .\.venv\Scripts\python.exe -m pip install -r requirements-dev.txt
 .\.venv\Scripts\python.exe -m unittest discover -s tests -v
 ```
+### Génération du programme et suivi
+
+Les trois derniers jours avant la course, les sorties continues sont remplacées par un footing facile facultatif, plafonné à 20 minutes ou 3 km selon le mode d’affichage. Sous 1 km/semaine déclaré, RunAI propose la reprise au temps. La sortie longue progresse séparément par paliers d’au plus 0,5 km au-dessus de son maximum précédent. Pour un départ qui nécessiterait plus de 8 km en une sortie, RunAI demande facultativement la plus longue sortie récente et l’utilise comme plafond de départ. Sans réponse, il applique un plafond de départ prudent. Ces seuils sont des hypothèses à calibrer, pas une validation sportive.
+
+Le formulaire réunit la charge récente, la fréquence actuelle et la fréquence souhaitée avant l’enregistrement. À 0 km, le programme débute en marche-course, y compris pour une reprise. Si une douleur gêne la course, l’objectif peut être enregistré mais les séances sont mises en pause. Le calendrier démarre à la fréquence actuelle ou à la fréquence souhaitée si elle est moindre, avec un maximum de trois séances. Chez un coureur régulier, le passage à une fréquence supérieure est proposé toutes les deux semaines, à volume égal et sous réserve que les semaines précédentes aient été bien tolérées.
+
+Pour un profil expérimenté avec un volume positif, RunAI affiche les distances des séances et leur somme en kilomètres. La marche-course reste en minutes. Les paramètres du prototype incluent 85 % du kilométrage récent comme plafond de départ, un ajustement à la baisse si la fréquence diminue, un plafond initial de 30 km et un palier de progression de 1 km au-dessus du plus haut volume des quatre semaines précédentes. Ces valeurs sont des heuristiques à calibrer.
+
+Le parcours débutant demande combien de temps la personne court déjà en aisance à plusieurs reprises. La découverte démarre au début, ou à une semaine ultérieure selon ce repère. Le calendrier affiche le volume prévu de marche et de course en minutes, avec l’écart par rapport à la semaine précédente et une baisse programmée de charge toutes les quatre semaines du bloc spécifique. Une semaine partielle avant la course est indiquée séparément. Cette adaptation suit les principes publics de progression de Runna. Les seuils et les séances restent des règles RunAI.
+
+Après l’accueil, le formulaire demande si la personne débute ou court déjà. Les coureurs expérimentés peuvent renseigner leurs records avant de choisir la distance, la date et l’objectif. Après la découverte, les semaines disponibles du parcours débutant peuvent inclure un footing facile, une sortie longue facile et une séance facultative de fartlek doux ou d’intervalles courts. L’option de rester en footing est indiquée dans chaque séance plus rythmée. Les délais courts affichent le début du calendrier et un avertissement.
+
+Dans la démo ou dans ton espace d’entraînement, clique sur « Générer le programme avec l’IA ». Ollama doit être lancé localement avec le modèle `qwen3:1.7b` ou le modèle défini par `RUNAI_OLLAMA_MODEL`.
+
+Le modèle propose le type autorisé et la charge de chaque séance pour toutes les semaines. Python fixe les créneaux, les contraintes liées au profil et les consignes des séances structurées. Le plan entier est contrôlé avant d’être affiché dans le calendrier. Si Ollama ne répond pas ou produit un plan hors limites, le programme affiché reste disponible.
+
+Pour tester l’après-formulaire, ouvre « Tester le programme démo » depuis l’accueil. RunAI génère un plan de semi-marathon sur 12 semaines à partir d’un profil fictif de 34 km et trois sorties par semaine. La barre latérale sépare cinq vues accessibles sans enregistrement de profil : Vue d’ensemble, Calendrier, Programme, Activité du jour et Progression. Enregistre une activité avec sa durée, sa distance facultative, son ressenti et une capture facultative. Le journal et les KPI sont conservés dans la session de test. Sous Windows, « Scanner la capture » utilise le moteur OCR local pour préremplir la date, la distance et le temps en mouvement. Vérifie les valeurs avant de les enregistrer.
+
+Une fois le profil et l’objectif enregistrés, l’espace « Mon entraînement » s’ouvre automatiquement. Il affiche la séance du jour, le compte à rebours, le nombre de séances et le volume prévus pour la semaine. Dans le calendrier mensuel, clique sur un jour pour consulter la séance, le repos ou la course. La découverte fait partie du plan débutant et reprend les neuf semaines du programme NHS Couch to 5K. Le calendrier enchaîne ensuite avec les blocs RunAI selon la distance et le délai. Pour les coureurs expérimentés, le PR sur la distance cible, ou le plus proche, donne un repère de durée initiale. Avec un PR et un objectif de chrono ou d’amélioration, des passages soutenus peuvent être proposés si le coureur pratique déjà ce type de séance. Les durées et la progression des blocs RunAI sont des règles du prototype. Elles ne remplacent pas la connaissance du volume récent.
+
+Si le délai est court, un avertissement s’affiche avec le début du plan. Les séances qui tomberaient le jour de la course ou après sont retirées. Le calendrier ne garantit pas que le coureur sera prêt à la date choisie. Dans l’espace local, le plan actif et les activités enregistrées restent disponibles après redémarrage.
+
+
+### Retrouver son espace sur une installation locale
+
+Chaque installation est prévue pour un utilisateur. Après le premier formulaire, RunAI mémorise le lien d’accès dans le dossier de configuration du compte système et rouvre automatiquement le plan et le journal au lancement suivant. L’API FastAPI et PostgreSQL doivent fonctionner, et Streamlit doit écouter sur l’interface locale (`--server.address 127.0.0.1`). L’API conserve ses contrôles d’accès.
+
+Sous Windows, le lien local est placé dans `%LOCALAPPDATA%/RunAI/local-profile`. Sur les autres systèmes, RunAI utilise `$XDG_CONFIG_HOME/RunAI/local-profile` ou `~/.config/RunAI/local-profile`. La variable `RUNAI_LOCAL_PROFILE_FILE` permet d’isoler une installation de test.
+
+Pour vérifier la reprise, enregistre une activité, ferme la session Streamlit et rouvre l’application sur le même compte système. La démo reste temporaire. Un ancien profil est repris si sa session d’origine est encore ouverte lors de la mise à jour.
+
+
+### Adapter une semaine non respectée
+
+Dans **Activité du jour**, le bilan de la dernière semaine terminée apparaît tant que des séances de la semaine suivante sont encore à venir. Pour les sorties enregistrées, un volume strictement inférieur à 90 % de la distance ou de la durée prévue est un écart. Ce seuil est un réglage de prototype. Pour une mesure manquante, indique si la séance a été réalisée, écourtée ou manquée.
+
+La génération reste indisponible si le bilan est incomplet ou si la semaine a été suivie. En cas d’écart, Ollama propose un allègement d’environ 10 % ou 20 %. RunAI retire l’intensité des séances modifiées et affiche la comparaison avant décision. Seules les séances après aujourd’hui peuvent changer. Si la reprise du volume prévu dépasse d’environ 10 % la charge de la semaine réduite, le plan allège aussi les semaines suivantes jusqu’au retour à la trajectoire prévue. Ce plafond est un réglage du prototype. Une acceptation sauvegarde la version et l’historique dans l’espace local. Dans la démo, utilise **Simuler la fin de la semaine 1** dans le menu, puis ouvre **Activité du jour** pour essayer le bilan. Le raccourci est aussi disponible dans **Progression** en mode démo.
+
+### Comparer l’OCR et un modèle vision-langage
+
+Le banc de test compare la date, la distance, le temps en mouvement et le signal d’activité partagée avec une transcription de référence. Le champ masqué doit rester vide. Les durées sont comparées à la seconde près, et les temps de réponse sont mesurés côté application.
+
+```powershell
+ollama pull qwen2.5vl:3b
+.\.venv\Scripts\python.exe -m scripts.benchmark_activity_scan <dossier-captures-de-test> <capture-reelle-partagee> <capture-reelle-simple> --output comparatif-scan.json
+```
+
+Les six captures fictives sont numérotées de 01 à 06. Les deux captures réelles attendues par ce scénario sont celles de 8,44 km et de 5,01 km, dans cet ordre. Les images sont lues sur la machine locale et le rapport contient uniquement les champs comparés et les mesures. Pour mesurer seulement l’OCR Windows, ajoute `--ocr-only`.
+
+
+Résultat sur huit captures, sur une seule machine. L’OCR Windows a lu 31 champs sur 32 correctement, contre 23 sur 32 pour Qwen2.5-VL 3B. Une réponse vision invalide compte pour quatre champs incorrects. La médiane était de 1,03 s pour l’OCR et 1,87 s pour les lectures vision après chargement du modèle. Un premier essai sans recadrage avait dépassé 120 s.
+
+L’OCR reste le lecteur principal. Quand il reconnaît une capture mais laisse la durée vide, **Essayer de lire la durée avec l’IA** lance le modèle local à la demande. Il propose uniquement la durée. La date, la distance et le signal d’activité partagée restent ceux de l’OCR. Vérifie explicitement la durée proposée avant d’enregistrer. Le champ reste vide si la lecture est invalide ou si le modèle indique que la durée est illisible.
+
+### Adaptation sourcée
+
+Le bilan interroge un catalogue local de passages relus, filtré selon le profil, la distance et l’écart confirmé. Le modèle reçoit les résumés admissibles et peut citer leurs identifiants. RunAI vérifie ces identifiants, affiche les liens officiels et conserve les références avec la révision acceptée. Un scénario sans source pertinente garde une proposition à partir du bilan et des règles internes. Les seuils numériques du programme restent des paramètres du prototype.
+
+Dans la démo, simule la fin de la première semaine. Importe la capture fictive du 7 décembre à 7,20 km dans **Activité du jour**, confirme les autres séances et demande une adaptation. Pour rejouer les dates des fichiers d’essai, utilise un programme de démo démarré le 5 décembre 2026.
+
+### Démonstration de la V3 · décider avant d’appliquer
+
+Dans **Activité du jour**, confirme les séances sans mesure dans le bilan d’une semaine terminée. Une semaine complète ou un bilan incomplet ne lance pas Ollama. Une séance écourtée ou manquée permet de demander une proposition.
+
+- `POST /workspace/revision-proposals` recharge le plan et le journal, recherche les sources pertinentes, demande une proposition à Ollama et fournit un aperçu identifié. Le plan actif reste disponible pendant le calcul.
+- `POST /workspace/revision-proposals/{draft_id}/decision` enregistre le refus ou applique exactement le plan présenté. L’API refuse une proposition déjà décidée ou devenue périmée après un changement du bilan.
+- PostgreSQL conserve les décisions, le plan précédent et les sources de chaque révision acceptée. Seul un accord accepté change le plan actif.
+
+Pour la démo visuelle, ouvre la démo, clique sur **Simuler la fin de la semaine 1**, puis teste une semaine complète et une semaine avec une séance manquée. Compare l’aperçu après un refus et après une acceptation. La démo reste en session. Un profil local enregistré utilise la sauvegarde et le workflow API.
+
+Pour rejouer la matrice de validation avec l’API et PostgreSQL, lance PostgreSQL puis exécute :
+
+```powershell
+.\.venv\Scripts\python.exe -m scripts.test_revision_workflow
+```
+
+Le script utilise une réponse modèle déterministe pour tester les décisions, crée deux profils fictifs (semi-marathon et 10 km sans source dédiée) et les supprime à la fin. Il vérifie le bilan incomplet, la semaine respectée, la sortie écourtée, le refus, une modification du journal pendant une proposition et le refus de réappliquer la même décision.
