@@ -16,6 +16,7 @@ from runai.targets import target_record_error
 from runai.baseline import baseline_error
 from runai import workspace_store
 from runai.program_revision import ask_revision
+from runai.revision_workflow import prepare_revision
 
 app = FastAPI(title="RunAI")
 
@@ -202,15 +203,35 @@ def write_activity(day: date, activity: workspace_store.Activity, authorization:
 @app.post("/workspace/revision-proposals", status_code=status.HTTP_201_CREATED)
 def generate_revision(criteria: workspace_store.RevisionRequest,
                       authorization: workspace_store.Authorization = None):
-    try:
+    def snapshot():
         with connect_database() as connection:
-            *_, passages, context, evidence = workspace_store.revision_snapshot(connection, authorization, criteria)
+            return workspace_store.revision_snapshot(connection, authorization, criteria)
+
+    def generate(context, passages):
         try:
-            proposal = ask_revision(context, passages)
+            return ask_revision(context, passages)
         except (OSError, ValueError, TypeError, KeyError) as error:
             raise HTTPException(502, "Ollama n’a pas fourni de proposition exploitable.") from error
+
+    def save(proposal, evidence):
         with connect_database() as connection:
             return workspace_store.store_revision_draft(connection, authorization, criteria, proposal, evidence)
+
+    try:
+        return prepare_revision(snapshot, generate, save)
+    except psycopg.OperationalError as error:
+        raise HTTPException(503, "La base de données est indisponible.") from error
+
+
+@app.get("/workspace/revision-proposals/{draft_id}")
+def read_revision(draft_id: UUID, authorization: workspace_store.Authorization = None):
+    try:
+        with connect_database() as connection:
+            _, (_, goal, _) = workspace_store.authorized_runner(connection, authorization)
+            draft = goal.get("revision_draft")
+            if not draft or draft["id"] != str(draft_id):
+                raise HTTPException(404, "Proposition introuvable.")
+            return {key: draft[key] for key in ("id", "plan", "proposal", "sources")}
     except psycopg.OperationalError as error:
         raise HTTPException(503, "La base de données est indisponible.") from error
 

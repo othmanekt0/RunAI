@@ -13,6 +13,7 @@ from runai.baseline import baseline_error
 from runai.week_review import apply_reviews
 from runai.training_dashboard import show_training_dashboard
 from runai.ui import apply_runai_theme, page_heading, workspace_shell
+from runai.assistant_channels import sourced_question
 from runai.weekly_revision_ui import show_weekly_revision
 from runai.workspace_client import load_local_workspace, persist_plan, remember_local_profile
 from runai.activity_log import show_activity_log, show_activity_progress
@@ -377,6 +378,7 @@ def show_program_proposal(answers, state, *, demo=False):
         ("plan", "Programme", ":material/route:"),
         ("activity", "Activité du jour", ":material/directions_run:"),
         ("progress", "Progression", ":material/monitoring:"),
+        ("assistant", "Assistant sourcé", ":material/chat:"),
     )
     view = state.get("training_view", "overview")
     with st.sidebar:
@@ -398,6 +400,23 @@ def show_program_proposal(answers, state, *, demo=False):
         st.caption(f"Date simulée pour la démo · {today:%d/%m/%Y}")
     if view in ("overview", "plan") and target is not None:
         st.caption(f"Chrono visé · {format_duration(target)}")
+    if view == "assistant":
+        with st.form("assistant_question_form"):
+            question = st.text_input("Ta question sur la préparation", max_chars=300)
+            submitted = st.form_submit_button("Chercher une réponse", type="primary")
+        if submitted:
+            try:
+                with st.spinner("Recherche dans le corpus et rédaction…"):
+                    state["assistant_reply"] = sourced_question(question)
+            except (OSError, ValueError, TypeError, KeyError):
+                state.pop("assistant_reply", None)
+                st.warning("La réponse est indisponible. Vérifie le corpus local et Ollama.")
+        if reply := state.get("assistant_reply"):
+            st.write(reply["answer"])
+            for reference in reply["sources"]:
+                st.link_button(f"{reference['title']} · page {reference['page']}",
+                               f"{reference['url']}#page={reference['page']}")
+        return
     recent_easy_minutes = answers.get("recent_easy_minutes") or 0
     weekly_km = answers.get("weekly_km")
     desired = answers.get("desired_sessions")

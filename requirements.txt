@@ -5,3 +5,4 @@ uvicorn>=0.32,<1
 tzdata>=2024.1
 beautifulsoup4>=4.12,<5
 icalendar>=6,<8
+langgraph>=1,<2

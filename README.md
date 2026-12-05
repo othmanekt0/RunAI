@@ -2,6 +2,14 @@
 
 RunAI est un assistant pour préparer une course sur route et suivre ses entraînements. Il doit accueillir un débutant sans historique, répondre à ses questions avec des sources vérifiables et, dans les versions suivantes, proposer un plan puis des adaptations à valider.
 
+## Livrables de présentation
+
+- [Rapport technique complet en PDF](docs/RAPPORT_PROJET.pdf)
+- [Source LaTeX du rapport](docs/RAPPORT_PROJET.tex)
+- [Guide de démarrage et de démonstration au professeur](docs/GUIDE_DEMARRAGE_ET_DEMO.md)
+
+Le rapport décrit le prototype tel qu'il est implémenté et distingue les tests réussis des objectifs encore ouverts.
+
 ## Progression
 
 | Jalon | Période | Démonstration attendue |
@@ -191,3 +199,75 @@ Pour rejouer la matrice de validation avec l’API et PostgreSQL, lance PostgreS
 ```
 
 Le script utilise une réponse modèle déterministe pour tester les décisions, crée deux profils fictifs (semi-marathon et 10 km sans source dédiée) et les supprime à la fin. Il vérifie le bilan incomplet, la semaine respectée, la sortie écourtée, le refus, une modification du journal pendant une proposition et le refus de réappliquer la même décision.
+
+#### Test de robustesse sur 20 images
+
+Ajoute `--stress` à la commande de comparaison pour tester les huit images initiales et douze variantes déterministes des six captures fictives. Les variantes couvrent le redimensionnement, la compression JPEG, le contraste réduit et le flou. Le rapport distingue les images initiales des variantes.
+
+| Lecture | Dates | Distances | Durées | Activités partagées | Temps médian |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| OCR Windows | 20/20 | 20/20 | 15/20 | 20/20 | 1,08 s |
+| Qwen2.5-VL 3B | 5/20 | 17/20 | 17/20 | 16/20 | 1,96 s |
+| OCR avec secours vision pour la durée | 20/20 | 20/20 | 19/20 | 20/20 | 1,34 s |
+
+Le secours vision a récupéré quatre des cinq durées visibles manquées par l’OCR. Les trois durées masquées sont restées vides. La durée de la capture d’1 h 06 min 12 s écrite avec unités et dégradée par flou est restée illisible. Le temps du mode hybride additionne les délais des deux moteurs uniquement quand l’OCR laisse la durée vide. Les variantes partagent leurs données de référence avec les captures fictives. Les résultats décrivent ce jeu d’essai, avec deux captures réelles.
+
+## Installation et validation locale
+
+Prérequis Windows. Installe Python 3.12, Docker Desktop et Ollama, puis démarre Docker et Ollama. Depuis la racine du dépôt, la procédure crée un environnement Python isolé, installe les dépendances, initialise PostgreSQL et prépare le corpus. L’accès réseau est nécessaire pour une première installation. Utilise `-SourceDirectory` si tu disposes déjà des PDF relus.
+
+```powershell
+.\scripts\setup_local.ps1 -PrepareVisionSearch
+```
+
+Lance ensuite l’API et l’interface dans deux terminaux PowerShell. Le contrôle documentaire est un troisième processus facultatif.
+
+```powershell
+.\.venv\Scripts\python.exe -m uvicorn runai.api:app --host 127.0.0.1 --port 8000
+.\.venv\Scripts\python.exe -m streamlit run streamlit_app.py
+.\.venv\Scripts\python.exe -m streamlit run corpus_review.py --server.port 8502
+```
+
+L’onglet **Assistant sourcé** est disponible dans l’espace d’entraînement. Dans le **Contrôle documentaire**, **Chercher une figure** classe les pages illustrées par similarité avec leur légende et avec l’image, puis fournit les liens vers les PDF.
+
+### Sauvegarde et restauration
+
+Exécute `.\scripts\backup_local.ps1 -OutputDirectory C:\chemin\sauvegarde-runai` avec un nouveau dossier de destination. Le dossier inclut la base PostgreSQL et, si présent, le fichier privé qui associe l’installation au profil local. Protège les deux fichiers comme des données personnelles. Restaure d’abord le dump dans une base PostgreSQL vide avec `pg_restore --exit-on-error`. Configure `RUNAI_DATABASE_URL` pour pointer vers cette base et remets le fichier `local-profile` à son emplacement habituel. Une restauration de contrôle dans une seconde base préserve la base courante.
+
+### MCP et Telegram
+
+Pour un client MCP local de confiance, configure l’exécutable Python absolu du venv et les arguments `-m runai.mcp_server`, avec la racine du dépôt comme dossier courant. Le serveur utilise le transport stdio et le profil local. Il offre la consultation du profil, du plan, des activités et des KPI, la réponse sourcée et la proposition d’adaptation. L’application d’une révision exige une confirmation via l’interface d’élicitation du client MCP. Si le client ne gère pas cette interface, valide dans RunAI.
+
+Telegram est facultatif et passe par le service Telegram. L’application principale reste locale. Après création du bot, configure `RUNAI_TELEGRAM_TOKEN` et `RUNAI_TELEGRAM_CHAT_ID` avec le chat privé autorisé dans l’environnement du processus, puis lance `.\.venv\Scripts\python.exe -m runai.telegram_bot`. Utilise `/help` pour les commandes. Le compte autorisé peut importer une capture et en confirmer les valeurs, consulter son suivi ou décider d’une révision identifiée. Garde les identifiants hors de Git.
+
+### Rejouer les tests
+
+```powershell
+.\.venv\Scripts\python.exe -m unittest discover -s tests -q
+.\.venv\Scripts\python.exe -m scripts.check_plan_matrix
+.\.venv\Scripts\python.exe -m scripts.test_revision_workflow
+.\.venv\Scripts\python.exe -m scripts.e2e_local
+.\.venv\Scripts\python.exe -m runai.evaluate_documents
+.\.venv\Scripts\python.exe -m scripts.evaluate_figures --download
+```
+
+Le test applicatif utilise une capture fictive versionnée et une base en fonctionnement. Il vérifie d’abord le formulaire débutant de l’accueil au récapitulatif. Il lance ensuite le scénario semi-marathon à partir du récapitulatif, exécute les vrais modèles locaux et efface ses profils de test. Le contrôle Telegram vérifie l’adaptateur et le filtrage des chats avec des messages simulés. Pour une exécution isolée, démarre Compose avec un nom de projet différent et `RUNAI_DB_PORT=55432`, puis pointe `RUNAI_DATABASE_URL` vers ce port.
+
+### Bilan d’évaluation
+
+- 192 scénarios vérifient le calendrier pour quatre profils, quatre distances, trois fréquences et quatre délais.
+- 20 cas de scan comparent l’OCR, le modèle vision et leur combinaison. Ils incluent seulement deux captures réelles.
+- Le pilote de recherche multimodale indexe sept pages illustrées. Il compare la recherche par légende, la fusion avec CLIP, un reranker pré-entraîné et une fusion ajustée sur des paires. Les documents du test sont distincts des documents d’entraînement. Les quatre méthodes ont placé la page attendue en tête sur les quatre questions de test. Cet échantillon ne démontre pas un gain du reranker.
+- La feuille de route reste ouverte sur les 30 à 50 documents relus, les 800 à 1 500 exemples annotés avec évaluation indépendante, et la validation du bot avec un vrai compte Telegram. L’installation propre a été vérifiée sur le PC Windows de développement dans un dossier, un environnement Python et une base isolés.
+
+Pour préparer l’annotation humaine, `python -m scripts.export_annotation_queue file.csv` exporte 1 023 couples question–passage à vérifier. La colonne `pilot_label` reprend les jugements du pilote. Les champs `human_label` et `reviewed` sont à remplir. Pour un entraînement avec séparation documentaire, sélectionne uniquement les lignes où `same_split=yes` après revue. Les autres lignes restent utiles comme file d’annotation, mais mélangent les partitions. Le nombre de couples candidats n’est pas une mesure de couverture des annotations validées.
+
+
+### Comparer MiniLM à BGE-M3
+
+```powershell
+ollama pull bge-m3
+.\.venv\Scripts\python.exe -m runai.evaluate_documents --encoder bge-m3
+```
+
+Sur les 33 questions pilotes, MiniLM atteint 33/33 et BGE-M3 32/33 avec les mêmes règles de recherche. BGE-M3 a bien placé la source sur l’affûtage en tête pour le cas manqué, puis renvoyé deux fiches NHS superflues. MiniLM reste le choix par défaut. Pour essayer BGE-M3 dans l’assistant, définis `RUNAI_SEARCH_ENCODER=bge-m3` avant de démarrer l’application.

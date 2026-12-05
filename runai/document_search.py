@@ -1,9 +1,11 @@
 """Search the reviewed pilot corpus in a local Qdrant collection."""
 import hashlib
 import json
+import os
 import re
 import unicodedata
 from pathlib import Path
+from urllib.request import Request, urlopen
 
 from qdrant_client import QdrantClient, models
 
@@ -74,8 +76,17 @@ def reviewed_passages():
         }
 
 
+class BgeM3Encoder:
+    def embed(self, texts):
+        payload = json.dumps({"model": "bge-m3", "input": list(texts), "truncate": False}).encode()
+        request = Request("http://127.0.0.1:11434/api/embed", data=payload,
+                          headers={"Content-Type": "application/json"})
+        with urlopen(request, timeout=90) as response:
+            yield from json.load(response)["embeddings"]
+
+
 class DocumentSearch:
-    def __init__(self, semantic=False):
+    def __init__(self, semantic=False, embedding_backend=None):
         passages = list(reviewed_passages())
         self.vocabulary = {word: i for i, word in enumerate(sorted(set.union(*(
             terms(item["text"] + " " + item["keywords"]) for item in passages
@@ -84,11 +95,17 @@ class DocumentSearch:
         self.encoder = None
         vectors = {}
         if semantic:
-            from fastembed import TextEmbedding
-
-            self.encoder = TextEmbedding(MODEL, cache_dir=str(ROOT / "model-cache"),
-                                         local_files_only=True, threads=2)
-            vectors["meaning"] = models.VectorParams(size=384, distance=models.Distance.COSINE)
+            backend = embedding_backend or os.getenv("RUNAI_SEARCH_ENCODER", "minilm")
+            if backend == "bge-m3":
+                self.encoder, dimension = BgeM3Encoder(), 1024
+            elif backend == "minilm":
+                from fastembed import TextEmbedding
+                self.encoder = TextEmbedding(MODEL, cache_dir=str(ROOT / "model-cache"),
+                                             local_files_only=True, threads=2)
+                dimension = 384
+            else:
+                raise ValueError("Encodeur documentaire inconnu.")
+            vectors["meaning"] = models.VectorParams(size=dimension, distance=models.Distance.COSINE)
             dense = iter(self.encoder.embed([
                 item["text"] if item["id"] != "plos-resultats" else
                 "Alléger l’entraînement avant une compétition. " + item["text"]
@@ -99,7 +116,7 @@ class DocumentSearch:
         self.client.upsert(COLLECTION, [
             models.PointStruct(id=i, vector={
                 "terms": self.vector(terms(item["text"] + " " + item["keywords"])),
-                **({"meaning": next(dense).tolist()} if semantic else {}),
+                **({"meaning": list(map(float, next(dense)))} if semantic else {}),
             }, payload=item)
             for i, item in enumerate(passages)
         ])
@@ -130,7 +147,7 @@ class DocumentSearch:
         elif words & {"affutage", "taper", "tapering"}:
             filters = [models.FieldCondition(key="id", match=models.MatchValue(value="plos-resultats"))]
         elif self.encoder is not None:
-            query = next(self.encoder.embed([question])).tolist()
+            query = list(map(float, next(self.encoder.embed([question]))))
             return [point.payload for point in self.client.query_points(
                 COLLECTION, query=query, using="meaning",
                 score_threshold=MIN_SIMILARITY, limit=3,

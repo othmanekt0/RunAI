@@ -1,8 +1,10 @@
 """End-to-end checks for the Streamlit demo and its training journal."""
 from datetime import date, timedelta
+from pathlib import Path
 import unittest
 from unittest.mock import patch
 
+import streamlit as st
 from streamlit.testing.v1 import AppTest
 
 from runai.program import format_seconds, propose_program, weekly_distances
@@ -18,8 +20,10 @@ class TrainingJourneyTests(unittest.TestCase):
             current_sessions=3, weekly_km=34,
         )
         expected = weekly_distances(reference.weeks, 34, 3, recent_long_km=12)
-        app = AppTest.from_file("streamlit_app.py", default_timeout=20)
-        with patch("runai.preparation.local_today", return_value=start) as clock:
+        app = AppTest.from_file(str(Path(__file__).resolve().parents[1] / "streamlit_app.py"), default_timeout=20)
+        with patch("runai.preparation.local_today", return_value=start) as clock, patch(
+            "runai.workspace_client.load_local_workspace", return_value=None
+        ):
             app.run()
             next(b for b in app.button if b.label == "Tester le programme démo").click().run()
             self.assertFalse(app.exception, app.exception)
@@ -48,7 +52,9 @@ class TrainingJourneyTests(unittest.TestCase):
                 total_minutes += weekly_minutes
 
             clock.return_value = race
-            app.button(key="training_nav_progress").click().run()
+            with patch("streamlit.line_chart", wraps=st.line_chart) as chart:
+                app.button(key="training_nav_progress").click().run()
+                chart.assert_called_once()
             self.assertFalse(app.exception, app.exception)
             self.assertEqual(total_sessions, 36)
             self.assertEqual(len(expected_minutes), 12)
@@ -60,7 +66,6 @@ class TrainingJourneyTests(unittest.TestCase):
             self.assertEqual(history["Sorties"].tolist(), [3] * 12)
             self.assertEqual(history["Minutes réalisées"].tolist(), expected_minutes)
             self.assertEqual(history["Km prévus"].tolist(), history["Km réalisés"].tolist())
-            self.assertTrue(app.get("arrow_vega_lite_chart"))
 
             first = reference.weeks[0].sessions[0].day
             app.button(key=f"edit_activity_{first}").click().run()

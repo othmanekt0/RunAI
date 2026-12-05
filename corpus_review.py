@@ -23,9 +23,29 @@ st.set_page_config(page_title="RunAI | Contrôle documentaire", layout="wide")
 apply_runai_theme()
 page_heading("Contrôle documentaire")
 view = st.radio(
-    "Mode", ["Comparer les PDF", "Rechercher un passage", "Réponse sourcée", "Plans de référence"],
+    "Mode", ["Comparer les PDF", "Rechercher un passage", "Réponse sourcée", "Plans de référence", "Chercher une figure"],
     horizontal=True,
 )
+if view == "Chercher une figure":
+    from runai.visual_retrieval import visual_index
+
+    with st.form("visual_corpus_search"):
+        question = st.text_input("Décris le tableau ou la figure", max_chars=300)
+        submitted = st.form_submit_button("Rechercher une figure")
+    if submitted and question.strip():
+        try:
+            with st.spinner("Recherche dans les pages illustrées…"):
+                results = visual_index().search(question)
+        except (OSError, ValueError, RuntimeError):
+            st.warning("Prépare le corpus et les encodeurs CLIP avec la procédure du README.")
+        else:
+            for result in results:
+                st.subheader(f"{result.title} · page {result.page}")
+                st.caption(result.caption)
+                st.image(result.image, width=550)
+                st.link_button("Ouvrir la page du PDF", result.url)
+    st.stop()
+
 if view == "Plans de référence":
     catalog = json.loads(PLAN_CATALOG.read_text(encoding="utf-8"))
     plans = {plan["distance"]: plan for plan in catalog["plans"]}

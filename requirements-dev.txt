@@ -1,2 +1,2 @@
--r requirements.txt
+-r requirements-integrations.txt
 httpx>=0.27,<1

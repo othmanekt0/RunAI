@@ -9,8 +9,9 @@ from runai.sourced_answer import answer_question
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--answers", action="store_true", help="Call Ollama on the answer review subset")
+    parser.add_argument("--encoder", choices=("minilm", "bge-m3"), default="minilm")
     args = parser.parse_args()
-    search = DocumentSearch(semantic=True)
+    search = DocumentSearch(semantic=True, embedding_backend=args.encoder)
     for filename in ("search_cases.json", "evaluation_cases.json"):
         for case in json.loads((ROOT / filename).read_text(encoding="utf-8")):
             hits = search.search(case["question"])

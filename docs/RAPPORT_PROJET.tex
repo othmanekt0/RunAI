@@ -1,0 +1,200 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[french]{babel}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage[a4paper,margin=2.2cm,headheight=15pt]{geometry}
+\usepackage{xcolor}
+\usepackage{tabularx}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage{fancyhdr}
+\usepackage{hyperref}
+\usepackage{url}
+\usepackage{listings}
+\usepackage{titlesec}
+
+\definecolor{runaiNavy}{HTML}{123149}
+\definecolor{runaiBlue}{HTML}{147D92}
+\definecolor{runaiOrange}{HTML}{EA6B32}
+\definecolor{runaiPale}{HTML}{EEF5F6}
+\definecolor{runaiGray}{HTML}{53616B}
+\hypersetup{colorlinks=true,linkcolor=runaiBlue,urlcolor=runaiBlue,pdftitle={RunAI - Rapport technique},pdfauthor={RunAI}}
+\titleformat{\section}{\Large\bfseries\color{runaiNavy}}{\thesection}{0.7em}{}
+\titleformat{\subsection}{\large\bfseries\color{runaiBlue}}{\thesubsection}{0.7em}{}
+\setlist{itemsep=3pt,topsep=4pt,leftmargin=1.5em}
+\renewcommand{\arraystretch}{1.2}
+\pagestyle{fancy}
+\fancyhf{}
+\lhead{\small\color{runaiGray}RunAI - rapport technique}
+\rhead{\small\color{runaiGray}5 décembre 2026}
+\cfoot{\small\thepage}
+\setlength{\parskip}{5pt}
+\setlength{\parindent}{0pt}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\lstset{basicstyle=\ttfamily\small,breaklines=true,frame=single,rulecolor=\color{runaiPale},backgroundcolor=\color{runaiPale},columns=fullflexible}
+
+\begin{document}
+\begin{titlepage}
+\thispagestyle{empty}
+\color{runaiNavy}
+\vspace*{2.1cm}
+{\Large\bfseries PROJET D'INTELLIGENCE ARTIFICIELLE}\\[1.0cm]
+{\Huge\bfseries RunAI}\\[0.45cm]
+{\LARGE Assistant local de préparation et de suivi\\de course à pied}\\[1.2cm]
+\color{runaiBlue}\rule{\textwidth}{2pt}\\[0.8cm]
+\color{runaiNavy}
+{\Large Rapport technique et bilan de validation}\\[0.5cm]
+Version du prototype au 5 décembre 2026\\[2.0cm]
+\begin{minipage}{0.88\textwidth}
+\large
+\textbf{Résumé.} RunAI transforme les informations d'un coureur en un plan de préparation généré localement par un modèle de langage. L'application permet ensuite de consulter le calendrier, enregistrer une activité, lire une capture de course et proposer une adaptation lorsque la semaine n'a pas été respectée. Les changements de plan restent soumis à une décision humaine. Une seconde partie recherche des passages dans un petit corpus documentaire et fournit des réponses avec des références vérifiables.
+\end{minipage}\\[2.3cm]
+\color{runaiOrange}\rule{0.28\textwidth}{3pt}\\[0.5cm]
+\color{runaiGray}
+Document préparé pour expliquer le fonctionnement, les choix techniques, les tests et les limites du prototype.
+\vfill
+\end{titlepage}
+
+\tableofcontents
+\newpage
+
+\section{Résumé du projet}
+
+RunAI est une application locale orientée vers deux usages : préparer une course sur route et suivre les entraînements au quotidien. Le parcours part d'un profil et d'un objectif de course, propose un calendrier, puis relie les séances prévues aux activités enregistrées. Si le bilan d'une semaine terminée montre une séance manquée ou écourtée, un modèle local peut proposer une révision des séances futures. L'utilisateur voit les changements et décide de les appliquer ou de les refuser.
+
+Le projet intègre aussi un assistant documentaire distinct. Il retrouve un passage dans un corpus de documents sur la course, transmet les passages sélectionnés au modèle génératif et affiche les références documentaires associées. Le périmètre actuel est un prototype local mono-utilisateur, vérifié sur un PC Windows; il ne s'agit pas d'un service de coaching certifié ni d'un déploiement multi-utilisateur.
+
+\begin{center}
+\fcolorbox{runaiBlue}{runaiPale}{\parbox{0.91\textwidth}{\textbf{État global.} Le parcours principal et plusieurs intégrations sont implémentés et testés de bout en bout en local. Le projet est présentable comme prototype fonctionnel d'IA générative. La feuille de route de recherche et de déploiement n'est pas entièrement close : corpus et annotations à élargir, recherche multimodale à réévaluer sur davantage de questions, et bot Telegram à tester avec un vrai compte.}}
+\end{center}
+
+\subsection{Objectifs}
+\begin{itemize}
+\item recueillir les informations qui changent le départ et la progression du programme;
+\item générer un plan individualisé à partir du profil, du volume récent, des records et de la course visée;
+\item afficher les séances dans un espace de suivi, avec calendrier, activité du jour et indicateurs;
+\item préremplir une activité depuis une capture, puis laisser le coureur vérifier les données;
+\item n'adapter le plan qu'après le bilan d'une semaine non respectée et après accord de la personne;
+\item répondre aux questions documentaires à partir de sources identifiables et empêcher les réponses hors corpus.
+\end{itemize}
+
+\section{Parcours fonctionnel}
+
+\subsection{Créer le profil et générer le plan}
+Le formulaire distingue le débutant du coureur expérimenté. Il recueille la distance et la date de la course, l'objectif, le kilométrage moyen récent, la fréquence actuelle et souhaitée, ainsi que les repères de performance pertinents. Le plan est produit semaine par semaine. La sortie longue, les séances soutenues, l'affûtage, les jours disponibles et le nombre de séances sont contraints par le code avant affichage.
+
+Le modèle propose la structure et la charge des séances autorisées. Les règles Python organisent les créneaux et vérifient des limites : pas de séance après la course, fréquence maximale, charge positive, et pas de travail soutenu dans les tout derniers jours. Si le modèle échoue ou fournit une proposition invalide, l'application conserve un plan de repli. Ces seuils sont des heuristiques du prototype et doivent être calibrés; ils ne prouvent pas qu'un plan convient à chaque personne.
+
+\subsection{Consulter le plan et consigner les sorties}
+L'espace d'entraînement sépare cinq vues : aperçu, calendrier, programme, activité du jour et progression. Le coureur peut enregistrer la durée, la distance si elle est connue, son ressenti, une note et une capture. Les activités et le plan sont conservés pour un profil local.
+
+Le scan utilise l'OCR local de Windows pour lire une capture d'activité. Une lecture par vision-langage locale peut être sollicitée comme secours lorsqu'une durée reste absente. Les champs préremplis doivent être vérifiés avant enregistrement; une valeur masquée ou illisible reste vide. Le calcul de la durée n'est pas déduit de l'allure et de la distance.
+
+\subsection{Faire le bilan et proposer une adaptation}
+Le bilan est déclenché dans « Activité du jour ». Les activités déjà saisies sont rapprochées des séances et la personne confirme les séances sans mesure. Une semaine complète ou un bilan incomplet ne lance pas de génération. Lorsqu'un écart est confirmé, l'IA propose une modification des séances restantes; elle ne remplace pas le plan actif immédiatement.
+
+Le résultat est un brouillon identifié. L'interface compare l'ancien et le nouveau plan, et conserve les sources éventuelles. L'utilisateur peut refuser ou appliquer la proposition. Une révision obsolète ou déjà décidée ne peut pas être réappliquée. La base garde l'historique, le plan précédent et les références de la révision acceptée.
+
+\subsection{Explorer le corpus}
+Le contrôle documentaire propose la recherche d'un passage, une réponse sourcée, des plans de référence et la recherche d'illustrations dans les PDF. Les réponses ne sont générées que si des passages admissibles sont retrouvés. Les numéros de source sont vérifiés puis les liens et pages sont reconstruits à partir des métadonnées. Cela sécurise l'origine des citations, mais ne garantit pas à lui seul que chaque phrase de la réponse soit exacte.
+
+\section{Architecture et technologies}
+
+\begin{tabularx}{\textwidth}{>{\bfseries}p{0.20\textwidth}Y Y}
+\toprule
+Couche & Technologie & Responsabilité \\
+\midrule
+Interface & Streamlit & Formulaire, espace d'entraînement, scan, progression et contrôle documentaire. \\
+API & FastAPI, Pydantic & Validation des entrées, profil local, activités, génération et décisions de révision. \\
+Persistance & PostgreSQL, Docker Compose & Profils, objectifs, plans, activités et historique des révisions. \\
+IA générative & Ollama, Qwen3 1.7B par défaut & Proposition du plan, adaptation et réponses documentaires, exécutées localement. \\
+Lecture d'image & OCR Windows; Qwen2.5-VL 3B facultatif & Lecture des champs visibles d'une capture, avec secours limité à la durée. \\
+RAG & Qdrant en mémoire, FastEmbed MiniLM & Recherche sémantique locale dans des passages revus et références de séances. \\
+Workflow & LangGraph & Orchestration des étapes de lecture d'état, proposition, validation et sauvegarde du brouillon. \\
+Canaux & MCP stdio; Telegram facultatif & Accès local à certaines opérations et commandes privées filtrées. \\
+\bottomrule
+\end{tabularx}
+
+\subsection{Chaîne de génération}
+\begin{enumerate}
+\item Le formulaire et le journal fournissent les données structurées du coureur.
+\item L'application calcule le contexte et les limites déterministes du programme.
+\item Ollama reçoit une consigne structurée et produit une proposition en JSON.
+\item Python contrôle le résultat, ajuste les séances au calendrier et applique les règles de sécurité du prototype.
+\item Seul un plan qui passe la validation est présenté; une solution de repli existe si la réponse n'est pas exploitable.
+\item Pour une adaptation, le modèle ne modifie que le futur et le résultat reste en attente de décision humaine.
+\end{enumerate}
+
+Le modèle ne consulte pas automatiquement Internet. Pour l'assistant documentaire, les passages sont recherchés localement, fournis au modèle comme contexte, puis associés à leurs titres, pages et liens. Le code contrôle les citations, tandis que la fidélité sémantique demeure un sujet d'évaluation.
+
+\subsection{Exécution locale et données}
+L'interface, l'API, Ollama et PostgreSQL fonctionnent sur la machine de l'utilisateur. Docker Compose fournit la base. Le profil local est associé au compte système et l'API utilise un code d'accès; une installation est conçue pour un utilisateur. Les tokens Telegram ne doivent pas être enregistrés dans Git. Le script de sauvegarde exporte la base et le lien de profil local.
+
+\section{Données et intelligence artificielle}
+
+\subsection{Corpus documentaire}
+Le registre versionné décrit six PDF documentés, leur provenance, leurs empreintes et leurs conditions de réutilisation. Le corpus piloté comprend notamment le programme NHS Couch to 5K, des études en libre accès sur l'affûtage et des résultats sur les courses sur route. Trois plans de référence du dépôt Patrick Wiloak sont présentés séparément avec attribution CC BY 4.0. Les documents servent à la recherche et à la démonstration; ils ne constituent pas une base complète de programmes validés.
+
+Le code conserve les PDF originaux et leur extraction séparément. Les versions importantes sont contrôlées par SHA-256 pour éviter de citer une extraction issue d'un autre document. Le document canadien est réservé au contrôle local non commercial selon son registre. Les documents candidats dont les droits restent à confirmer ne sont pas considérés comme sources indexables.
+
+\subsection{Données d'entraînement et ajustement}
+Le projet utilise des modèles pré-entraînés locaux; aucun fine-tuning d'un grand modèle de langage n'a été effectué. Le banc de recherche de figures ajuste un petit vecteur de fusion à partir de paires du jeu pilote. Cela ne constitue pas un entraînement du modèle visuel. Un script exporte 1\,023 paires candidates pour annotation, mais le nombre de lignes candidates ne signifie pas que les étiquettes humaines ont été saisies ou validées.
+
+\section{Validation et résultats connus}
+
+\begin{tabularx}{\textwidth}{>{\bfseries}p{0.30\textwidth}p{0.20\textwidth}Y}
+\toprule
+Contrôle & Résultat & Interprétation \\
+\midrule
+Tests unitaires & 70 réussis & Couvrent les règles de formulaire, plans, OCR, recherche et révisions, selon le dernier passage documenté. \\
+Matrice de plans & 192 sur 192 & Quatre profils, quatre distances, trois fréquences et quatre délais; valide des invariants du calendrier, pas la qualité médicale du programme. \\
+Recherche documentaire & MiniLM 33/33; BGE-M3 32/33 & Les cas pilotes retrouvent la référence attendue; cela ne mesure pas toute la fidélité des réponses générées. \\
+Scan de captures & OCR hybride 20/20 dates, 20/20 distances, 19/20 durées, 20/20 signal partagé & Jeu de 20 cas comprenant seulement deux captures réelles; temps médian mesuré : 1,34 s. \\
+Recherche de figures & 4/4 questions de test à la première place & Test très petit; les méthodes de base obtiennent aussi le résultat attendu, donc aucun gain du reranker n'est démontré. \\
+Parcours de bout en bout & Réussi sur installation locale isolée & Formulaire, génération Ollama, calendrier, scan, enregistrement, révision refusée puis acceptée, KPI, assistant sourcé et client MCP. Telegram est simulé. \\
+Installation et sauvegarde & Installation propre et restauration contrôlées sur le même PC Windows & Ne vaut pas validation sur une seconde machine ou un hébergement de production. \\
+\bottomrule
+\end{tabularx}
+
+\subsection{Ce que les tests ne démontrent pas}
+Les tests vérifient des comportements et des invariants techniques dans des scénarios définis. Ils ne démontrent ni que chaque plan est équivalent à celui d'un coach, ni qu'un coureur atteindra son chrono, ni que le scan fonctionnera sur chaque application et qualité d'image. Les seuils de progression, de charge et de déclenchement de révision restent des choix expérimentaux.
+
+\section{Démarrer et démontrer}
+
+Le guide séparé \texttt{docs/GUIDE\_DEMARRAGE\_ET\_DEMO.md} contient les commandes détaillées. La configuration validée cible Windows, Python 3.12, Docker Desktop et Ollama. La première installation télécharge les dépendances, les sources autorisées du corpus et les modèles; une connexion réseau et plusieurs gigaoctets d'espace peuvent être nécessaires selon les modèles.
+
+Pour la démonstration, le parcours conseillé est : ouvrir le programme fictif de semi-marathon, générer le plan, scanner et enregistrer la capture de test, puis simuler une semaine non respectée. Demander une adaptation, comparer les changements, refuser puis accepter une proposition. Terminer par une question documentaire avec sa référence.
+
+\section{Limites et travaux restant}
+
+\begin{itemize}
+\item Étendre le corpus à la cible de 30 à 50 documents, après vérification des droits, de la provenance et de la structure des tableaux.
+\item Annoter et contrôler manuellement les paires de recherche; constituer des partitions indépendantes plus vastes et recalculer les métriques.
+\item Réévaluer le reranker visuel sur davantage de documents et de questions hors entraînement.
+\item Tester Telegram avec un bot et un compte privé réels; le test actuel couvre le filtrage et la logique avec des réponses simulées.
+\item Répéter l'installation sur un autre PC et décider si le produit doit rester local ou évoluer vers un hébergement.
+\item Faire relire les règles d'entraînement par un coach et concevoir une validation sportive distincte des tests logiciels.
+\end{itemize}
+
+La version actuelle peut être présentée comme un prototype fonctionnel d'IA générative. Pour revendiquer la fin de toute la feuille de route, il faut d'abord compléter les évaluations de données, les essais externes et la validation sportive.
+
+\section{Conclusion}
+
+RunAI réunit un parcours cohérent : collecte de données, génération locale de plan, suivi des séances, lecture de captures, bilan hebdomadaire, adaptation approuvée et recherche documentaire sourcée. Les modèles génératifs produisent des propositions, tandis que le code gère le stockage, les règles, les validations et la confirmation humaine. Cette séparation rend le comportement testable et limite l'application automatique d'une réponse du modèle.
+
+La contribution centrale du projet est l'intégration d'IA générative locale dans un outil suivi et contrôlable, pas l'entraînement d'un nouveau modèle ni une preuve que les programmes égalent l'expertise d'un coach. Le périmètre et les limites sont explicités pour qu'une démonstration académique reste fidèle au système construit.
+
+\section*{Références du projet}
+\addcontentsline{toc}{section}{Références du projet}
+\begin{itemize}
+\item Dépôt RunAI : \url{https://github.com/othmanekt0/RunAI}
+\item Documentation interne : \texttt{README.md}, \texttt{corpus/README.md}, \texttt{corpus/sources.json}.
+\item NHS Couch to 5K : \href{https://www.nhs.uk/better-health/get-active/get-running-with-couch-to-5k/couch-to-5k-running-plan/}{page officielle du NHS}. RunAI n'est pas approuvé par le NHS.
+\item Wang et al. (2023), \emph{Effects of tapering on performance in endurance athletes}, PLOS ONE : \href{https://doi.org/10.1371/journal.pone.0282838}{DOI 10.1371/journal.pone.0282838}.
+\item Plans de référence Patrick Wiloak, versions indiquées dans \texttt{corpus/reference\_plans.json}, licence CC BY 4.0.
+\end{itemize}
+
+\end{document}

@@ -6,7 +6,7 @@ services:
       POSTGRES_USER: runai
       POSTGRES_PASSWORD: runai_local
     ports:
-      - "127.0.0.1:5432:5432"
+      - "127.0.0.1:${RUNAI_DB_PORT:-5432}:5432"
     volumes:
       - postgres_data:/var/lib/postgresql/data
       - ./db/001_runners.sql:/docker-entrypoint-initdb.d/001_runners.sql:ro
