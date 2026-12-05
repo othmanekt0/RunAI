@@ -5,6 +5,8 @@ import json
 import pymupdf
 import streamlit as st
 
+from runai.ui import apply_runai_theme, page_heading
+
 from runai.documents import ROOT
 from runai.plan_comparison import DEMO_QUESTION, compare_plan_weeks
 
@@ -18,7 +20,8 @@ def load_semantic_search(corpus_versions):
     return DocumentSearch(semantic=True)
 
 st.set_page_config(page_title="RunAI | Contrôle documentaire", layout="wide")
-st.title("RunAI · Contrôle documentaire")
+apply_runai_theme()
+page_heading("Contrôle documentaire")
 view = st.radio(
     "Mode", ["Comparer les PDF", "Rechercher un passage", "Réponse sourcée", "Plans de référence"],
     horizontal=True,

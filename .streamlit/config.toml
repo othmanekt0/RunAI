@@ -1,7 +1,10 @@
 [theme]
 base = "light"
-primaryColor = "#B63C13"
-backgroundColor = "#F7F5F1"
+primaryColor = "#286341"
+backgroundColor = "#F1F5EF"
 secondaryBackgroundColor = "#FFFFFF"
-textColor = "#171817"
+textColor = "#172923"
 font = "sans serif"
+
+[server]
+address = "127.0.0.1"
