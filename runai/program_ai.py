@@ -147,8 +147,8 @@ def request_plan(context, _schema):
                       for keys in keys_by_week]}
 
 
-def generate_training_plan(answers, weeks, distance_rows, *, generate=request_plan):
-    """Ask for every workout and validate it against the profile's training limits."""
+def prepare_training_context(answers, weeks, distance_rows):
+    """Build the structured, deterministic limits supplied to the language model."""
     limits = []
     for index, week in enumerate(weeks):
         slots = []
@@ -183,7 +183,12 @@ def generate_training_plan(answers, weeks, distance_rows, *, generate=request_pl
         "unite_charge": "secondes" if distance_rows is None else "dixièmes de kilomètre",
         "semaines": limits,
     }
-    plan = ModelPlan.model_validate(generate(context, ModelPlan.model_json_schema()))
+    return context, limits
+
+
+def validate_training_proposal(weeks, distance_rows, limits, proposal):
+    """Validate the generated schema and map accepted values to calendar sessions."""
+    plan = ModelPlan.model_validate(proposal)
     validated_weeks = []
     validated_distances = [] if distance_rows is not None else None
     for week, generated, limits_week in zip(weeks, plan.weeks, limits, strict=True):
@@ -207,3 +212,10 @@ def generate_training_plan(answers, weeks, distance_rows, *, generate=request_pl
         if validated_distances is not None:
             validated_distances.append(tuple(loads))
     return tuple(validated_weeks), validated_distances
+
+
+def generate_training_plan(answers, weeks, distance_rows, *, generate=request_plan):
+    """Run the LangGraph generation workflow and return only a validated plan."""
+    from runai.plan_workflow import run_training_plan_graph
+
+    return run_training_plan_graph(answers, weeks, distance_rows, generate=generate)

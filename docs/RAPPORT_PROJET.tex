@@ -31,6 +31,12 @@
 \lhead{\small\color{runaiGray}RunAI - rapport technique}
 \rhead{\small\color{runaiGray}5 décembre 2026}
 \cfoot{\small\thepage}
+\fancypagestyle{plain}{%
+  \fancyhf{}
+  \lhead{\small\color{runaiGray}RunAI - rapport technique}
+  \rhead{\small\color{runaiGray}5 décembre 2026}
+  \cfoot{\small\thepage}
+}
 \setlength{\parskip}{5pt}
 \setlength{\parindent}{0pt}
 \newcolumntype{Y}{>{\raggedright\arraybackslash}X}
@@ -94,7 +100,7 @@ L'espace d'entraînement sépare cinq vues : aperçu, calendrier, programme, act
 Le scan utilise l'OCR local de Windows pour lire une capture d'activité. Une lecture par vision-langage locale peut être sollicitée comme secours lorsqu'une durée reste absente. Les champs préremplis doivent être vérifiés avant enregistrement; une valeur masquée ou illisible reste vide. Le calcul de la durée n'est pas déduit de l'allure et de la distance.
 
 \subsection{Faire le bilan et proposer une adaptation}
-Le bilan est déclenché dans « Activité du jour ». Les activités déjà saisies sont rapprochées des séances et la personne confirme les séances sans mesure. Une semaine complète ou un bilan incomplet ne lance pas de génération. Lorsqu'un écart est confirmé, l'IA propose une modification des séances restantes; elle ne remplace pas le plan actif immédiatement.
+Le bilan est déclenché dans \og Activité du jour\fg{}. Les activités déjà saisies sont rapprochées des séances et la personne confirme les séances sans mesure. Une semaine complète ou un bilan incomplet ne lance pas de génération. Lorsqu'un écart est confirmé, l'IA propose une modification des séances restantes; elle ne remplace pas le plan actif immédiatement.
 
 Le résultat est un brouillon identifié. L'interface compare l'ancien et le nouveau plan, et conserve les sources éventuelles. L'utilisateur peut refuser ou appliquer la proposition. Une révision obsolète ou déjà décidée ne peut pas être réappliquée. La base garde l'historique, le plan précédent et les références de la révision acceptée.
 
@@ -113,7 +119,7 @@ Persistance & PostgreSQL, Docker Compose & Profils, objectifs, plans, activités
 IA générative & Ollama, Qwen3 1.7B par défaut & Proposition du plan, adaptation et réponses documentaires, exécutées localement. \\
 Lecture d'image & OCR Windows; Qwen2.5-VL 3B facultatif & Lecture des champs visibles d'une capture, avec secours limité à la durée. \\
 RAG & Qdrant en mémoire, FastEmbed MiniLM & Recherche sémantique locale dans des passages revus et références de séances. \\
-Workflow & LangGraph & Orchestration des étapes de lecture d'état, proposition, validation et sauvegarde du brouillon. \\
+Workflow & LangGraph & Orchestration de la génération du plan et de l'adaptation : contexte, proposition, validation et décision humaine. \\
 Canaux & MCP stdio; Telegram facultatif & Accès local à certaines opérations et commandes privées filtrées. \\
 \bottomrule
 \end{tabularx}
@@ -122,7 +128,7 @@ Canaux & MCP stdio; Telegram facultatif & Accès local à certaines opérations 
 \begin{enumerate}
 \item Le formulaire et le journal fournissent les données structurées du coureur.
 \item L'application calcule le contexte et les limites déterministes du programme.
-\item Ollama reçoit une consigne structurée et produit une proposition en JSON.
+\item Un graphe LangGraph relie la préparation du contexte, l'appel au modèle et la validation. Ollama reçoit une consigne structurée et produit une proposition en JSON.
 \item Python contrôle le résultat, ajuste les séances au calendrier et applique les règles de sécurité du prototype.
 \item Seul un plan qui passe la validation est présenté; une solution de repli existe si la réponse n'est pas exploitable.
 \item Pour une adaptation, le modèle ne modifie que le futur et le résultat reste en attente de décision humaine.
@@ -141,15 +147,16 @@ Le registre versionné décrit six PDF documentés, leur provenance, leurs empre
 Le code conserve les PDF originaux et leur extraction séparément. Les versions importantes sont contrôlées par SHA-256 pour éviter de citer une extraction issue d'un autre document. Le document canadien est réservé au contrôle local non commercial selon son registre. Les documents candidats dont les droits restent à confirmer ne sont pas considérés comme sources indexables.
 
 \subsection{Données d'entraînement et ajustement}
-Le projet utilise des modèles pré-entraînés locaux; aucun fine-tuning d'un grand modèle de langage n'a été effectué. Le banc de recherche de figures ajuste un petit vecteur de fusion à partir de paires du jeu pilote. Cela ne constitue pas un entraînement du modèle visuel. Un script exporte 1\,023 paires candidates pour annotation, mais le nombre de lignes candidates ne signifie pas que les étiquettes humaines ont été saisies ou validées.
+Le projet utilise des modèles pré-entraînés locaux; aucun fine-tuning d'un grand modèle de langage n'a été effectué. Le banc de recherche de figures ajuste un petit vecteur de fusion à partir de paires du jeu pilote. Cela ne constitue pas un entraînement du modèle visuel. RunAI propose maintenant un écran d'annotation à l'aveugle et exporte les jugements dans un CSV local exclu de Git. La file actuelle contient 1\,023 paires candidates, mais aucune annotation humaine n'a encore été validée.
 
 \section{Validation et résultats connus}
+\thispagestyle{fancy}
 
 \begin{tabularx}{\textwidth}{>{\bfseries}p{0.30\textwidth}p{0.20\textwidth}Y}
 \toprule
 Contrôle & Résultat & Interprétation \\
 \midrule
-Tests unitaires & 70 réussis & Couvrent les règles de formulaire, plans, OCR, recherche et révisions, selon le dernier passage documenté. \\
+Tests unitaires & 72 réussis & Couvrent les règles de formulaire, plans, OCR, recherche, annotation et révisions; dernier passage local. \\
 Matrice de plans & 192 sur 192 & Quatre profils, quatre distances, trois fréquences et quatre délais; valide des invariants du calendrier, pas la qualité médicale du programme. \\
 Recherche documentaire & MiniLM 33/33; BGE-M3 32/33 & Les cas pilotes retrouvent la référence attendue; cela ne mesure pas toute la fidélité des réponses générées. \\
 Scan de captures & OCR hybride 20/20 dates, 20/20 distances, 19/20 durées, 20/20 signal partagé & Jeu de 20 cas comprenant seulement deux captures réelles; temps médian mesuré : 1,34 s. \\

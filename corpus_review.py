@@ -23,9 +23,14 @@ st.set_page_config(page_title="RunAI | Contrôle documentaire", layout="wide")
 apply_runai_theme()
 page_heading("Contrôle documentaire")
 view = st.radio(
-    "Mode", ["Comparer les PDF", "Rechercher un passage", "Réponse sourcée", "Plans de référence", "Chercher une figure"],
+    "Mode", ["Comparer les PDF", "Rechercher un passage", "Réponse sourcée", "Plans de référence",
+             "Chercher une figure", "Annoter les passages"],
     horizontal=True,
 )
+if view == "Annoter les passages":
+    from runai.annotation_review import show_annotation_review
+    show_annotation_review()
+    st.stop()
 if view == "Chercher une figure":
     from runai.visual_retrieval import visual_index
 
@@ -185,4 +190,4 @@ with right:
     for i, passage in enumerate(page["passages"], start=1):
         with st.expander(f"Passage {i} · page {page_number}"):
             st.text(passage["text"])
-st.caption("Ce contrôle est un outil de développement séparé du formulaire. Qdrant et la génération de réponses viendront après validation de l’extraction.")
+st.caption("Ce contrôle documentaire reste séparé de l’espace d’entraînement et sert à vérifier les sources, les extractions et les réponses.")

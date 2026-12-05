@@ -106,7 +106,7 @@ Tu peux résumer l'architecture ainsi :
 4. **Python** applique les règles déterministes et contrôle les réponses du modèle.
 5. **PostgreSQL** conserve le profil, le plan, les activités et les décisions.
 6. **Qdrant et FastEmbed** retrouvent les passages documentaires.
-7. **LangGraph** orchestre le processus de proposition de révision; **MCP** et Telegram sont des canaux complémentaires.
+7. **LangGraph** orchestre la génération initiale du programme puis la proposition de révision; **MCP** et Telegram sont des canaux complémentaires.
 
 Message de conclusion à donner : RunAI est un prototype local d'IA générative qui produit des plans et des propositions, puis les place sous contrôles logiciels et validation humaine. Les modèles ne sont pas fine-tunés, et les plans ne sont pas certifiés comme équivalents à ceux d'un coach.
 
@@ -118,6 +118,8 @@ Message de conclusion à donner : RunAI est un prototype local d'IA générative
 - Le test de recherche de figures n'a que quatre questions de test; il ne démontre pas la supériorité d'un reranker.
 - Les tests Telegram simulent les messages et les réponses. Le bot n'a pas été validé avec un compte réel.
 - Les essais de bout en bout et l'installation propre ont été vérifiés sur le PC Windows de développement, pas sur un parc de machines.
+
+Pour contribuer à la validation documentaire, le contrôle séparé sur le port 8502 contient **Annoter les passages**. L'écran masque les étiquettes pilotes, distingue les partitions et sauvegarde les jugements dans un fichier CSV local ignoré par Git. La file compte des candidats; elle ne compte pas comme annotée avant qu'une personne les ait évalués.
 
 Présente donc RunAI comme un prototype fonctionnel testé, et non comme un service médical, un coach certifié ou un produit déployé à grande échelle.
 

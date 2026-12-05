@@ -255,6 +255,7 @@ Le test applicatif utilise une capture fictive versionnée et une base en foncti
 
 ### Bilan d’évaluation
 
+- 72 tests unitaires passent. La génération du plan passe par un graphe LangGraph qui prépare le contexte, appelle Ollama et valide chaque séance avant d’accepter le résultat.
 - 192 scénarios vérifient le calendrier pour quatre profils, quatre distances, trois fréquences et quatre délais.
 - 20 cas de scan comparent l’OCR, le modèle vision et leur combinaison. Ils incluent seulement deux captures réelles.
 - Le pilote de recherche multimodale indexe sept pages illustrées. Il compare la recherche par légende, la fusion avec CLIP, un reranker pré-entraîné et une fusion ajustée sur des paires. Les documents du test sont distincts des documents d’entraînement. Les quatre méthodes ont placé la page attendue en tête sur les quatre questions de test. Cet échantillon ne démontre pas un gain du reranker.
@@ -262,6 +263,14 @@ Le test applicatif utilise une capture fictive versionnée et une base en foncti
 
 Pour préparer l’annotation humaine, `python -m scripts.export_annotation_queue file.csv` exporte 1 023 couples question–passage à vérifier. La colonne `pilot_label` reprend les jugements du pilote. Les champs `human_label` et `reviewed` sont à remplir. Pour un entraînement avec séparation documentaire, sélectionne uniquement les lignes où `same_split=yes` après revue. Les autres lignes restent utiles comme file d’annotation, mais mélangent les partitions. Le nombre de couples candidats n’est pas une mesure de couverture des annotations validées.
 
+
+### Annoter les passages du corpus
+
+Pour annoter dans l’interface, ouvre le contrôle documentaire sur le port 8502 et sélectionne **Annoter les passages**. Les jugements sont faits à l’aveugle, sauvegardés dans corpus/human_annotations.csv et exclus de Git. Télécharge le CSV depuis l’écran pour l’examiner ou l’archiver. La cible de 800 à 1 500 exemples vérifiés n’est atteinte qu’après saisie et contrôle des jugements humains.
+
+### Vérifications automatiques sur GitHub
+
+Le workflow .github/workflows/verify.yml installe les dépendances verrouillées, prépare les PDF depuis le registre de sources, lance les tests unitaires et contrôle la matrice des 192 scénarios de plan sur chaque push et pull request vers main.
 
 ### Comparer MiniLM à BGE-M3
 
