@@ -270,7 +270,7 @@ Pour annoter dans l’interface, ouvre le contrôle documentaire sur le port 850
 
 ### Vérifications automatiques sur GitHub
 
-Le workflow .github/workflows/verify.yml installe les dépendances verrouillées, prépare les PDF depuis le registre de sources, lance les tests unitaires et contrôle la matrice des 192 scénarios de plan sur chaque push et pull request vers main.
+Le workflow .github/workflows/verify.yml installe les dépendances verrouillées, lance les tests unitaires et contrôle la matrice des 192 scénarios de plan sur chaque push et pull request vers main.
 
 ### Comparer MiniLM à BGE-M3
 
