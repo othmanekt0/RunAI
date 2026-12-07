@@ -85,6 +85,8 @@ def show_weekly_revision(state, start, weeks, distances, source, today, answers)
             return
         updated, updated_rows, _ = decode_plan(draft["plan"])
         st.subheader("Révision proposée")
+        choice = "reprise allégée" if draft["proposal"]["change"] == "ease" else "reprise avec récupération"
+        st.caption(f"Option choisie par Ollama · {choice}. Séances et volumes recalculés par RunAI.")
         st.text(draft["proposal"]["reason"])
         citations = draft["sources"]
         if citations:
@@ -119,11 +121,21 @@ def show_weekly_revision(state, start, weeks, distances, source, today, answers)
                     "Programme actuel": f"{before.label} · {display_load(before_load, is_distance)}",
                     "Proposition": f"{after.label} · {display_load(after_load, is_distance)}",
                 })
-        st.table(totals)
+        st.subheader("Avant / après")
+        if totals:
+            first = totals[0]
+            a, b = st.columns(2)
+            a.metric("Volume actuel", first["Volume actuel"])
+            b.metric("Volume proposé", first["Volume proposé"])
+            st.caption(f"Première semaine modifiée · {first['Semaine du']}")
+            st.table(totals)
+        else:
+            st.info("Aucune séance future ne change dans cette proposition.")
         st.caption(f"Reprise après allègement · hausse plafonnée à environ {RETURN_GROWTH_PERCENT} % "
                    "par semaine jusqu’au retour au volume prévu. Ce repère est à calibrer.")
-        st.write("**Séances modifiées**")
-        st.table(comparison)
+        if comparison:
+            st.write("**Séances modifiées**")
+            st.table(comparison)
         accept, decline = st.columns(2)
         rejected = decline.button("Refuser la proposition")
         accepted = accept.button("Appliquer la révision", type="primary")

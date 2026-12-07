@@ -8,7 +8,7 @@ from urllib.request import Request, urlopen
 import streamlit as st
 from runai.targets import target_record_error
 from runai.program import MIN_DISTANCE_KM, NHS_PLAN, format_seconds, propose_program, weekly_distances, fit_quality_to_distance
-from runai.program_ai import generate_training_plan
+from runai.program_ai import over_budget_example, plan_with_fallback
 from runai.baseline import baseline_error
 from runai.week_review import apply_reviews
 from runai.training_dashboard import show_training_dashboard
@@ -401,6 +401,16 @@ def show_program_proposal(answers, state, *, demo=False):
     if view in ("overview", "plan") and target is not None:
         st.caption(f"Chrono visé · {format_duration(target)}")
     if view == "assistant":
+        if st.button("Vérifier le corpus et les modèles"):
+            from runai.assistant_channels import check_assistant
+
+            try:
+                with st.spinner("Vérification de l’index et d’une citation NHS…"):
+                    check_assistant()
+            except (OSError, RuntimeError, ValueError, TypeError, KeyError) as error:
+                st.warning(f"L’assistant n’est pas prêt. {error}")
+            else:
+                st.success("Assistant prêt. Citation NHS, page 1, vérifiée.")
         with st.form("assistant_question_form"):
             question = st.text_input("Ta question sur la préparation", max_chars=300)
             submitted = st.form_submit_button("Chercher une réponse", type="primary")
@@ -481,12 +491,11 @@ def show_program_proposal(answers, state, *, demo=False):
             and not any(day >= start for day in state.get("activity_log", {}))
             and not state.get("reviewed_weeks")):
         if st.button("Générer le programme avec l’IA", icon=":material/auto_awesome:"):
-            try:
-                with st.spinner("Le modèle prépare les séances, puis RunAI vérifie le plan…"):
-                    generated, amounts = generate_training_plan(answers, weeks, distance_rows)
-            except OSError:
+            with st.spinner("Le modèle prépare les séances, puis RunAI vérifie le plan…"):
+                generated, amounts, error = plan_with_fallback(answers, weeks, distance_rows)
+            if isinstance(error, OSError):
                 st.warning("Ollama est indisponible ou n’a pas répondu à temps. Ton programme actuel reste affiché.")
-            except (ValueError, KeyError, TypeError):
+            elif error is not None:
                 st.warning("Le plan de l’IA n’a pas passé les contrôles. Ton programme actuel reste affiché.")
             else:
                 try:
@@ -499,6 +508,18 @@ def show_program_proposal(answers, state, *, demo=False):
                         state.active_training_plan = (generated, amounts, "llm")
                     else:
                         state["llm_training_plan"] = (generated, amounts)
+    if demo and view == "plan" and weeks:
+        with st.expander("Démontrer le contrôle des propositions"):
+            st.caption("Le scénario utilise une proposition fictive dont une séance dépasse son plafond.")
+            if st.button("Tester une proposition hors limites", key="demo_reject_plan"):
+                kept, kept_rows, reason = plan_with_fallback(
+                    answers, weeks, distance_rows, generate=over_budget_example,
+                )
+                if reason is not None and kept == weeks and kept_rows == distance_rows:
+                    st.warning(f"Proposition de test rejetée. {reason}")
+                    st.info("Le programme affiché est conservé.")
+                else:
+                    st.error("Le test n’a pas confirmé le rejet attendu.")
     source = "reference"
     if active_plan := state.get("active_training_plan"):
         weeks, distance_rows, source = active_plan

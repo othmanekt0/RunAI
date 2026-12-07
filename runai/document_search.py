@@ -42,6 +42,13 @@ def reviewed_passages():
             raise ValueError(f"Version à vérifier de nouveau : {name}")
         records[name] = record
     nhs = records["nhs-couch-to-5k"]
+    yield {
+        "id": "nhs-overview", "title": nhs["source"]["title"],
+        "url": nhs["source"]["download_url"], "page": 1,
+        "text": "Le programme NHS Couch to 5K est un programme de 9 semaines pour débuter la course à pied.",
+        "keywords": "nhs couch 5k duree nombre semaines debutant programme",
+        "audience": "Débutants préparant un 5 km",
+    }
     for page in nhs["pages"]:
         for session in page["sessions"]:
             week, run = session["week"], session["session"]
@@ -73,6 +80,7 @@ def reviewed_passages():
             "id": source["id"], "title": source["title"], "url": source["download_url"],
             "page": reviewed["page"], "text": reviewed["text"], "keywords": reviewed["keywords"],
             "attribution": source["attribution"],
+            "audience": reviewed.get("audience"),
         }
 
 
@@ -140,6 +148,10 @@ class DocumentSearch:
             return []
         # The pilot exposes two topics. Avoid returning generic matches to
         # unsupported questions just because they mention running or a race.
+        canadian = words & {"canada", "canadien", "neerlandais", "atletiekunie"}
+        if canadian and not week:
+            ids = ["canada-course-5km", "nhs-overview"] if "nhs" in words else ["canada-course-5km"]
+            return self.passages_by_id(ids)
         if week:
             filters = [models.FieldCondition(key="week", match=models.MatchValue(value=int(week[1])))]
             if session_number:
@@ -161,6 +173,17 @@ class DocumentSearch:
             COLLECTION, query=vector, using="terms",
             query_filter=models.Filter(must=filters), limit=3,
         ).points]
+
+    def passages_by_id(self, ids):
+        points, _ = self.client.scroll(
+            COLLECTION,
+            scroll_filter=models.Filter(must=[
+                models.FieldCondition(key="id", match=models.MatchAny(any=ids))
+            ]),
+            limit=len(ids),
+        )
+        passages = {point.payload["id"]: point.payload for point in points}
+        return [passages[source_id] for source_id in ids if source_id in passages]
 
     @staticmethod
     def is_unsupported_plan(normalized):

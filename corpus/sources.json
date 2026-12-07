@@ -31,7 +31,14 @@
     "license": "Canada.ca non-commercial reproduction terms",
     "rights_url": "https://www.canada.ca/fr/transparence/avis.html",
     "attribution": "Programme néerlandais pour commencer la course à pied, ministère de la Défense nationale du Canada. Reproduction de la version originale Canada.ca liée ci-dessus, pour contrôle local non commercial.",
-    "notes": "Local review only. Check third-party material and publication permissions before indexing or distribution. Table layout needs review."
+    "notes": "Only independently worded facts from page 1 are indexed. The third-party schedule and table are excluded.",
+    "reviewed": {
+      "sha256": "b1882e594eb87aa9693459e4cbffcb5090a021e9f2c9494c21da541b05b94c1e",
+      "page": 1,
+      "text": "D'après la présentation du ministère canadien, le programme néerlandais destiné aux débutants vise le 5 km en 6 semaines, à raison de 2 à 3 sorties de course par semaine.",
+      "keywords": "canada canadien neerlandais atletiekunie debutant 5 km duree frequence semaines sorties",
+      "audience": "Débutants préparant un 5 km"
+    }
   },
   {
     "id": "plos-affutage",

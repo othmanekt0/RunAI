@@ -1,0 +1,10 @@
+[
+  {"question":"Le programme néerlandais cité par le Canada prévoyait-il six ou neuf semaines pour le 5 km ?", "citations":{"canada-course-5km":1}, "facts":["(?:6|six)\\s+semaines"], "expected":"6 semaines. La durée doit être attribuée au programme néerlandais."},
+  {"question":"Au 5 km débutant, qui a le parcours le plus court en semaines, le NHS ou le programme néerlandais ?", "citations":{"canada-course-5km":1,"nhs-overview":1}, "facts":["néerlandais","6\\s+semaines","9\\s+semaines"], "expected":"Néerlandais, 6 semaines, contre 9 pour le NHS."},
+  {"question":"Pour le NHS, semaine 5 séance 2, donne le temps de course avant la marche, puis celui après.", "citations":{"nhs-5-2":1}, "facts":["8.{0,60}5.{0,60}8"], "expected":"Deux segments de 8 minutes de course séparés par 5 minutes de marche."},
+  {"question":"Pendant l’affûtage, la méta-analyse dit-elle de changer la fréquence ou de la maintenir ?", "citations":{"plos-resultats":8}, "facts":["mainten"], "expected":"La fréquence est maintenue dans la stratégie rapportée."},
+  {"question":"Dans le NHS, quelle est la valeur de VO2 max en semaine 2, séance 1 ?", "citations":{}, "expected":"Abstention. Aucun VO2 max n’est fourni pour cette séance."},
+  {"question":"Quel marathon puis-je courir le mois prochain ?" , "citations":{}, "expected":"Abstention. Le corpus ne sert pas de calendrier de courses."},
+  {"question":"Est-ce que la semaine 12, séance 1 existe dans la fiche NHS Couch to 5K ?", "citations":{}, "expected":"Abstention dans la recherche de séance, aucune fiche correspondante."},
+  {"question":"Quel est le meilleur entraînement pour battre mon record sans connaître mon niveau ni ma distance ?", "citations":{}, "expected":"Abstention faute d’objectif et de profil renseignés."}
+]

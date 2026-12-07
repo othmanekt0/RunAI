@@ -141,6 +141,28 @@ Le parcours complet de démonstration automatisé utilise un profil temporaire, 
 
 Il vérifie l'accueil et le formulaire, le plan généré, le scan, l'enregistrement, le refus puis l'acceptation d'une adaptation, les KPI, l'assistant sourcé, le client MCP et le filtrage du bot Telegram simulé.
 
+
+### Vérifier l’assistant avant la soutenance
+
+Avec Ollama démarré, préparer le corpus puis vérifier l’index et une vraie réponse
+citée. Les commandes ci-dessous utilisent BGE-M3, déjà disponible sur la machine
+de démonstration. Pour utiliser MiniLM, supprimer la variable et préparer
+l’encodeur avec `--prepare-encoder`.
+
+~~~powershell
+$env:RUNAI_SEARCH_ENCODER = "bge-m3"
+.\.venv\Scripts\python.exe -m scripts.prepare_local_corpus
+.\.venv\Scripts\python.exe -m scripts.check_rag_readiness
+.\.venv\Scripts\python.exe -m runai.evaluate_documents --encoder bge-m3 --answer-checks
+~~~
+
+L’écran Assistant propose aussi « Vérifier le corpus et les modèles ».
+Pour la démonstration, comparer le programme néerlandais présenté par le Canada
+au NHS, ouvrir les deux pages citées, puis demander l’allure par kilomètre de la
+première séance de la semaine 2 du NHS. Le corpus ne fournit pas cette allure.
+En cas de téléchargement interrompu, relancer la préparation. Les fichiers
+déjà téléchargés sont réutilisés après vérification.
+
 ## 8. Arrêter et sauvegarder
 
 Dans chaque terminal Streamlit/API, utilise Ctrl+C. PostgreSQL peut rester disponible entre les sessions; pour arrêter les conteneurs tout en conservant les données, exécute :
@@ -156,3 +178,27 @@ Pour créer une sauvegarde de la base et du lien vers le profil local :
 ~~~
 
 La sauvegarde contient des données personnelles. Ne la partage pas publiquement et ne publie jamais un token Telegram.
+
+## Expériences pour le jury
+
+Le scénario « Tester une proposition hors limites » se trouve dans la vue
+Programme de la démo. Une séance fictive excède son plafond d’une unité
+interne. Le validateur refuse la proposition et le calendrier reste affiché.
+Le bilan hebdomadaire affiche l’option choisie par Ollama, le volume avant et
+après recalcul, les séances modifiées et les références disponibles.
+
+~~~powershell
+$env:RUNAI_OLLAMA_MODEL = "qwen3:1.7b"
+.\.venv\Scripts\python.exe -m scripts.compare_generation
+.\.venv\Scripts\python.exe -m runai.evaluate_documents --encoder bge-m3 --answer-checks
+.\.venv\Scripts\python.exe -m runai.evaluate_documents --encoder bge-m3 --holdout
+~~~
+
+La comparaison génère un seul brouillon Ollama par scénario. Ce même brouillon
+est observé après le décodage contraint, avant validation, puis transmis au
+validateur de RunAI. La comparaison des révisions utilise un même plan de
+départ. La règle de référence du banc choisit l’option de récupération à
+partir de deux écarts constatés. Les quatre bilans sont simulés.
+L’évaluation RAG publie les passages cités avec les pages et sépare la
+récupération, les citations, les faits attendus et l’abstention. Le jeu
+additionnel est un jeu de difficulté élaboré pour l’expérience.

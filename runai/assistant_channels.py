@@ -68,3 +68,11 @@ def sourced_question(question):
     if not question.strip() or len(question) > 300:
         raise ValueError("Écris une question de 1 à 300 caractères.")
     return sourced_chain().invoke(question)
+
+
+def check_assistant():
+    """Build the configured index and verify one real sourced answer."""
+    search_engine()
+    reply = sourced_question("Que prévoit la première séance de la semaine 2 du programme NHS ?")
+    if not any(source["page"] == 1 and "Couch to 5K" in source["title"] for source in reply["sources"]):
+        raise ValueError("La question de contrôle n’a pas produit la citation NHS attendue.")

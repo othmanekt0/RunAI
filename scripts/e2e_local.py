@@ -122,6 +122,8 @@ def run(capture_path):
             ui.run()
             click(ui, "Proposer une adaptation")
             draft = ui.session_state["pending_revision"][1]
+            assert any(heading.value == "Avant / après" for heading in ui.subheader)
+            assert {"Volume actuel", "Volume proposé"} <= {metric.label for metric in ui.metric}
             assert draft["sources"] and test_client.get("/workspace", headers=auth).json()["plan"] == baseline
             click(ui, "Refuser la proposition")
             assert test_client.get("/workspace", headers=auth).json()["plan"] == baseline

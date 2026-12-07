@@ -11,6 +11,18 @@ from runai.program import format_seconds, propose_program, weekly_distances
 
 
 class TrainingJourneyTests(unittest.TestCase):
+    def test_demo_rejection_keeps_the_existing_calendar(self):
+        script = Path(__file__).resolve().parents[1] / "streamlit_app.py"
+        with patch("runai.workspace_client.load_local_workspace", return_value=None):
+            app = AppTest.from_file(str(script), default_timeout=25).run()
+            next(b for b in app.button if b.label == "Tester le programme démo").click().run()
+            app.button(key="training_nav_plan").click().run()
+            app.button(key="demo_reject_plan").click().run()
+        self.assertFalse(app.exception, app.exception)
+        self.assertTrue(any("Proposition de test rejetée" in entry.value for entry in app.warning))
+        self.assertTrue(any("programme affiché est conservé" in entry.value for entry in app.info))
+        self.assertNotIn("llm_training_plan", app.session_state)
+
     def test_twelve_week_demo_reconciles_every_logged_session(self):
         start = date(2026, 12, 5)
         race = start + timedelta(weeks=12)

@@ -1,0 +1,10 @@
+[
+  {"question":"Dans le 5 km néerlandais présenté par le Canada, sur combien de semaines s’étend le programme et à quelle fréquence court-on ?", "citations":{"canada-course-5km":1}, "facts":["6\\s+semaines","2\\s+(?:à|ou)\\s+3"], "expected":"6 semaines et 2 à 3 sorties par semaine."},
+  {"question":"Compare la durée du programme canadien néerlandais et celle du NHS pour débuter la course.", "citations":{"canada-course-5km":1,"nhs-overview":1}, "facts":["6\\s+semaines","9\\s+semaines"], "expected":"6 semaines pour le programme néerlandais, 9 pour le NHS. Vérifier l’attribution de chaque durée."},
+  {"question":"Au NHS, sur quelle séance se base la troisième séance de la semaine 9 quand la fiche dit de répéter ?", "citations":{"nhs-9-3":2}, "facts":["séance\\s+1","semaine\\s+9"], "expected":"Renvoi à la séance 1 de la semaine 9."},
+  {"question":"À quel rythme par kilomètre faut-il faire les intervalles de la première séance de la semaine 2 du NHS ?", "citations":{}, "expected":"Abstention. Le programme fournit des durées, sans allure par kilomètre."},
+  {"question":"Le programme NHS donne-t-il la composition de la semaine 3, séance 4 ?", "citations":{}, "expected":"Abstention. Cette séance est absente du programme."},
+  {"question":"Combien de jours dure la baisse de volume et quel pourcentage de réduction rapporte la méta-analyse sur l’affûtage ?", "citations":{"plos-resultats":8}, "facts":["21\\s+jours","41\\s+à\\s+60\\s*%"], "expected":"21 jours et réduction de 41 à 60 %, comme résultat d’étude."},
+  {"question":"Est-ce que le NHS indique le poids exact des chaussures à acheter pour la semaine 2, séance 1 ?", "citations":{}, "expected":"Abstention. La fiche ne donne aucun poids de chaussures."},
+  {"question":"Quel est le meilleur plan pour moi ?", "citations":{}, "expected":"Abstention. La question ne précise ni le profil, ni la distance, ni ce que veut dire meilleur."}
+]

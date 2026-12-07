@@ -5,6 +5,18 @@ from runai.sourced_answer import NO_ANSWER, answer_question
 
 
 class SourcedAnswerTests(unittest.TestCase):
+    def test_uncovered_equipment_question_abstains_even_with_a_workout_match(self):
+        model = Mock()
+        self.assertEqual(
+            answer_question(
+                "Quel poids de chaussures pour la semaine 2, séance 1 ?",
+                [{"text": "Semaine 2, séance 1. Run : 90 seconds."}],
+                model,
+            ),
+            (NO_ANSWER, []),
+        )
+        model.assert_not_called()
+
     def test_taper_question_keeps_both_reviewed_measurements(self):
         model = Mock()
         passage = {

@@ -60,3 +60,22 @@ Le premier essai a retrouvé les références attendues dans 29 cas sur 30. Le c
 Lors de cette évaluation, 30 recherches sur 30 renvoient les références attendues et sept réponses sur huit remplissent le résultat attendu. La réponse sur le volume et la durée de l’affûtage omettait les 21 jours. Pour les formulations qui demandent les deux mesures et retrouvent le passage PLOS ONE, RunAI reprend désormais le résumé vérifié qui contient les deux valeurs. Cette correction cible la page 8 de cette étude. Les autres questions à plusieurs parties restent à évaluer sur un corpus élargi.
 
 Élargir le corpus avec des documents narratifs et des sources françaises autorisées sur les débuts et les courses sur route. Vérifier les tableaux avant indexation, puis comparer MiniLM à BGE-M3, prévu dans la feuille de route, sur un jeu de questions plus varié. Le seuil de similarité de 0,52 sert au pilote et devra être réévalué lorsque le corpus changera.
+
+## Évaluation des réponses et extension du corpus
+
+Le corpus inclut la durée du programme NHS et un résumé original des repères
+de durée et de fréquence du programme néerlandais présenté par le Canada.
+Ces entrées citent la page 1 de chaque PDF. Le tableau tiers du PDF canadien
+reste exclu. Les deux entrées complètent la couverture des débutants au 5 km.
+
+La commande `python -m runai.evaluate_documents --encoder bge-m3 --answer-checks`
+vérifie séparément la récupération des références, leurs pages, quelques faits
+attendus et l’abstention. Les expressions régulières servent à repérer les faits
+attendus. Relire les réponses et les sources pour vérifier le contexte et
+l’attribution. Les questions et les attentes sont dans `answer_checks.json`.
+
+Les questions personnalisées, les allures et les conseils d’achat restent hors
+du périmètre évalué. Pour élargir le corpus, commencer par recenser les
+questions réelles qui échouent, puis sélectionner des documents complémentaires
+avec provenance, droits et pages vérifiés. Ajouter des cas indépendants avant
+l’indexation pour mesurer le gain de couverture.

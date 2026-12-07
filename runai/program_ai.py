@@ -219,3 +219,21 @@ def generate_training_plan(answers, weeks, distance_rows, *, generate=request_pl
     from runai.plan_workflow import run_training_plan_graph
 
     return run_training_plan_graph(answers, weeks, distance_rows, generate=generate)
+
+
+def plan_with_fallback(answers, weeks, distance_rows, *, generate=request_plan):
+    """Return the proposed calendar or the reference with the rejection reason."""
+    try:
+        generated, amounts = generate_training_plan(answers, weeks, distance_rows, generate=generate)
+    except (OSError, ValueError, KeyError, TypeError) as error:
+        return weeks, distance_rows, error
+    return generated, amounts, None
+
+
+def over_budget_example(context, _schema):
+    """Synthetic proposal for a reproducible demonstration of the validator."""
+    proposal = [[{"kind": slot["types"][0], "load": slot["max"]} for slot in week["seances"]]
+                for week in context["semaines"]]
+    first = next(week[0] for week in proposal if week)
+    first["load"] += 1
+    return {"weeks": proposal}
